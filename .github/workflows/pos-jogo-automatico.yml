@@ -1,15 +1,19 @@
 name: Pós-jogo — resultados e publicação automática
+# Automação pausada a pedido do proprietário em 15/12/2026.
+# on:
+#   schedule:
+#     - cron: '3,13,23,33,43,53 * * * *'
+#   workflow_dispatch:
+#   workflow_run:
+#     workflows: ['Pré-jogo — automático diário (Passo 34)']
+#     types: [completed]
+#     branches: [main]
+#   push:
+#     branches: [main]
+#     paths: [.github/workflows/pos-jogo-automatico.yml]
 on:
-  schedule:
-    - cron: '3,13,23,33,43,53 * * * *'
   workflow_dispatch:
-  workflow_run:
-    workflows: ['Pré-jogo — automático diário (Passo 34)']
-    types: [completed]
-    branches: [main]
-  push:
-    branches: [main]
-    paths: [.github/workflows/pos-jogo-automatico.yml]
+
 permissions:
   contents: write
   actions: read
@@ -19,7 +23,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   rascunhos:
-    if: ${{ github.event_name != 'push' || github.event.head_commit.message == 'Ativar piloto pos-jogo em modo rascunho' || github.event.head_commit.message == 'Atualizar piloto pos-jogo para prorrogacao e penaltis' || github.event.head_commit.message == 'Ativar verificacao autonoma do passo 16' || github.event.head_commit.message == 'Executar ciclo real do passo 20' || github.event.head_commit.message == 'Corrigir espera e recuperar pos-jogo pendente' || github.event.head_commit.message == 'Validar fontes oficiais nos resultados de novembro' }}
+    # Condição original: if: ${{ github.event_name != 'push' || github.event.head_commit.message == 'Ativar piloto pos-jogo em modo rascunho' || github.event.head_commit.message == 'Atualizar piloto pos-jogo para prorrogacao e penaltis' || github.event.head_commit.message == 'Ativar verificacao autonoma do passo 16' || github.event.head_commit.message == 'Executar ciclo real do passo 20' || github.event.head_commit.message == 'Corrigir espera e recuperar pos-jogo pendente' || github.event.head_commit.message == 'Validar fontes oficiais nos resultados de novembro' }}
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
