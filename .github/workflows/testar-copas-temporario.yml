@@ -1,0 +1,60 @@
+name: Verificar cinco copas (temporario, sem publicacao)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/testar-copas-temporario.yml'
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Testar coleta real e Guard sem escrita no repositorio
+        shell: bash
+        run: |
+          python - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          import subprocess
+          import sys
+          import tempfile
+          from pathlib import Path
+          workflow = Path('.github/workflows/publicar-agenda-validada.yml').read_text().splitlines()
+          start = workflow.index("          python - <<'PY'") + 1
+          end = workflow.index("          PY", start)
+          code = '\n'.join(line[10:] for line in workflow[start:end]) + '\n'
+          env = dict(os.environ, SIMULAR='true', DATA_TESTE='2026-12-17')
+          p = subprocess.run([sys.executable, '-c', code], env=env, capture_output=True, text=True)
+          assert p.returncode == 0, p.stderr + p.stdout
+          result = json.loads((Path(os.environ['RUNNER_TEMP']) / 'agenda-coleta.json').read_text())
+          assert len(result['coverage']) == 13
+          assert len(result['cups']) == 5
+          print(json.dumps(result['cups'], ensure_ascii=False, indent=2))
+          assert all(cup['status'] == 'ok' for cup in result['cups'].values()), result['cups']
+          assert result['cups']['conference_league']['count'] > 0
+          assert result['agenda'] == sorted(result['agenda'], key=lambda x:(x['time'], x['desc']))
+          assert len({(x['time'],x['desc']) for x in result['agenda']}) == len(result['agenda'])
+          scope = {'__name__':'validation'}
+          exec(compile(code, 'coletor.py', 'exec'), scope)
+          for key, league in scope['CUP_LEAGUES']:
+              day = {'conference_league':'2026-12-17','coppa_italia':'2026-12-16','dfb_pokal':'2026-12-02','fa_cup':'2026-11-07','league_cup':'2026-12-16'}[key]
+              data = scope['collect'](dt.date.fromisoformat(day), leagues=[league])
+              print(key, day, len(data['agenda']), 'jogos')
+              if key != 'fa_cup':
+                  assert data['agenda'], key
+          guard = Path('.github/workflows/agenda-guard.yml').read_text().splitlines()
+          start = guard.index("          python - <<'PY'") + 1
+          end = guard.index("          PY", start)
+          validation = '\n'.join(line[10:] for line in guard[start:end])
+          entries = [{'time':'12:00','desc':'A x B - '+league[2]} for _,league in scope['CUP_LEAGUES']]
+          with tempfile.TemporaryDirectory() as tmp:
+              Path(tmp,'agenda.json').write_text(json.dumps(entries),encoding='utf-8')
+              subprocess.run([sys.executable,'-c',validation],cwd=tmp,check=True)
+          print('Cinco copas verificadas, Guard aceitou todos os nomes, nenhuma publicacao.')
+          PY
