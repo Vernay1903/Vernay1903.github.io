@@ -85,6 +85,15 @@ jobs:
               ('bra.2', '4007', 'Brasileirão Série B'),
           ]
 
+          # Novas copas: fontes independentes, sem bloquear as 13 ligas originais.
+          CUP_LEAGUES = [
+              ('conference_league', ('uefa.europa.conf', '20296', 'UEFA Conference League')),
+              ('coppa_italia', ('ita.coppa_italia', '3956', 'Copa da Itália')),
+              ('dfb_pokal', ('ger.dfb_pokal', '3954', 'Copa da Alemanha')),
+              ('fa_cup', ('eng.fa', '3918', 'Copa da Inglaterra')),
+              ('league_cup', ('eng.league_cup', '3920', 'Copa da Liga Inglesa')),
+          ]
+
           def download(slug, day):
               url = ('https://site.api.espn.com/apis/site/v2/sports/soccer/' + slug
                      + '/scoreboard?dates=' + day.strftime('%Y%m%d') + '&limit=1000&lang=pt&region=br')
@@ -144,7 +153,7 @@ jobs:
                   result[key] = entry
               return result
 
-          def collect(target, loader=download):
+          def collect(target, loader=download, leagues=LEAGUES):
               # Consultar também o dia UTC seguinte cobre jogos brasileiros após 21h.
               days = (target, target + dt.timedelta(days=1))
               def league_job(league):
@@ -160,7 +169,7 @@ jobs:
                       sources.append(url)
                   return games, {'competition': name, 'count': len(games), 'sources': sources}
               with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-                  results = list(pool.map(league_job, LEAGUES))
+                  results = list(pool.map(league_job, leagues))
               games, coverage = {}, []
               for entries, evidence in results:
                   games.update(entries)
@@ -168,7 +177,7 @@ jobs:
               agenda = sorted(games.values(), key=lambda item: (item['time'], item['desc']))
               if len({(item['time'], item['desc']) for item in agenda}) != len(agenda):
                   raise ValueError('Jogos duplicados com IDs diferentes; agenda preservada')
-              if len(coverage) != 13:
+              if len(coverage) != len(leagues):
                   raise ValueError('Cobertura incompleta; agenda preservada')
               return {'date': target.isoformat(), 'agenda': agenda, 'coverage': coverage}
 
@@ -180,6 +189,28 @@ jobs:
               target = dt.date.fromisoformat(requested) if requested else today
               result = collect(target)
               # Futebol: mantido intacto e obrigatorio (13 competicoes).
+              # Cada nova copa usa exatamente a mesma validacao de data, liga e jogos.
+              def collect_cup(item):
+                  key, league = item
+                  try:
+                      return key, collect(target, leagues=[league]), None
+                  except Exception as error:
+                      return key, None, str(error)[:300]
+
+              result['cups'] = {}
+              with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+                  for key, cup, error in pool.map(collect_cup, CUP_LEAGUES):
+                      try:
+                          if error is not None:
+                              raise ValueError(error)
+                          combined = sorted(result['agenda'] + cup['agenda'], key=lambda row: (row['time'], row['desc']))
+                          if len({(row['time'], row['desc']) for row in combined}) != len(combined):
+                              raise ValueError('Jogo duplicado na coleta de copas')
+                          result['agenda'] = combined
+                          result['cups'][key] = {'status': 'ok', 'count': len(cup['agenda']), 'coverage': cup['coverage']}
+                      except Exception as error:
+                          result['cups'][key] = {'status': 'unavailable', 'count': 0, 'error': str(error)[:300]}
+                          print('AVISO: consulta ' + key + ' indisponivel; outras competicoes preservadas: ' + str(error))
               # NBA: fonte isolada; indisponibilidade nao bloqueia a coleta do futebol.
               import sys
               sys.path.insert(0, '.github/scripts')
@@ -360,6 +391,22 @@ jobs:
                 throw new Error('Status de coleta CBV ausente ou invalido: ' + key);
               }
             }
+            const cupSources = [
+              {slug: 'conference_league', suffix: ' - UEFA Conference League'},
+              {slug: 'coppa_italia', suffix: ' - Copa da Itália'},
+              {slug: 'dfb_pokal', suffix: ' - Copa da Alemanha'},
+              {slug: 'fa_cup', suffix: ' - Copa da Inglaterra'},
+              {slug: 'league_cup', suffix: ' - Copa da Liga Inglesa'}
+            ];
+            for (const item of cupSources) {
+              if (!collection.cups?.[item.slug] || !['ok', 'unavailable'].includes(collection.cups[item.slug].status)) {
+                throw new Error('Status de coleta de copa ausente ou invalido: ' + item.slug);
+              }
+            }
+            const cupInfo = cupSources.map(item => item.suffix.slice(3) + ': ' +
+              (collection.cups[item.slug].status === 'ok'
+                ? collection.cups[item.slug].count + ' jogo(s).'
+                : 'indisponivel (outras fontes preservadas).')).join(' ');
             const collected = collection.agenda;
             const nbaInfo = collection.nba.status === 'ok'
               ? 'NBA: ' + collection.nba.count + ' jogo(s) coletado(s).'
@@ -373,10 +420,11 @@ jobs:
                 : 'indisponivel (outras fontes preservadas).')
             ).join(' ');
             await core.summary.addHeading('Agenda de ' + collection.date)
-              .addRaw('Coleta ESPN/CBV: 13 competições de futebol confirmadas. ' + nbaInfo + ' ' + nflInfo + ' ' + volleyballInfo + ' ' + collected.length + ' jogo(s).\n')
+              .addRaw('Coleta ESPN/CBV: 13 competições de futebol confirmadas. ' + nbaInfo + ' ' + nflInfo + ' ' + volleyballInfo + ' ' + cupInfo + ' ' + collected.length + ' jogo(s).\n')
               .addTable([
                 [{data: 'Competição', header: true}, {data: 'Jogos', header: true}],
-                ...collection.coverage.map(row => [row.competition, String(row.count)])
+                ...collection.coverage.map(row => [row.competition, String(row.count)]),
+                ...cupSources.map(item => [item.suffix.slice(3), collection.cups[item.slug].status === 'ok' ? String(collection.cups[item.slug].count) : 'Indisponível'])
               ]).addCodeBlock(JSON.stringify(collected, null, 2), 'json').write();
             if (simulation) {
               core.notice('SIMULAÇÃO: coleta e validação concluídas; nenhuma branch, PR ou agenda alterada.');
@@ -398,7 +446,8 @@ jobs:
               {slug: 'nfl', suffix: ' - NFL'},
               {slug: 'superliga_masculina', suffix: ' - Superliga Masculina'},
               {slug: 'superliga_feminina', suffix: ' - Superliga Feminina'}
-            ].filter(item => collection[item.slug].status === 'unavailable');
+            ].filter(item => collection[item.slug].status === 'unavailable')
+              .concat(cupSources.filter(item => collection.cups[item.slug].status === 'unavailable'));
             if (failedLeagues.length && Array.isArray(currentAgenda)) {
               const snapshots = failedLeagues.map(item => ({
                 ...item,
@@ -435,7 +484,7 @@ jobs:
               }
             }
             if (canonicalAgenda(currentAgenda) === canonicalAgenda(collected)) {
-              core.notice('Agenda de ' + date + ' conferida em futebol, NBA, NFL e Superligas; sem alteracao: ' + collected.length + ' jogo(s).');
+              core.notice('Agenda de ' + date + ' conferida em futebol, copas adicionais, NBA, NFL e Superligas; sem alteracao: ' + collected.length + ' jogo(s).');
               await core.summary.addRaw('\nResultado: agenda conferida, sem alteração.\n').write();
               return;
             }
@@ -533,7 +582,7 @@ jobs:
                 base: 'main',
                 title: 'Atualiza agenda de ' + date,
                 body:
-                  'Agenda de ' + date + ' coletada diretamente da ESPN. As 13 competições de futebol foram consultadas com sucesso; coletas NBA, NFL e Superligas independentes; ' +
+                  'Agenda de ' + date + ' coletada diretamente da ESPN. As 13 competições de futebol foram consultadas com sucesso; coletas das cinco copas adicionais, NBA, NFL e Superligas independentes; ' +
                   'horários convertidos para America/Sao_Paulo. Somente agenda.json foi alterado. ' +
                   'Relatório: https://github.com/' + repoName + '/actions/runs/' + context.runId
               })).data;
@@ -600,7 +649,7 @@ jobs:
             const agenda = JSON.parse(source);
             if (!Array.isArray(agenda)) throw new Error('agenda.json deve ser uma lista.');
             if (canonicalAgenda(agenda) !== canonicalAgenda(collected)) {
-              throw new Error('Agenda do PR diverge da coleta validada de futebol, NBA, NFL e Superligas; merge recusado.');
+              throw new Error('Agenda do PR diverge da coleta validada de futebol, copas adicionais, NBA, NFL e Superligas; merge recusado.');
             }
 
             let last = '';
