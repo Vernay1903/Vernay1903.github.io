@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Retrospectiva 2026: o ano do skate brasileiro e mundial | Corte dos Esportes</title>
+<meta name="description" content="Gui Khury ampliou sua coleção de medalhas nos X Games, Rayssa Leal conquistou títulos internacionais e Kalani Konig foi vice-campeão mundial. O Japão dominou as principais competições do street, enquanto as novas gerações espanhola e japonesa ganharam espaço no park. Confira os principais acontecimentos da temporada." />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- ADSENSE (carregar 1x por página) -->
+<script async
+src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4145492637375431"
+crossorigin="anonymous"></script>
+<!-- FAVICON -->
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" href="/favicon.ico">
+<link rel="manifest" href="/site.webmanifest">
+<link
+href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+rel="stylesheet">
+<!-- CSS do compartilhar (único para todas as notícias) -->
+<link rel="stylesheet" href="share.css">
+<style>
+/* ✅ CORREÇÃO: evitar rolagem lateral + evitar texto cortado */
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+height: 100%;
+margin: 0;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+background: #FFFFFF;
+color: #0A1E3A;
+width: 100%;
+max-width: 100%;
+overflow-x: hidden;
+}
+img, video, iframe, embed, object {
+max-width: 100%;
+height: auto;
+}
+ins.adsbygoogle {
+display: block !important;
+width: 100% !important;
+max-width: 100% !important;
+}
+.ad-slot { overflow: hidden; max-width: 100%; }
+/* ESSENCIAL para grid/flex não estourar */
+.layout > section, .layout > aside { min-width: 0; }
+/* Quebra segura (não “corta” frases) */
+h1, .subhead, .meta, article, article p, .desc, .agenda-list, .agenda-list li {
+overflow-wrap: anywhere;
+word-break: break-word;
+hyphens: none;
+max-width: 100%;
+}
+/* ✅ FIM DA CORREÇÃO */
+body {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+main { flex: 1; }
+/* HEADER (STICKY) */
+header {
+background: #0A1E3A;
+padding: 2px 0;
+display: flex;
+align-items: center;
+justify-content: center;
+position: relative;
+z-index: 1000;
+}
+.logo-container {
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 12px;
+min-width: 0;
+}
+.logo-container img {
+width: 420px;
+height: auto;
+}
+@media (min-width: 769px) {
+.logo-container a {
+background: #FFFFFF;
+padding: 0 38px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+}
+.logo-text {
+font-size: 20px;
+font-weight: 700;
+color: #FFFFFF;
+letter-spacing: 0.3px;
+line-height: 1;
+text-decoration: none;
+white-space: nowrap;
+}
+/* MENU (STICKY) */
+.sports-menu {
+background: #FFFFFF;
+padding: 15px;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 12px;
+border-bottom: 1px solid #E5E5E5;
+position: sticky;
+top: 0;
+z-index: 999;
+width: 100%;
+}
+.sports-menu a {
+flex: 1 1 120px;
+max-width: 150px;
+text-align: center;
+padding: 12px 8px;
+border: 1px solid #1E4BA5;
+border-radius: 10px;
+color: #1E4BA5;
+text-decoration: none;
+font-size: 14px;
+font-weight: 600;
+background-color: #FFFFFF;
+transition: 0.3s;
+white-space: nowrap;
+}
+.sports-menu a:hover { background: #1E4BA5; color: #FFFFFF; }
+/* Destaque do esporte atual no menu */
+.sports-menu a.active {
+background: #1E4BA5;
+color: #FFFFFF;
+}
+header, .sports-menu, footer {
+font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+}
+/* LAYOUT */
+.page {
+max-width: 1200px;
+margin: 0 auto;
+padding: 28px 10px 40px;
+box-sizing: border-box;
+}
+.layout {
+display: grid;
+grid-template-columns: 2.3fr 330px;
+gap: 20px;
+align-items: start;
+}
+/* ✅ CORREÇÃO: margin negativo gera overflow lateral */
+aside { margin-right: 0; }
+.card {
+background: #FFFFFF;
+border: 1px solid #E5E5E5;
+border-radius: 14px;
+padding: 18px;
+box-shadow: 0 6px 18px rgba(10,30,58,0.06);
+margin-bottom: 16px;
+}
+h1 {
+font-size: 44px;
+margin: 0 0 10px;
+line-height: 1.15;
+}
+.subhead {
+font-size: 18px;
+margin: 0 0 14px;
+color: #31425F;
+line-height: 1.5;
+}
+.meta {
+font-size: 12px;
+color: #5B6B84;
+margin-bottom: 10px;
+}
+.meta a {
+color: #1E4BA5;
+text-decoration: none;
+font-weight: 700;
+}
+.meta a:hover { text-decoration: underline; }
+/* AD SLOTS (sem texto) */
+.ad-slot {
+margin: 16px 0;
+padding: 0;
+border: none;
+background: transparent;
+box-shadow: none;
+min-height: 64px;
+box-sizing: border-box;
+max-width: 100%;
+overflow: visible;
+text-align: center;
+}
+.ad-slot.sidebar { min-height: 120px; margin: 0; }
+.ad-slot ins.adsbygoogle {
+display: block !important;
+margin: 0 auto !important;
+}
+article p {
+font-size: 16px;
+line-height: 1.8;
+color: #0A1E3A;
+margin: 0 0 16px;
+}
+/* SIDEBAR */
+.section-title {
+margin: 0 0 12px;
+font-size: 18px;
+}
+.agenda-list {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+.agenda-list li {
+display: flex;
+gap: 12px;
+padding: 10px 0;
+border-top: 1px solid #EEF1F5;
+}
+.agenda-list li:first-child { border-top: none; padding-top: 0; }
+.time {
+min-width: 60px;
+font-weight: 700;
+color: #1E4BA5;
+}
+.desc { font-size: 14px; line-height: 1.4; }
+footer {
+background: #0A1E3A;
+text-align: center;
+padding: 20px;
+font-size: 14px;
+color: #FFFFFF;
+}
+footer a {
+color: #FFFFFF;
+text-decoration: none;
+margin: 0 12px;
+white-space: nowrap;
+}
+footer a:hover { color: #1E4BA5; }
+@media (max-width: 1024px) {
+.layout { grid-template-columns: 1fr; }
+aside { margin-right: 0; }
+.desktop-only-ad { display: none !important; }
+}
+@media (max-width: 768px) {
+header {
+padding: 2px 6px;
+background: #FFFFFF;
+border: 2px solid #0A1E3A;
+}
+.logo-container {
+justify-content: center;
+}
+.logo-container img {
+width: calc(100vw - 16px);
+max-width: none;
+height: auto;
+}
+.logo-text {
+font-size: 18px;
+}
+.sports-menu {
+top: 0;
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 10px;
+justify-content: initial;
+}
+.sports-menu a {
+width: 100%;
+max-width: none;
+flex: initial;
+white-space: normal;
+word-break: break-word;
+hyphens: none;
+line-height: 1.15;
+padding: 10px 6px;
+font-size: 13px;
+}
+.sports-menu a[data-slug="automobilismo"] {
+white-space: nowrap;
+}
+h1 { font-size: 34px; }
+.ad-slot {
+width: 100%;
+max-width: 100%;
+margin: 18px auto;
+text-align: center;
+}
+.ad-slot ins.adsbygoogle,
+.ad-slot iframe {
+display: block !important;
+margin-left: auto !important;
+margin-right: auto !important;
+max-width: 100% !important;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo-container">
+<a href="index.html" aria-label="Corte dos Esportes">
+<picture>
+<source media="(max-width: 768px)" srcset="logo-mobile.png">
+<img src="logo-mobile.png" alt="Corte dos Esportes" width="3318" height="474"
+decoding="async">
+</picture>
+</a>
+</div>
+</header>
+<div class="sports-menu" id="sportsMenu">
+<a href="index.html" data-slug="inicio">Início</a>
+<a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+<a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+<a href="basquete.html" data-slug="basquete">Basquete</a>
+<a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+<a href="futebol.html" data-slug="futebol">Futebol</a>
+<a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+<a href="futsal.html" data-slug="futsal">Futsal</a>
+<a href="handebol.html" data-slug="handebol">Handebol</a>
+<a href="lutas.html" data-slug="lutas">Lutas</a>
+<a href="skate.html" data-slug="skate">Skate</a>
+<a href="surf.html" data-slug="surf">Surf</a>
+<a href="tenis.html" data-slug="tenis">Tênis</a>
+<a href="volei.html" data-slug="volei">Vôlei</a>
+<a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+<main>
+<div class="page">
+<div class="layout">
+<!-- ARTIGO -->
+<section>
+<div class="card">
+<h1 id="articleTitle">Retrospectiva 2026: o ano do skate brasileiro e mundial</h1>
+<p class="subhead" id="articleExcerpt">Gui Khury ampliou sua coleção de medalhas nos X Games, Rayssa Leal conquistou títulos internacionais e Kalani Konig foi vice-campeão mundial. O Japão dominou as principais competições do street, enquanto as novas gerações espanhola e japonesa ganharam espaço no park. Confira os principais acontecimentos da temporada.</p>
+<div class="meta">
+Por Corte dos Esportes · <span id="articleDate">27/12/2026</span> ·
+Categoria: <a id="categoryLink" href="#">Skate</a>
+</div>
+<!-- COMPARTILHAR (CARREGA DO share.js) -->
+<div class="share-wrap">
+<button class="share-btn" id="shareBtn" type="button">Compartilhar</button>
+<button class="share-btn" id="copyBtn" type="button">Copiar link</button>
+<span class="share-msg" id="shareMsg" aria-live="polite"></span>
+</div>
+<article id="articleBody">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ImageObject",
+  "contentUrl": "https://cortedosesportes.com.br/chloe-covell-skate-street-taipei-2026.jpg",
+  "caption": "Um dos destaques da temporada pela evolução foi a australiana Chloe Covell.",
+  "description": "Chloe Covell executando uma manobra de skate sobre uma escadaria em Taipei, Taiwan.",
+  "width": 2048,
+  "height": 1355,
+  "license": "https://policies.redbull.com/r/redbullcontentpool/terms/en",
+  "acquireLicensePage": "https://www.redbullcontentpool.com/international/CP-P-1352690",
+  "creditText": "Foto: Daniel Stelley / Red Bull Content Pool.",
+  "creator": {
+    "@type": "Person",
+    "name": "Daniel Stelley"
+  },
+  "copyrightNotice": "Daniel Stelley / Red Bull Content Pool"
+}
+</script>
+
+<figure style="margin:6px auto 22px;max-width:760px;">
+<img src="chloe-covell-skate-street-taipei-2026.jpg" alt="Chloe Covell executando uma manobra de skate sobre uma escadaria em Taipei, Taiwan." width="2048" height="1355" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;border-radius:10px;">
+<figcaption style="margin:4px 2px 0;font-size:0.72rem;line-height:1.35;color:#7A879A;text-align:right;">Um dos destaques da temporada pela evolução foi a australiana Chloe Covell. Foto: Daniel Stelley / Red Bull Content Pool.</figcaption>
+</figure>
+<p>O skate mundial encerrou 2026 com novos campeões, recordes, a consolidação de jovens talentos e mudanças importantes nas principais competições internacionais. Em um ano marcado pela realização de dois Campeonatos Mundiais da World Skate, pela estreia de um novo formato dos X Games e pelo avanço do ciclo olímpico para Los Angeles 2028, o Brasil voltou a ocupar posições de destaque.</p>
+
+<p>Entre os brasileiros, Gui Khury protagonizou uma das melhores temporadas de sua carreira, acumulando conquistas no skate vertical e no park. Rayssa Leal, mesmo enfrentando lesões, voltou a vencer algumas das principais adversárias do circuito internacional, enquanto Kalani Konig esteve próximo de conquistar um título mundial diante da torcida brasileira.</p>
+
+<p>No cenário internacional, o Japão reafirmou sua força no street, a australiana Chloe Covell consolidou sua posição entre as principais skatistas do planeta e o espanhol Egoitz Bijueska conquistou dois títulos mundiais no mesmo ano.</p>
+
+<!-- ANÚNCIO (ARTIGO - TOPO) -->
+<div class="ad-slot" aria-label="Espaço para anúncio (artigo - topo)">
+<!-- Display-Article-Meio -->
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-4145492637375431"
+data-ad-slot="8702501261"
+data-ad-format="auto"
+data-full-width-responsive="false"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+<p><strong>São Paulo recebe o primeiro Mundial do ano</strong></p>
+
+<p>Uma das particularidades da temporada de 2026 foi a realização de duas edições do Campeonato Mundial de Skate da World Skate no mesmo ano.</p>
+
+<p>Originalmente prevista para Washington, nos Estados Unidos, a edição de 2025 foi transferida para o Brasil e realizada entre os dias 1º e 8 de março de 2026, no Parque Cândido Portinari, em São Paulo.</p>
+
+<p>A competição foi marcada pelas fortes chuvas que atingiram a capital paulista, provocando interrupções e alterações na programação das disputas.</p>
+
+<p>O grande destaque brasileiro nas modalidades olímpicas foi Kalani Konig. Na decisão do park masculino, o catarinense conseguiu uma apresentação praticamente perfeita em sua última volta, recebeu 94,80 pontos e assumiu a liderança da competição.</p>
+
+<p>Quando a torcida brasileira já comemorava a possibilidade de um título inédito, o espanhol Egoitz Bijueska conseguiu 95,83 pontos em sua última apresentação e ficou com o ouro. O norte-americano Tom Schaar completou o pódio.</p>
+
+<p>No street feminino, Rayssa Leal terminou na quarta colocação após sofrer uma queda na tentativa de conquistar uma medalha. O Japão ocupou todas as posições do pódio, com destaque para Ibuki Matsumoto, de apenas 14 anos.</p>
+
+<p><strong>Brasil domina as disputas do paraskate</strong></p>
+
+<p>As principais conquistas brasileiras no Mundial de São Paulo aconteceram no skate adaptado.</p>
+
+<p>Felipe Nunes conquistou o título mundial do street, liderando um pódio inteiramente brasileiro. Kauê Augusto ficou com a medalha de prata, enquanto David Soares conquistou o bronze.</p>
+
+<p>No park, modalidade que estreou na competição mundial adaptada, Vini Sardi garantiu o título, deixando o norte-americano Robert Glover na segunda colocação. Outro brasileiro, Ítalo Romano, conquistou a medalha de bronze.</p>
+
+<p>Os resultados reforçaram o protagonismo brasileiro no desenvolvimento internacional do paraskate e ampliaram a representatividade do país nas competições organizadas pela World Skate.</p>
+
+<p><strong>Gui Khury amplia coleção de títulos nos X Games</strong></p>
+
+<p>Aos 17 anos, Gui voltou a escrever seu nome na história dos X Games, uma das competições mais tradicionais dos esportes radicais.</p>
+
+<p>O paranaense conquistou, em julho, na cidade de Chiba, no Japão, sua 12ª medalha de ouro na competição, ao vencer a disputa de melhor manobra do skate vertical executando um 900, movimento que consiste em duas voltas e meia em torno do próprio eixo.</p>
+
+<p>Semanas depois, em Nova Orleans, nos Estados Unidos, Gui voltou a subir ao lugar mais alto do pódio com um kickflip body varial 900.</p>
+
+<p>A conquista representou sua oitava vitória consecutiva na prova de melhor manobra do vertical e a nona da carreira nessa especialidade.</p>
+
+<p>Com o resultado, o brasileiro chegou às seguintes marcas nos X Games:</p>
+
+<ul>
+<li>13 medalhas de ouro na carreira.</li>
+<li>20 medalhas conquistadas no total.</li>
+<li>Nove títulos na prova de melhor manobra do vertical.</li>
+<li>Oito vitórias consecutivas na especialidade.</li>
+</ul>
+
+<p>Gui também se tornou o adolescente com mais medalhas de ouro e mais medalhas no total da história dos X Games.</p>
+
+<p><strong>X Games estreia novo formato de competição</strong></p>
+
+<p>Uma das principais novidades do calendário internacional foi a estreia da X Games League, que incorporou a disputa por equipes ao tradicional evento de esportes de ação.</p>
+
+<p>A competição reuniu atletas de diferentes modalidades, incluindo skate, BMX e motocross freestyle, representando equipes que acumularam pontos ao longo da temporada.</p>
+
+<p>Gui Khury defendeu o XC São Paulo e chegou ao último dia de competição disputando o prêmio de atleta mais valioso da temporada, o MVP, com a japonesa Mizuho Hasegawa.</p>
+
+<p>A skatista de apenas 15 anos acabou ficando com a premiação individual após conquistar oito medalhas em nove provas disputadas, sendo dois ouros, cinco pratas e um bronze.</p>
+
+<p>Na disputa coletiva, o XC New York conquistou o título inaugural ao superar o XC Tokyo por 2.640 a 2.630 pontos, em uma decisão definida na última prova da competição.</p>
+
+<p>A equipe campeã recebeu uma premiação de US$ 500 mil.</p>
+
+<p>Outro brasileiro que comemorou uma conquista importante foi Luigi Cini, que garantiu sua primeira medalha nos X Games ao terminar na terceira colocação do skate vertical em Nova Orleans.</p>
+
+<p><strong>Mundial do Paraguai consagra novas estrelas</strong></p>
+
+<p>Em outubro, Assunção, no Paraguai, recebeu o World Skate Games de 2026, evento que reuniu diferentes modalidades dos esportes sobre rodas e definiu os campeões mundiais da temporada.</p>
+
+<p>O japonês Ginwoo Onodera conquistou o título do street masculino, superando o sul-coreano Juni Kang, e o compatriota Taiga Nagai, terceiro colocado.</p>
+
+<p>O brasileiro Giovanni Vianna esteve na disputa por uma medalha, mas errou suas três tentativas de manobras individuais e terminou na quarta colocação. Ivan Monteiro ficou em sexto.</p>
+
+<p>No feminino, Yumeka Oda conquistou o título mundial, seguida pela australiana Chloe Covell e pela japonesa Coco Yoshizawa.</p>
+
+<p>A melhor brasileira na decisão foi Maria Lúcia Rocha, que terminou na quinta colocação. Bicampeã mundial em 2022 e 2024, Rayssa Leal competiu com uma lesão no tornozelo e encerrou sua participação em sétimo lugar.</p>
+
+<p><strong>Gui Khury conquista duas medalhas no Mundial</strong></p>
+
+<p>Se o Brasil não conseguiu subir ao pódio no street, Gui Khury voltou a demonstrar sua versatilidade ao conquistar medalhas em duas modalidades diferentes no Paraguai.</p>
+
+<p>No skate vertical, o brasileiro chegou a liderar a decisão, mas acabou ficando com a medalha de prata após a interrupção da competição devido à chuva.</p>
+
+<p>A organização decidiu validar os resultados registrados até aquele momento, impedindo que Gui realizasse sua última apresentação. O norte-americano JD Sanchez conquistou o título com 274,60 pontos, contra 262,25 do brasileiro.</p>
+
+<p>No park, Gui garantiu a medalha de bronze com 92,15 pontos. O espanhol Egoitz Bijueska voltou a conquistar o título mundial, repetindo o resultado obtido em São Paulo, enquanto Tom Schaar ficou com a prata.</p>
+
+<p>Augusto Akio terminou na quarta colocação, e Kalani Konig ficou em oitavo.</p>
+
+<p>No feminino, a japonesa Mizuho Hasegawa superou a britânica Sky Brown e a compatriota Cocona Hiraki. A brasileira Raicca Ventura terminou na sétima posição.</p>
+
+<p>Mizuho também conquistou o título mundial do skate vertical, coroando uma temporada em que se destacou em diferentes modalidades.</p>
+
+<!-- ANÚNCIO (ARTIGO - MEIO) -->
+<div class="ad-slot" aria-label="Espaço para anúncio (artigo - meio)">
+<!-- Display-Article-Meio -->
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-4145492637375431"
+data-ad-slot="8702501261"
+data-ad-format="auto"
+data-full-width-responsive="false"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+<p><strong>Rayssa Leal supera lesões</strong></p>
+
+<p>Uma das principais referências do skate brasileiro, Rayssa Leal viveu uma temporada marcada por importantes conquistas e problemas físicos.</p>
+
+<p>A maranhense, que completou 18 anos em 2026, enfrentou lesões no joelho e no tornozelo e encerrou o ano sem conquistar medalhas nas duas edições do Campeonato Mundial da World Skate.</p>
+
+<p>Apesar das dificuldades, voltou a demonstrar sua força na SLS.</p>
+
+<p>Nas três etapas regulares em que competiu, Rayssa conquistou dois títulos e um segundo lugar.</p>
+
+<ul>
+<li>Sydney (Austrália) – Campeã.</li>
+<li>Rio de Janeiro (Brasil) – Campeã.</li>
+<li>Tóquio (Japão) – Vice-campeã.</li>
+</ul>
+
+<p>Já em novembro, a brasileira protagonizou uma das decisões mais equilibradas da temporada ao conquistar a etapa de Utsunomiya, no Japão, da Copa do Mundo de skate street.</p>
+
+<p>Rayssa somou 176,03 pontos e superou duas de suas principais adversárias por menos de um ponto. Chloe Covell terminou na segunda colocação, com 175,13, enquanto a campeã olímpica Coco Yoshizawa ficou com o bronze, com 175,11.</p>
+
+<p>A conquista também garantiu à brasileira 80 mil pontos nos rankings mundial e olímpico, em um importante resultado na caminhada para os Jogos Olímpicos de Los Angeles. </p>
+
+<p><strong>Circuito brasileiro revela novos protagonistas</strong></p>
+
+<p>No cenário nacional, uma das novidades foi a realização da primeira temporada do Circuito Banco do Brasil de Skate, com disputas profissionais de street e park.</p>
+
+<p>A etapa decisiva aconteceu em Salvador, na Bahia, e reuniu mais de 10 mil pessoas em dois dias de competição.</p>
+
+<p>Um dos grandes destaques foi Maria Lúcia Rocha. Depois de terminar na quinta colocação do Mundial de Assunção, a gaúcha conquistou o título do circuito nacional de street e encerrou a temporada na liderança do ranking profissional brasileiro.</p>
+
+<p>No masculino, Wallace Gabriel garantiu o título geral do circuito graças à regularidade apresentada ao longo das etapas.</p>
+
+<p>Os dois campeões do street também conquistaram vagas em uma etapa da Street League de 2027.</p>
+
+<p>Campeões do Circuito Banco do Brasil de Skate 2026:</p>
+
+<ul>
+<li>Street masculino – Wallace Gabriel.</li>
+<li>Street feminino – Maria Lúcia Rocha.</li>
+<li>Park masculino – Nicolas Falcão.</li>
+<li>Park feminino – Fernanda Galdino. </li>
+</ul>
+
+<p><strong>STU National consagra Pedro Barros e revela novos talentos</strong></p>
+
+<p>Um dos principais circuitos do skate brasileiro, o STU, realizou cinco etapas do National em 2026, passando por quatro estados e reunindo diferentes gerações da modalidade.</p>
+
+<p>A temporada começou em março, na Orla do Guaíba, em Porto Alegre, com as conquistas de Pedro Barros e Raicca Ventura no park. Na segunda etapa, em Criciúma, Maria Lúcia Rocha, Wallace Gabriel e Pedro Vita conquistaram seus primeiros títulos no circuito.</p>
+
+<p>As disputas passaram ainda por Florianópolis e Cuiabá antes da grande decisão, realizada entre os dias 3 e 5 de julho, no recém-inaugurado Skatepark do Subúrbio, em Salvador.</p>
+
+<p>Um dos grandes destaques da temporada foi Maria Lúcia Rocha. A gaúcha venceu quatro das cinco etapas do street feminino.</p>
+
+<p>No masculino, Sebastian Simonetto conquistou o título em Salvador e garantiu também o primeiro lugar na classificação geral da temporada.</p>
+
+<p>No park, os títulos ficaram com dois representantes brasileiros nas Olimpíadas. Pedro Barros encerrou o circuito na primeira colocação, enquanto Dora Varella garantiu a conquista feminina.</p>
+
+<p>O paraskate também teve espaço no calendário, com títulos de David Soares e Vini Sardi. </p>
+
+<p><strong>Gui Khury também brilha no STU Pro Tour</strong></p>
+
+<p>Além das disputas nacionais, o STU promoveu seu circuito internacional, reunindo alguns dos principais nomes do skate mundial em território brasileiro.</p>
+
+<p>Entre os grandes momentos da temporada esteve a apresentação de Gui Khury na etapa de Brasília, realizada em setembro, no Parque da Cidade Sarah Kubitschek.</p>
+
+<p>O paranaense conquistou o título do skate vertical com 97,20 pontos em sua última tentativa e alcançou uma marca inédita na carreira ao receber notas superiores a 90 pontos em todas as voltas de uma mesma final.</p>
+
+<p>A temporada internacional teve seu encerramento em dezembro, na etapa tradicional da  Praça Duó, no Rio de Janeiro, com a participação de campeões mundiais, medalhistas olímpicos e representantes da nova geração do skate brasileiro. </p>
+
+<p>A australiana Chloe Covell conquistou o título do street feminino e encerrou uma sequência de cinco conquistas consecutivas de Rayssa Leal na competição.</p>
+
+<p>A brasileira ficou com a segunda colocação, enquanto a espanhola Natalia Muñoz completou o pódio.</p>
+
+<p>Nas disputas masculinas, outros dois brasileiros ficaram próximos do título. Luigi Cini conquistou a prata no park, após ser ultrapassado na última volta pelo norte-americano Tate Carew, enquanto Matheus Mendes terminou em segundo no street.</p>
+
+<p><strong>Japão domina o Super Crown&#xA0;</strong></p>
+
+<p>O último grande compromisso internacional do skate street em 2026 aconteceu no dia 13 de dezembro, no Ginásio do Ibirapuera, em São Paulo, com a realização do SLS Super Crown World Championship.</p>
+
+<p>Atual tetracampeã da competição, Rayssa Leal chegou à decisão buscando o quinto título consecutivo. Entretanto, uma lesão na mão esquerda e uma sequência de quedas comprometeram o desempenho da brasileira, que terminou na quarta colocação.</p>
+
+<p>Campeã mundial no Paraguai, Yumeka Oda conquistou pela primeira vez o Super Crown e devolveu ao Japão um título feminino que o país não conquistava desde 2017.</p>
+
+<p>No masculino, o japonês Sora Shirai, vice-campeão em 2025, conquistou seu primeiro título da competição.</p>
+
+<p>Campeão em 2023, Giovanni Vianna garantiu a presença brasileira no pódio com a terceira colocação.</p>
+
+<p><strong>Thrasher faz história na escolha dos skatistas do ano</strong></p>
+
+<p>Fora das competições, uma das principais novidades de 2026 aconteceu na tradicional eleição do Skater of the Year (SOTY), promovida pela revista norte-americana Thrasher.</p>
+
+<p>Pela primeira vez, a premiação reconheceu dois skatistas na mesma edição, com vencedores nas categorias masculina e feminina.</p>
+
+<p>O norte-americano Dylan Jaeb conquistou o reconhecimento após uma temporada marcada pela profissionalização na equipe Quasi, pelas aparições em capas da revista e pelas manobras registradas nas ruas.</p>
+
+<p>Entre os momentos de maior repercussão esteve um switch 360 flip realizado na famosa escadaria de Wallenberg, em São Francisco, nos Estados Unidos.</p>
+
+<p>No feminino, a escolhida foi Chloe Covell. A australiana encerrou o ano reunindo conquistas nas principais competições internacionais e o reconhecimento de uma das publicações mais tradicionais da cultura do skate mundial. </p>
+
+<!-- ANÚNCIO (ARTIGO - FIM) -->
+<div class="ad-slot" aria-label="Espaço para anúncio (artigo - fim)">
+<!-- Display-Article-Meio -->
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-4145492637375431"
+data-ad-slot="8702501261"
+data-ad-format="auto"
+data-full-width-responsive="false"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+<p><strong>Uma nova geração ganha força de olho em Los Angeles 2028</strong></p>
+
+<p>A temporada de 2026 evidenciou o crescimento de uma geração que deverá ocupar papel importante nos próximos anos do skate mundial.</p>
+
+<p>No masculino, o espanhol Egoitz Bijueska conquistou os dois Mundiais de park realizados no ano, enquanto Ginwoo Onodera e Sora Shirai reforçaram a tradição japonesa no street.</p>
+
+<p>Entre as mulheres, Yumeka Oda encerrou a temporada reunindo os títulos do Mundial da World Skate e do Super Crown. Mizuho Hasegawa conquistou títulos mundiais em duas modalidades e foi eleita a melhor atleta da temporada inaugural da X Games League. Chloe Covell, por sua vez, ampliou sua presença tanto nas competições quanto na cultura do skate de rua.</p>
+
+<p>Para o Brasil, o ano mostrou uma diversificação dos principais nomes capazes de disputar títulos internacionais. Além da experiência dos medalhistas olímpicos Rayssa Leal e Augusto Akio, o país contou com o crescimento de Gui Khury, Kalani Konig, Maria Lúcia Rocha e outros integrantes de uma nova geração.</p>
+
+<p>As conquistas de Felipe Nunes e Vini Sardi também ampliaram o alcance dos resultados brasileiros, especialmente em um momento de desenvolvimento das competições internacionais de skate adaptado.</p>
+
+<p>A menos de dois anos dos Jogos Olímpicos de Los Angeles 2028, o skate brasileiro encerra a temporada com desafios importantes diante da força japonesa, do crescimento europeu e da renovação norte-americana e australiana. Ao mesmo tempo, os resultados conquistados em 2026 demonstram que o país mantém representantes competitivos em diferentes modalidades e condições de voltar a disputar medalhas no maior evento esportivo do planeta.</p>
+</article>
+</div>
+</section>
+<!-- SIDEBAR -->
+<aside>
+<div class="card">
+<h2 class="section-title">Agenda do Dia</h2>
+<ul class="agenda-list" id="agendaList">
+<li><div class="time">--:--</div><div class="desc">Carregando agenda.</div></li>
+</ul>
+</div>
+
+
+
+
+<div class="ad-slot sidebar desktop-only-ad" aria-label="Espaço para anúncio (sidebar)">
+<!-- Display-Article-Sidebar -->
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-4145492637375431"
+data-ad-slot="5521804159"
+data-ad-format="auto"
+data-full-width-responsive="false"></ins>
+<script>
+if (window.matchMedia("(min-width: 1025px)").matches) {
+(adsbygoogle = window.adsbygoogle || []).push({});
+}
+</script>
+</div>
+</aside>
+</div>
+</div>
+</main>
+<footer>
+© 2026 Corte dos Esportes |
+<a href="politica.html">Privacidade</a> |
+<a href="contato.html">Contato</a> |
+<a href="sobre.html">Sobre</a> |
+<a href="termos.html">Termos de Uso</a>
+</footer>
+<script>
+const CATEGORY_SLUG = "skate";
+const CATEGORY_NAME = "Skate";
+const AGENDA_JSON_URL = "agenda.json";
+function escapeHtml(str) {
+return String(str || "").replace(/[&<>"']/g, s => ({
+"&": "&amp;",
+"<": "&lt;",
+">": "&gt;",
+'"': "&quot;",
+"'": "&#39;"
+}[s]));
+}
+// Categoria
+const categoryLink = document.getElementById("categoryLink");
+categoryLink.textContent = CATEGORY_NAME;
+categoryLink.href = CATEGORY_SLUG + ".html";
+// Menu ativo
+const menuLinks = document.querySelectorAll("#sportsMenu a");
+menuLinks.forEach(a => {
+if (a.dataset.slug === CATEGORY_SLUG) a.classList.add("active");
+});
+// Agenda automática
+function renderAgenda(items) {
+const list = document.getElementById("agendaList");
+if (!items.length) {
+list.innerHTML = `
+<li>
+<div class="time">--:--</div>
+<div class="desc">Agenda ainda não cadastrada.</div>
+</li>
+`;
+return;
+}
+const ordered = items.slice().sort((a,b) => {
+const ta = String(a.time || "").trim();
+const tb = String(b.time || "").trim();
+return ta.localeCompare(tb);
+});
+list.innerHTML = ordered.map(it => `
+<li>
+<div class="time">${escapeHtml(it.time || "--:--")}</div>
+<div class="desc">${escapeHtml(it.desc || "")}</div>
+</li>
+`).join("");
+}
+async function loadAgenda() {
+try {
+const res = await fetch(AGENDA_JSON_URL, { cache: "no-store" });
+if (!res.ok) throw new Error("Falha ao carregar agenda.json");
+const data = await res.json();
+const items = Array.isArray(data) ? data : (Array.isArray(data.items) ? data.items : []);
+const clean = items
+.filter(x => x && (x.time || x.desc))
+.map(x => ({
+time: String(x.time || "").trim(),
+desc: String(x.desc || "").trim()
+}));
+renderAgenda(clean);
+} catch (e) {
+document.getElementById("agendaList").innerHTML = `
+<li>
+<div class="time">--:--</div>
+<div class="desc">Erro ao carregar agenda.</div>
+</li>
+`;
+}
+}
+loadAgenda();
+</script>
+<!-- JS do compartilhar (único para todas as notícias) -->
+<script src="share.js"></script>
+</body>
+</html>
