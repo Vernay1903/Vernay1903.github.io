@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Retrospectiva Surf: Gabriel Medina conquista o tetra e Brasil domina o Mundial | Corte dos Esportes</title>
+<meta name="description" content="Medina conquistou seu quarto título mundial, Molly Picklum garantiu o bicampeonato consecutivo e o Brasil terminou a temporada com quatro surfistas entre os seis melhores do mundo. No cenário nacional, Douglas Silva alcançou um tricampeonato inédito, enquanto Juliana dos Santos voltou ao topo do surfe brasileiro." />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- ADSENSE (carregar 1x por página) -->
+<script async
+src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4145492637375431"
+crossorigin="anonymous"></script>
+<!-- FAVICON -->
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" href="/favicon.ico">
+<link rel="manifest" href="/site.webmanifest">
+<link
+href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+rel="stylesheet">
+<!-- CSS do compartilhar (único para todas as notícias) -->
+<link rel="stylesheet" href="share.css">
+<style>
+/* ✅ CORREÇÃO: evitar rolagem lateral + evitar texto cortado */
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+height: 100%;
+margin: 0;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+background: #FFFFFF;
+color: #0A1E3A;
+width: 100%;
+max-width: 100%;
+overflow-x: hidden;
+}
+img, video, iframe, embed, object {
+max-width: 100%;
+height: auto;
+}
+ins.adsbygoogle {
+display: block !important;
+width: 100% !important;
+max-width: 100% !important;
+}
+.ad-slot { overflow: hidden; max-width: 100%; }
+/* ESSENCIAL para grid/flex não estourar */
+.layout > section, .layout > aside { min-width: 0; }
+/* Quebra segura (não “corta” frases) */
+h1, .subhead, .meta, article, article p, .desc, .agenda-list, .agenda-list li {
+overflow-wrap: anywhere;
+word-break: break-word;
+hyphens: none;
+max-width: 100%;
+}
+/* ✅ FIM DA CORREÇÃO */
+body {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+main { flex: 1; }
+/* HEADER (STICKY) */
+header {
+background: #0A1E3A;
+padding: 2px 0;
+display: flex;
+align-items: center;
+justify-content: center;
+position: relative;
+z-index: 1000;
+}
+.logo-container {
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 12px;
+min-width: 0;
+}
+.logo-container img {
+width: 420px;
+height: auto;
+}
+@media (min-width: 769px) {
+.logo-container a {
+background: #FFFFFF;
+padding: 0 38px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+}
+.logo-text {
+font-size: 20px;
+font-weight: 700;
+color: #FFFFFF;
+letter-spacing: 0.3px;
+line-height: 1;
+text-decoration: none;
+white-space: nowrap;
+}
+/* MENU (STICKY) */
+.sports-menu {
+background: #FFFFFF;
+padding: 15px;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 12px;
+border-bottom: 1px solid #E5E5E5;
+position: sticky;
+top: 0;
+z-index: 999;
+width: 100%;
+}
+.sports-menu a {
+flex: 1 1 120px;
+max-width: 150px;
+text-align: center;
+padding: 12px 8px;
+border: 1px solid #1E4BA5;
+border-radius: 10px;
+color: #1E4BA5;
+text-decoration: none;
+font-size: 14px;
+font-weight: 600;
+background-color: #FFFFFF;
+transition: 0.3s;
+white-space: nowrap;
+}
+.sports-menu a:hover { background: #1E4BA5; color: #FFFFFF; }
+/* Destaque do esporte atual no menu */
+.sports-menu a.active {
+background: #1E4BA5;
+color: #FFFFFF;
+}
+header, .sports-menu, footer {
+font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+}
+/* LAYOUT */
+.page {
+max-width: 1200px;
+margin: 0 auto;
+padding: 28px 10px 40px;
+box-sizing: border-box;
+}
+.layout {
+display: grid;
+grid-template-columns: 2.3fr 330px;
+gap: 20px;
+align-items: start;
+}
+/* ✅ CORREÇÃO: margin negativo gera overflow lateral */
+aside { margin-right: 0; }
+.card {
+background: #FFFFFF;
+border: 1px solid #E5E5E5;
+border-radius: 14px;
+padding: 18px;
+box-shadow: 0 6px 18px rgba(10,30,58,0.06);
+margin-bottom: 16px;
+}
+h1 {
+font-size: 44px;
+margin: 0 0 10px;
+line-height: 1.15;
+}
+.subhead {
+font-size: 18px;
+margin: 0 0 14px;
+color: #31425F;
+line-height: 1.5;
+}
+.meta {
+font-size: 12px;
+color: #5B6B84;
+margin-bottom: 10px;
+}
+.meta a {
+color: #1E4BA5;
+text-decoration: none;
+font-weight: 700;
+}
+.meta a:hover { text-decoration: underline; }
+/* AD SLOTS (sem texto) */
+.ad-slot {
+margin: 16px 0;
+padding: 0;
+border: none;
+background: transparent;
+box-shadow: none;
+min-height: 64px;
+box-sizing: border-box;
+max-width: 100%;
+overflow: visible;
+text-align: center;
+}
+.ad-slot.sidebar { min-height: 120px; margin: 0; }
+.ad-slot ins.adsbygoogle {
+display: block !important;
+margin: 0 auto !important;
+}
+article p {
+font-size: 16px;
+line-height: 1.8;
+color: #0A1E3A;
+margin: 0 0 16px;
+}
+/* SIDEBAR */
+.section-title {
+margin: 0 0 12px;
+font-size: 18px;
+}
+.agenda-list {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+.agenda-list li {
+display: flex;
+gap: 12px;
+padding: 10px 0;
+border-top: 1px solid #EEF1F5;
+}
+.agenda-list li:first-child { border-top: none; padding-top: 0; }
+.time {
+min-width: 60px;
+font-weight: 700;
+color: #1E4BA5;
+}
+.desc { font-size: 14px; line-height: 1.4; }
+footer {
+background: #0A1E3A;
+text-align: center;
+padding: 20px;
+font-size: 14px;
+color: #FFFFFF;
+}
+footer a {
+color: #FFFFFF;
+text-decoration: none;
+margin: 0 12px;
+white-space: nowrap;
+}
+footer a:hover { color: #1E4BA5; }
+@media (max-width: 1024px) {
+.layout { grid-template-columns: 1fr; }
+aside { margin-right: 0; }
+.desktop-only-ad { display: none !important; }
+}
+@media (max-width: 768px) {
+header {
+padding: 2px 6px;
+background: #FFFFFF;
+border: 2px solid #0A1E3A;
+}
+.logo-container {
+justify-content: center;
+}
+.logo-container img {
+width: calc(100vw - 16px);
+max-width: none;
+height: auto;
+}
+.logo-text {
+font-size: 18px;
+}
+.sports-menu {
+top: 0;
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 10px;
+justify-content: initial;
+}
+.sports-menu a {
+width: 100%;
+max-width: none;
+flex: initial;
+white-space: normal;
+word-break: break-word;
+hyphens: none;
+line-height: 1.15;
+padding: 10px 6px;
+font-size: 13px;
+}
+.sports-menu a[data-slug="automobilismo"] {
+white-space: nowrap;
+}
+h1 { font-size: 34px; }
+.ad-slot {
+width: 100%;
+max-width: 100%;
+margin: 18px auto;
+text-align: center;
+}
+.ad-slot ins.adsbygoogle,
+.ad-slot iframe {
+display: block !important;
+margin-left: auto !important;
+margin-right: auto !important;
+max-width: 100% !important;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo-container">
+<a href="index.html" aria-label="Corte dos Esportes">
+<picture>
+<source media="(max-width: 768px)" srcset="logo-mobile.png">
+<img src="logo-mobile.png" alt="Corte dos Esportes" width="3318" height="474"
+decoding="async">
+</picture>
+</a>
+</div>
+</header>
+<div class="sports-menu" id="sportsMenu">
+<a href="index.html" data-slug="inicio">Início</a>
+<a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+<a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+<a href="basquete.html" data-slug="basquete">Basquete</a>
+<a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+<a href="futebol.html" data-slug="futebol">Futebol</a>
+<a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+<a href="futsal.html" data-slug="futsal">Futsal</a>
+<a href="handebol.html" data-slug="handebol">Handebol</a>
+<a href="lutas.html" data-slug="lutas">Lutas</a>
+<a href="skate.html" data-slug="skate">Skate</a>
+<a href="surf.html" data-slug="surf">Surf</a>
+<a href="tenis.html" data-slug="tenis">Tênis</a>
+<a href="volei.html" data-slug="volei">Vôlei</a>
+<a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+<main>
+<div class="page">
+<div class="layout">
+<!-- ARTIGO -->
+<section>
+<div class="card">
+<h1 id="articleTitle">Retrospectiva Surf: Gabriel Medina conquista o tetra e Brasil domina o Mundial</h1>
+<p class="subhead" id="articleExcerpt">Medina conquistou seu quarto título mundial, Molly Picklum garantiu o bicampeonato consecutivo e o Brasil terminou a temporada com quatro surfistas entre os seis melhores do mundo. No cenário nacional, Douglas Silva alcançou um tricampeonato inédito, enquanto Juliana dos Santos voltou ao topo do surfe brasileiro.</p>
+<div class="meta">
+Por Corte dos Esportes · <span id="articleDate">28/12/2026</span> ·
+Categoria: <a id="categoryLink" href="#">Surf</a>
+</div>
+<!-- COMPARTILHAR (CARREGA DO share.js) -->
+<div class="share-wrap">
+<button class="share-btn" id="shareBtn" type="button">Compartilhar</button>
+<button class="share-btn" id="copyBtn" type="button">Copiar link</button>
+<span class="share-msg" id="shareMsg" aria-live="polite"></span>
+</div>
+<article id="articleBody">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ImageObject",
+  "contentUrl": "https://cortedosesportes.com.br/Molly,%20Gabriel_26PipeCT__M3A9936_Tony%20Heff.jpg",
+  "caption": "Molly Picklum e Gabriel Medina foram os campeões mundiais de 2026.",
+  "description": "Molly Picklum e Gabriel Medina segurando os troféus mundiais de surfe na praia de Pipeline, no Havaí.",
+  "width": 6337,
+  "height": 4227,
+  "license": "https://photos.worldsurfleague.com/library/show/C0000f4YOk.LjbUU/G0000zdoFDDWZu6g",
+  "acquireLicensePage": "https://photos.worldsurfleague.com/library/show/C0000f4YOk.LjbUU/G0000zdoFDDWZu6g",
+  "creditText": "Foto: Tony Heff/World Surf League.",
+  "creator": {
+    "@type": "Person",
+    "name": "Tony Heff"
+  },
+  "copyrightNotice": "© 2026 World Surf League. Foto: Tony Heff/World Surf League."
+}
+</script>
+<figure style="margin:6px auto 22px;max-width:760px;">
+<img src="Molly, Gabriel_26PipeCT__M3A9936_Tony Heff.jpg" alt="Molly Picklum e Gabriel Medina segurando os troféus mundiais de surfe na praia de Pipeline, no Havaí." width="6337" height="4227" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;border-radius:10px;">
+<figcaption style="margin:4px 2px 0;font-size:0.72rem;line-height:1.35;color:#7A879A;text-align:right;">Molly Picklum e Gabriel Medina foram os campeões mundiais de 2026. Foto: Tony Heff/<a href="https://www.worldsurfleague.com/" target="_blank" rel="noopener noreferrer" style="color:inherit;">World Surf League</a>.</figcaption>
+</figure>
+<p>O ano de 2026 entrou para a história do surfe mundial. Na temporada em que o circuito profissional completou 50 anos, a modalidade recuperou parte de suas tradições, acompanhou o retorno de grandes campeões e testemunhou mais uma demonstração de força da geração brasileira que mudou a história do esporte na última década.</p>
+
+<p>O grande protagonista foi Gabriel Medina. Depois de passar uma temporada inteira afastado das competições, o brasileiro retornou à elite do surfe mundial e conquistou seu quarto título, igualando uma marca que não era alcançada por um novo integrante do grupo de tetracampeões masculinos desde 1996.</p>
+
+<p>Entre as mulheres, a australiana Molly Picklum confirmou sua condição de principal nome da atual geração ao conquistar o segundo título mundial consecutivo, superando na decisão uma das maiores surfistas de todos os tempos.</p>
+
+<p>A temporada também foi marcada pelo crescimento de Leonardo Fioravanti, pelas conquistas de Miguel Pupo, pelo melhor ano da carreira de Luana Silva e por resultados históricos no Circuito Brasileiro de Surfe Profissional.</p>
+
+<!-- ANÚNCIO (ARTIGO - TOPO) -->
+<div class="ad-slot" aria-label="Espaço para anúncio (artigo - topo)">
+<!-- Display-Article-Meio -->
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-4145492637375431"
+data-ad-slot="8702501261"
+data-ad-format="auto"
+data-full-width-responsive="false"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+<p><strong>Circuito Mundial completa 50 anos e resgata antigas tradições</strong></p>
+
+<p>A WSL promoveu mudanças importantes para a temporada deste ano. Depois de cinco edições consecutivas com a definição dos títulos mundiais por meio do WSL Finals, a entidade voltou a adotar o sistema de pontos corridos.</p>
+
+<p>Com a mudança, o desempenho acumulado ao longo da temporada voltou a determinar os campeões mundiais, valorizando a regularidade dos atletas nas diferentes condições de ondas encontradas pelo planeta.</p>
+
+<p>Outra alteração foi a eliminação das baterias de repescagem, aumentando a importância de cada confronto desde as primeiras fases das competições.</p>
+
+<p>O Championship Tour contou com 12 etapas, começando em Bells Beach, na Austrália, e terminando em Pipeline, no Havaí. A etapa prevista para os Emirados Árabes Unidos acabou cancelada.</p>
+
+<p>A temporada também marcou a estreia das Filipinas no calendário da elite mundial e o retorno de Pipeline como palco da definição dos campeões.</p>
+
+<p>A escolha das tradicionais ondas havaianas ganhou um significado especial justamente no ano em que o circuito mundial profissional comemorou cinco décadas de existência.</p>
+
+<p><strong>Gabriel Medina conquista o tetracampeonato mundial</strong></p>
+
+<p>Poucos atletas começaram 2026 cercados de tantas expectativas quanto Gabriel Medina. O brasileiro havia perdido toda a temporada de 2025 em razão de uma lesão no peitoral que exigiu intervenção cirúrgica e um longo período de recuperação.</p>
+
+<p>Para o retorno às competições, Medina passou a contar com a orientação de Adriano de Souza, o Mineirinho, campeão mundial em 2015 e um dos responsáveis pela consolidação da geração brasileira no circuito internacional.</p>
+
+<p>Logo na abertura da temporada, em Bells Beach, Medina chegou à semifinal. Na etapa seguinte, em Margaret River, avançou à decisão e recuperou a liderança do ranking mundial pela primeira vez desde a conquista do tricampeonato, em 2021.</p>
+
+<p>Embora tenha passado boa parte do campeonato sem conquistar uma etapa, o paulista acumulou resultados expressivos e permaneceu entre os principais candidatos ao título.</p>
+
+<p>A primeira vitória veio justamente na reta final da temporada, nas Filipinas. Depois de superar Yago Dora, Medina derrotou o australiano Jack Robinson na decisão, em uma apresentação que incluiu um tubo avaliado em 9,43 pontos.</p>
+
+<p>Foi sua primeira conquista de etapa do Circuito Mundial desde 2023.</p>
+
+<p>A regularidade permitiu que o brasileiro chegasse à última etapa do campeonato dependendo apenas dos próprios resultados para conquistar o título mundial.</p>
+
+<p><strong>Pipeline consagra um dos maiores surfistas da história</strong></p>
+
+<p>A confirmação do tetracampeonato aconteceu em 19 de dezembro, no Havaí. Depois de avançar pelas primeiras fases e acompanhar a eliminação de Yago Dora, Medina entrou nas quartas de final sabendo que uma vitória seria suficiente para assegurar o título.</p>
+
+<p>O adversário era o australiano Ethan Ewing, que chegou a conseguir uma onda de 9,00 pontos. Medina, entretanto, foi superior no somatório das duas melhores ondas e venceu por 12,50 a 10,27.</p>
+
+<p>Com o resultado, o brasileiro garantiu matematicamente o título mundial, 12 anos depois de conquistar seu primeiro campeonato, também em Pipeline.</p>
+
+<p>Medina ainda disputou a semifinal da etapa, mas acabou eliminado pelo italiano Leonardo Fioravanti que acabou sendo campeão do Pipe Master.</p>
+
+<p>Aos 32 anos, o paulista passou a integrar um grupo extremamente restrito da história do surfe masculino profissional.</p>
+
+<p>Maiores campeões mundiais do surfe masculino:</p>
+
+<ul style="list-style-type:disc;padding-left:1.5em;">
+<li>Kelly Slater (Estados Unidos) – 11 títulos.</li>
+<li>Mark Richards (Austrália) – 4 títulos.</li>
+<li>Gabriel Medina (Brasil) – 4 títulos.</li>
+</ul>
+
+<p>Campeão em 2014, 2018, 2021 e 2026, Medina tornou-se o primeiro brasileiro a conquistar quatro títulos mundiais e apenas o terceiro homem a alcançar essa marca em cinco décadas de circuito profissional.</p>
+
+<p><strong>Brazilian Storm mantém hegemonia mundial</strong></p>
+
+<p>O tetracampeonato de Medina foi o principal resultado de uma temporada marcada pelo desempenho coletivo dos brasileiros.</p>
+
+<p>A Brazilian Storm esteve presente em nove das 12 finais masculinas do Circuito Mundial, igualando o recorde histórico de participações brasileiras em decisões de etapas em uma mesma temporada.</p>
+
+<p>Ao todo, foram cinco vitórias, com quatro surfistas diferentes conquistando troféus.</p>
+
+<p>Miguel Pupo foi o brasileiro com mais títulos de etapas no ano. O paulista começou a temporada vencendo em Bells Beach e voltou a subir ao lugar mais alto do pódio em Trestles, na Califórnia, quando derrotou o japonês Kanoa Igarashi em uma virada nos momentos finais da bateria.</p>
+
+<p>Ítalo Ferreira conquistou a etapa de Raglan, na Nova Zelândia, superando o australiano Morgan Cibilic. A vitória também colocou o campeão olímpico na liderança do ranking mundial naquele momento da temporada.</p>
+
+<p>Yago Dora, por sua vez, proporcionou uma das maiores festas do ano para a torcida brasileira ao conquistar a etapa de Saquarema, no Rio de Janeiro.</p>
+
+<p>O desempenho coletivo fez com que o Brasil fechasse o campeonato com quatro representantes entre os seis primeiros colocados do ranking mundial masculino.</p>
+
+<p><strong>Leonardo Fioravanti faz história para o surfe italiano</strong></p>
+
+<p>Entre os estrangeiros, um dos grandes destaques de 2026 foi Leonardo Fioravanti. Aos 29 anos, o italiano viveu a melhor temporada de sua carreira e tornou-se um dos principais adversários dos brasileiros na disputa pelo título mundial.</p>
+
+<p>Em El Salvador, conquistou sua primeira vitória em uma etapa da elite. Posteriormente, tornou-se o primeiro representante da Itália a assumir a liderança do ranking mundial de surfe.</p>
+
+<p>O melhor momento, entretanto, aconteceu em Pipeline, local que também guarda uma das lembranças mais difíceis de sua trajetória profissional. Em 2015, Fioravanti sofreu uma grave lesão nas costas durante uma competição nas ondas havaianas.</p>
+
+<p>Onze anos depois, conquistou o tradicional Pipe Masters após eliminar Ítalo Ferreira nas quartas de final e Gabriel Medina na semifinal.</p>
+
+<p>Na decisão, empatou com o norte-americano Griffin Colapinto em 15,10 pontos, mas ficou com o título pelo critério de desempate, graças à melhor nota individual da bateria, um 8,10.</p>
+
+<p>O resultado garantiu ao italiano o vice-campeonato mundial.</p>
+
+<p><strong>Molly Picklum conquista o bicampeonato no feminino</strong></p>
+
+<p>Se o surfe masculino terminou a temporada com o retorno de um antigo campeão ao topo, a disputa feminina confirmou a continuidade do domínio de Molly Picklum.</p>
+
+<p>A australiana de 24 anos conquistou seu segundo título mundial consecutivo em uma temporada que reuniu seis campeãs mundiais na elite feminina, número recorde na história da competição.</p>
+
+<p>Picklum começou o campeonato com o segundo lugar em Bells Beach e permaneceu entre as cinco primeiras colocadas durante toda a temporada.</p>
+
+<p>Depois de alcançar as semifinais em El Salvador e Trestles, conquistou a etapa de Portugal, nas ondas de Supertubos, recuperando a liderança do ranking.</p>
+
+<p>A decisão do campeonato aconteceu em um confronto direto contra a pentacampeã mundial Carissa Moore, na final do Pipe Masters.</p>
+
+<p>Em condições difíceis, a australiana conseguiu completar duas ondas e venceu a havaiana conquistando simultaneamente a etapa e o campeonato.</p>
+
+<p>Picklum tornou-se a primeira mulher da história a conquistar um título mundial nas ondas de Pipeline. Também chegou à sexta vitória de sua carreira em etapas da elite.</p>
+
+<p><strong>Carissa Moore retorna após dois anos</strong></p>
+
+<p>A campanha de Carissa Moore foi uma das histórias mais marcantes da temporada feminina.</p>
+
+<p>Depois de duas temporadas afastada do circuito regular, período em que se tornou mãe, a havaiana retornou à elite por meio de um convite da WSL.</p>
+
+<p>Aos 34 anos, Moore voltou a competir em alto nível, conquistou as etapas da Nova Zelândia e de El Salvador e alcançou a marca de 30 vitórias em etapas do Circuito Mundial.</p>
+
+<p>A pentacampeã chegou à última bateria da temporada com a possibilidade de conquistar seu sexto título mundial, mas acabou superada por Molly Picklum.</p>
+
+<p>Outro nome importante da história da modalidade também voltou a comemorar uma conquista em 2026. A australiana Stephanie Gilmore derrotou a brasileira Luana Silva na decisão de Gold Coast, em uma temporada que reuniu diferentes gerações de campeãs mundiais.</p>
+
+<p><strong>Luana Silva termina o ano entre as quatro melhores do mundo</strong></p>
+
+<p>O surfe feminino brasileiro teve em Luana sua principal representante no cenário internacional.</p>
+
+<p>Aos 22 anos, a surfista realizou a melhor campanha de sua carreira no Championship Tour e alcançou, pela primeira vez, a liderança do ranking mundial.</p>
+
+<p>O feito aconteceu em maio, depois do segundo lugar na etapa de Gold Coast, na Austrália. Naquele momento, Luana acumulava dois vice-campeonatos e um quinto lugar nas três primeiras etapas da temporada.</p>
+
+<p>A liderança também proporcionou uma imagem histórica para o esporte brasileiro, com Luana Silva e Gabriel Medina ocupando simultaneamente a primeira posição dos rankings feminino e masculino.</p>
+
+<p>Na reta final do campeonato, a brasileira voltou a se destacar em Pipeline. Depois de eliminar a norte-americana Caitlin Simmers nas quartas de final, acabou derrotada por Carissa Moore na semifinal.</p>
+
+<p>O terceiro lugar na etapa havaiana garantiu a Luana a quarta colocação no ranking mundial de 2026, o melhor resultado de sua trajetória profissional.</p>
+
+<!-- ANÚNCIO (ARTIGO - MEIO) -->
+<div class="ad-slot" aria-label="Espaço para anúncio (artigo - meio)">
+<!-- Display-Article-Meio -->
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-4145492637375431"
+data-ad-slot="8702501261"
+data-ad-format="auto"
+data-full-width-responsive="false"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+<p><strong>Austrália domina o Mundial da ISA&#xA0;</strong></p>
+
+<p>Outra das principais competições do calendário internacional de 2026 foi o ISA World Surfing Games, organizado pela Associação Internacional de Surfe (ISA), entidade responsável pela modalidade no movimento olímpico.</p>
+
+<p>Disputado nas ondas de Punta Rocas, no Peru, o campeonato reuniu 230 surfistas de 52 países e marcou o início da disputa pelas vagas para os Jogos Olímpicos de Los Angeles 2028.</p>
+
+<p>A Austrália foi a grande protagonista da competição. Além de conquistar o bicampeonato mundial por equipes, o país garantiu os títulos individuais masculino e feminino.</p>
+
+<p>Entre os homens, Ethan Ewing protagonizou uma das melhores atuações da temporada internacional. Na decisão, o australiano conseguiu a única nota 10 de toda a competição e, com outra onda avaliada em 9,17, alcançou o impressionante somatório de 19,17 pontos dos 20 possíveis.</p>
+
+<p>O peruano Lucca Mesinas conquistou a medalha de prata, enquanto seu compatriota Miguel Tudela ficou com o bronze.</p>
+
+<p>Na disputa feminina, a grande sensação foi a australiana Leihani Zoric. Com apenas 14 anos, a jovem tornou-se a campeã mais nova da história do ISA World Surfing Games.</p>
+
+<p>Zoric, que já havia conquistado o Mundial Júnior em 2025, aos 13 anos, superou a francesa Johanne Defay na decisão. A espanhola Janire González-Etxabarri, campeã da edição anterior, completou o pódio com a medalha de bronze.</p>
+
+<p><strong>Brasil fica sem medalhas e adia classificação olímpica</strong></p>
+
+<p>Mesmo contando com alguns dos principais nomes do Circuito Mundial, a seleção brasileira encerrou sua participação sem medalhas individuais e repetiu o quinto lugar conquistado na edição de 2025.</p>
+
+<p>A equipe masculina foi formada por Yago Dora, Ítalo Ferreira e Miguel Pupo, enquanto Luana Silva, Laura Raupp e Tainá Hinckel representaram o país na competição feminina.</p>
+
+<p>Luana Silva obteve o melhor resultado individual da delegação brasileira, terminando na quinta colocação. Entre os homens, Yago Dora foi o melhor representante do país, encerrando sua participação em sétimo lugar.</p>
+
+<p>Além dos títulos mundiais, a competição distribuiu as primeiras vagas olímpicas para Los Angeles 2028. O Peru garantiu a vaga extra masculina, enquanto a Austrália assegurou a feminina.</p>
+
+<p>O Brasil terá uma nova oportunidade de conquistar as vagas adicionais em 2027.</p>
+
+<p>O resultado no Peru evidenciou um dos desafios do surfe brasileiro para o próximo ciclo olímpico. Apesar da hegemonia construída no circuito profissional da WSL, a seleção encerrou pelo segundo ano consecutivo o Mundial da ISA fora do pódio por equipes, em uma competição que exige regularidade dos seis representantes de cada delegação.</p>
+
+<p><strong>Brasil mantém tradição no Mundial de Longboard&#xA0;</strong></p>
+
+<p>O longboard, uma das modalidades mais tradicionais do surfe, também teve importantes capítulos em 2026. Conhecido pela utilização de pranchas maiores e pela valorização de manobras clássicas, equilíbrio e deslocamentos sobre a prancha, o esporte reuniu alguns dos principais especialistas do mundo em competições internacionais e nacionais.</p>
+
+<p>Em outubro, as ondas de El Sunzal, em El Salvador, receberam o ISA World Longboard Championship, principal competição mundial entre seleções da modalidade.</p>
+
+<p>A França conquistou seu quinto título mundial por equipes, impulsionada pelo desempenho de Alice Lemoigne, que se sagrou tricampeã mundial individual. Entre os homens, o peruano Benoit Clemente conquistou o bicampeonato, repetindo o feito alcançado em 2019.</p>
+
+<p>O brasileiro Alexandre Escobar foi o principal destaque da delegação nacional. O capixaba terminou na sexta colocação e garantiu sua classificação para os Jogos Pan-Americanos de Lima 2027, no Peru.</p>
+
+<p>O Brasil encerrou a competição na quarta posição por equipes, e mantendo uma impressionante regularidade. A seleção brasileira esteve no pódio em todas as sete edições do Mundial de Longboard da ISA, acumulando uma medalha de prata e seis de cobre.</p>
+
+<p>No circuito profissional da WSL, os norte-americanos Taylor Jensen e Rachael Tilly conquistaram a tradicional etapa de Bells Beach, na Austrália. A disputa pelos títulos mundiais da temporada terá continuidade em janeiro de 2027, com a etapa de La Union, nas Filipinas.</p>
+
+<p>No cenário nacional, Baía Formosa, no Rio Grande do Norte, recebeu as três etapas que definiram os campeões brasileiros da modalidade. Os paulistas Jefson Silva e Luana Soares conquistaram os títulos profissionais masculino e feminino, respectivamente.</p>
+
+<p>Entre os principais destaques das categorias de base esteve a potiguar Hanna Prado, que, com apenas 12 anos, conquistou o título brasileiro sub-18 competindo nas ondas de sua cidade natal. No masculino, o campeão da categoria foi o cearense Mateus Memmola.</p>
+
+<p><strong>Douglas Silva conquista tricampeonato inédito</strong></p>
+
+<p>Enquanto os brasileiros acumulavam conquistas no exterior, o circuito nacional também registrava um feito histórico.</p>
+
+<p>O pernambucano Douglas Silva conquistou o terceiro título consecutivo do Circuito Brasileiro de Surfe Profissional, tornando-se o primeiro atleta a alcançar essa sequência desde a criação da competição, em 1987.</p>
+
+<p>Campeão em 2024 e 2025, Douglas iniciou a temporada de 2026 em situação desfavorável, já que não disputou a etapa de abertura, na Praia da Taíba, no Ceará.</p>
+
+<p>A recuperação começou com a vitória em Porto de Galinhas, em Pernambuco, que o recolocou na disputa pelo campeonato.</p>
+
+<p>A definição aconteceu em 29 de novembro, durante a última etapa do Surf Brasil Pro, na Guarda do Embaú, em Palhoça, Santa Catarina.</p>
+
+<p>Douglas começou o último dia empatado em pontos com o catarinense Lucas Vicente, que levava vantagem nos critérios de desempate.</p>
+
+<p>A confirmação do tricampeonato veio na semifinal, quando o pernambucano derrotou Rafael Teixeira.</p>
+
+<p>Até então, apenas o paranaense Peterson Rosa havia conquistado três títulos brasileiros masculinos profissionais, obtidos em 1994, 1999 e 2000, sem alcançar uma sequência de três temporadas consecutivas.</p>
+
+<p><strong>Juliana dos Santos volta ao topo do surfe brasileiro</strong></p>
+
+<p>Na disputa feminina, a cearense Juliana dos Santos conquistou seu segundo título brasileiro profissional, repetindo o feito alcançado em 2024.</p>
+
+<p>Revelada na comunidade do Titanzinho, em Fortaleza, Juliana começou a temporada vencendo a etapa da Taíba, no Ceará, e conquistou o segundo lugar em Porto de Galinhas.</p>
+
+<p>Na etapa decisiva, entretanto, a surfista acabou eliminada ainda na repescagem e passou a depender dos resultados das concorrentes.</p>
+
+<p>A confirmação do título aconteceu quando Luara Mandelli derrotou Tainá Hinckel na semifinal.</p>
+
+<p>Curiosamente, a campeã brasileira não estava na praia no momento da definição. Depois de ser eliminada, permaneceu na pousada e recebeu pelo WhatsApp a notícia de que havia conquistado o bicampeonato nacional.</p>
+
+<!-- ANÚNCIO (ARTIGO - FIM) -->
+<div class="ad-slot" aria-label="Espaço para anúncio (artigo - fim)">
+<!-- Display-Article-Meio -->
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-4145492637375431"
+data-ad-slot="8702501261"
+data-ad-format="auto"
+data-full-width-responsive="false"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+<p><strong>Brasil conquista nove dos últimos 12 títulos mundiais masculinos</strong></p>
+
+<p>O tetracampeonato de Gabriel Medina ampliou uma das maiores sequências de domínio de um país na história recente do surfe mundial.</p>
+
+<p>Desde 2014, quando o paulista conquistou o primeiro título mundial masculino do Brasil, foram disputadas 12 edições do campeonato, com nove conquistas brasileiras.</p>
+
+<p>O país venceu 75% dos títulos colocados em disputa nesse período, contando com cinco campeões diferentes.</p>
+
+<p>Títulos mundiais brasileiros de surfe masculino:</p>
+
+<ul style="list-style-type:disc;padding-left:1.5em;">
+<li>2014 – Gabriel Medina.</li>
+<li>2015 – Adriano de Souza.</li>
+<li>2018 – Gabriel Medina.</li>
+<li>2019 – Ítalo Ferreira.</li>
+<li>2021 – Gabriel Medina.</li>
+<li>2022 – Filipe Toledo.</li>
+<li>2023 – Filipe Toledo.</li>
+<li>2025 – Yago Dora.</li>
+<li>2026 – Gabriel Medina.</li>
+</ul>
+
+<p>O único estrangeiro a conquistar o campeonato nesse intervalo foi o havaiano John John Florence, vencedor das temporadas de 2016, 2017 e 2024.</p>
+
+<p><strong>Uma temporada que reforçou o protagonismo brasileiro no surfe mundial</strong></p>
+
+<p>Quando Gabriel Medina conquistou o primeiro título mundial brasileiro, em 2014, o país ainda buscava transformar uma geração promissora em uma potência capaz de rivalizar regularmente com australianos, havaianos e norte-americanos.</p>
+
+<p>Doze anos depois, o cenário é completamente diferente. O Brasil encerrou 2026 com um tetracampeão mundial, cinco vitórias em etapas, quatro representantes entre os seis melhores surfistas do planeta e uma brasileira entre as quatro primeiras colocadas do circuito feminino.</p>
+
+<p>A temporada também aproximou diferentes momentos dessa trajetória. Adriano de Souza, campeão mundial um ano depois da primeira conquista de Medina, participou diretamente da preparação do compatriota para o tetracampeonato. Miguel Pupo viveu um de seus melhores anos na elite, enquanto Yago Dora e Ítalo Ferreira permaneceram entre os protagonistas da disputa mundial.</p>
+
+<p>No cenário nacional, o tricampeonato de Douglas Silva e o segundo título de Juliana dos Santos reforçaram a importância do Nordeste na formação de talentos e na história competitiva da modalidade.</p>
+
+<p>Em uma temporada que celebrou os 50 anos do circuito mundial profissional, o desfecho em Pipeline teve um significado especialmente simbólico para o esporte brasileiro. Foi nas mesmas ondas em que iniciou a transformação do surfe nacional, em 2014, que Gabriel Medina voltou a comemorar um título mundial, desta vez consolidado como um dos maiores campeões da história da modalidade.</p>
+
+</article>
+</div>
+</section>
+<!-- SIDEBAR -->
+<aside>
+<div class="card">
+<h2 class="section-title">Agenda do Dia</h2>
+<ul class="agenda-list" id="agendaList">
+<li><div class="time">--:--</div><div class="desc">Carregando agenda.</div></li>
+</ul>
+</div>
+
+
+
+
+<div class="ad-slot sidebar desktop-only-ad" aria-label="Espaço para anúncio (sidebar)">
+<!-- Display-Article-Sidebar -->
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-4145492637375431"
+data-ad-slot="5521804159"
+data-ad-format="auto"
+data-full-width-responsive="false"></ins>
+<script>
+if (window.matchMedia("(min-width: 1025px)").matches) {
+(adsbygoogle = window.adsbygoogle || []).push({});
+}
+</script>
+</div>
+</aside>
+</div>
+</div>
+</main>
+<footer>
+© 2026 Corte dos Esportes |
+<a href="politica.html">Privacidade</a> |
+<a href="contato.html">Contato</a> |
+<a href="sobre.html">Sobre</a> |
+<a href="termos.html">Termos de Uso</a>
+</footer>
+<script>
+const CATEGORY_SLUG = "surf";
+const CATEGORY_NAME = "Surf";
+const AGENDA_JSON_URL = "agenda.json";
+function escapeHtml(str) {
+return String(str || "").replace(/[&<>"']/g, s => ({
+"&": "&amp;",
+"<": "&lt;",
+">": "&gt;",
+'"': "&quot;",
+"'": "&#39;"
+}[s]));
+}
+// Categoria
+const categoryLink = document.getElementById("categoryLink");
+categoryLink.textContent = CATEGORY_NAME;
+categoryLink.href = CATEGORY_SLUG + ".html";
+// Menu ativo
+const menuLinks = document.querySelectorAll("#sportsMenu a");
+menuLinks.forEach(a => {
+if (a.dataset.slug === CATEGORY_SLUG) a.classList.add("active");
+});
+// Agenda automática
+function renderAgenda(items) {
+const list = document.getElementById("agendaList");
+if (!items.length) {
+list.innerHTML = `
+<li>
+<div class="time">--:--</div>
+<div class="desc">Agenda ainda não cadastrada.</div>
+</li>
+`;
+return;
+}
+const ordered = items.slice().sort((a,b) => {
+const ta = String(a.time || "").trim();
+const tb = String(b.time || "").trim();
+return ta.localeCompare(tb);
+});
+list.innerHTML = ordered.map(it => `
+<li>
+<div class="time">${escapeHtml(it.time || "--:--")}</div>
+<div class="desc">${escapeHtml(it.desc || "")}</div>
+</li>
+`).join("");
+}
+async function loadAgenda() {
+try {
+const res = await fetch(AGENDA_JSON_URL, { cache: "no-store" });
+if (!res.ok) throw new Error("Falha ao carregar agenda.json");
+const data = await res.json();
+const items = Array.isArray(data) ? data : (Array.isArray(data.items) ? data.items : []);
+const clean = items
+.filter(x => x && (x.time || x.desc))
+.map(x => ({
+time: String(x.time || "").trim(),
+desc: String(x.desc || "").trim()
+}));
+renderAgenda(clean);
+} catch (e) {
+document.getElementById("agendaList").innerHTML = `
+<li>
+<div class="time">--:--</div>
+<div class="desc">Erro ao carregar agenda.</div>
+</li>
+`;
+}
+}
+loadAgenda();
+</script>
+<!-- JS do compartilhar (único para todas as notícias) -->
+<script src="share.js"></script>
+</body>
+</html>
