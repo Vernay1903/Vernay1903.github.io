@@ -164,7 +164,30 @@
      INICIALIZAÇÃO
   ========================================= */
 
+  const footerOnly = document.currentScript?.hasAttribute("data-footer-only");
+
+  function updateFooterYear() {
+    const year = new Intl.DateTimeFormat("pt-BR", {
+      year: "numeric",
+      timeZone: "America/Sao_Paulo"
+    }).format(new Date());
+    const years = Number(year) > 2026 ? "2026–" + year : "2026";
+
+    document.querySelectorAll("footer").forEach(footer => {
+      const walker = document.createTreeWalker(footer, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) {
+        const node = walker.currentNode;
+        node.data = node.data.replace(
+          /©\s*2026(?:[–-]\d{4})?(?=\s+Corte dos Esportes)/,
+          "© " + years
+        );
+      }
+    });
+  }
+
   function init() {
+    updateFooterYear();
+    if (footerOnly) return;
     initAnalytics();
     initSiteSearch();
     initShare();
