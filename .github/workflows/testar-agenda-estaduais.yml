@@ -14,12 +14,15 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, urllib.request, re
-          for url in ['https://sports.core.api.espn.com/v2/sports/soccer/leagues?limit=1000','https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?dates=20260118&limit=1000&lang=pt&region=br','https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?dates=20270124&limit=1000&lang=pt&region=br']:
+          import concurrent.futures
+          def check(k):
+              slug,day=k
+              url=f'https://site.api.espn.com/apis/site/v2/sports/soccer/bra.camp.{slug}/scoreboard?dates={day}&limit=1000&lang=pt&region=br'
               try:
                   with urllib.request.urlopen(url,timeout=25) as f: data=json.load(f)
-                  print(url, len(data.get('events',[])),data.get('count'))
-                  print(sorted(set(re.findall(r'bra\.[a-z0-9_.-]+',json.dumps(data)))))
-                  for l in data.get('leagues',[]):
-                      if l.get('slug','').startswith('bra.'): print(l['slug'],l['id'],l['name'])
-              except Exception as e: print(str(e))
+                  l=data['leagues'][0]
+                  return (slug,day,l['slug'],l['id'],l['name'],len(data['events']),[e['name'] for e in data['events'][:1]])
+              except Exception as e: return (slug,day,str(e))
+          with concurrent.futures.ThreadPoolExecutor(4) as pool:
+              for result in pool.map(check,[(s,d) for s in ['gaucho','paulista','carioca','mineiro'] for d in ['20260118','20270101','20270117','20270124']]): print(result)
           PY
