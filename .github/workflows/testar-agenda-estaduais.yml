@@ -13,16 +13,146 @@ jobs:
       - name: Identificar ligas brasileiras na ESPN sem publicar
         run: |
           python3 - <<'PY'
-          import json, urllib.request, re
           import concurrent.futures
-          def check(k):
-              slug,day=k
-              url=f'https://site.api.espn.com/apis/site/v2/sports/soccer/bra.camp.{slug}/scoreboard?dates={day}&limit=1000&lang=pt&region=br'
-              try:
-                  with urllib.request.urlopen(url,timeout=25) as f: data=json.load(f)
-                  l=data['leagues'][0]
-                  return (slug,day,l['slug'],l['id'],l['name'],len(data['events']),[e['name'] for e in data['events'][:1]])
-              except Exception as e: return (slug,day,str(e))
-          with concurrent.futures.ThreadPoolExecutor(4) as pool:
-              for result in pool.map(check,[(s,d) for s in ['gaucho','paulista','carioca','mineiro'] for d in ['20260118','20270101','20270117','20270124']]): print(result)
+          import datetime as dt
+          import json
+          import os
+          import re
+          import time
+          import urllib.request
+          from zoneinfo import ZoneInfo
+
+          TZ = ZoneInfo('America/Sao_Paulo')
+          LEAGUES = [
+              ('esp.1', '740', 'La Liga'),
+              ('eng.1', '700', 'Premier League'),
+              ('ger.1', '720', 'Bundesliga'),
+              ('fra.1', '710', 'Ligue 1'),
+              ('ita.1', '730', 'Serie A italiana'),
+              ('uefa.champions', '775', 'UEFA Champions League'),
+              ('uefa.europa', '776', 'UEFA Europa League'),
+              ('uefa.nations', '2395', 'Liga das Nações'),
+              ('bra.copa_do_brazil', None, 'Copa do Brasil'),
+              ('conmebol.libertadores', '783', 'Copa Libertadores'),
+              ('conmebol.sudamericana', '5454', 'Copa Sul-Americana'),
+              ('bra.1', '630', 'Brasileirão Série A'),
+              ('bra.2', '4007', 'Brasileirão Série B'),
+          ]
+
+          # Copas e estaduais: fontes independentes, sem bloquear as 13 ligas originais.
+          CUP_LEAGUES = [
+              ('conference_league', ('uefa.europa.conf', '20296', 'UEFA Conference League')),
+              ('coppa_italia', ('ita.coppa_italia', '3956', 'Copa da Itália')),
+              ('dfb_pokal', ('ger.dfb_pokal', '3954', 'Copa da Alemanha')),
+              ('fa_cup', ('eng.fa', '3918', 'Copa da Inglaterra')),
+              ('league_cup', ('eng.league_cup', '3920', 'Copa da Liga Inglesa')),
+              ('gaucho', ('bra.camp.gaucho', '2272', 'Gauchão')),
+              ('paulista', ('bra.camp.paulista', '8207', 'Paulistão')),
+              ('carioca', ('bra.camp.carioca', '2265', 'Carioca')),
+              ('mineiro', ('bra.camp.mineiro', '10872', 'Mineiro')),
+          ]
+
+          def download(slug, day):
+              url = ('https://site.api.espn.com/apis/site/v2/sports/soccer/' + slug
+                     + '/scoreboard?dates=' + day.strftime('%Y%m%d') + '&limit=1000&lang=pt&region=br')
+              for attempt in range(3):
+                  try:
+                      request = urllib.request.Request(url, headers={'User-Agent': 'CorteDosEsportes-Agenda/1.0', 'Accept': 'application/json'})
+                      with urllib.request.urlopen(request, timeout=25) as response:
+                          if response.status != 200:
+                              raise ValueError('HTTP ' + str(response.status))
+                          data = json.load(response)
+                      return data, url
+                  except Exception as error:
+                      if attempt == 2:
+                          raise RuntimeError(f'Coleta incompleta: {slug} {day}: {error}') from error
+                      time.sleep(2 ** attempt)
+
+          def parse(data, slug, league_id, name, target):
+              leagues = data.get('leagues') if isinstance(data, dict) else None
+              if not isinstance(leagues, list) or len(leagues) != 1 or leagues[0].get('slug') != slug:
+                  raise ValueError(f'Competição ausente/incorreta na resposta: {slug}')
+              if league_id and str(leagues[0].get('id')) != league_id:
+                  raise ValueError(f'ID de competição incorreto: {slug}')
+              events = data.get('events')
+              if not isinstance(events, list) or len(events) >= 1000:
+                  raise ValueError(f'Lista de jogos ausente/truncada: {slug}')
+              result = {}
+              for event in events:
+                  event_id = event.get('id')
+                  raw_date = event.get('date', '')
+                  if not event_id or not re.search(r'(Z|[+-]\d{2}:\d{2})$', raw_date):
+                      raise ValueError(f'Jogo sem ID ou data com fuso: {slug}')
+                  start = dt.datetime.fromisoformat(raw_date.replace('Z', '+00:00')).astimezone(TZ)
+                  if start.date() != target:
+                      continue
+                  competitions = event.get('competitions')
+                  if not isinstance(competitions, list) or len(competitions) != 1:
+                      raise ValueError(f'Partida inválida: {event_id}')
+                  match = competitions[0]
+                  status = event.get('status', match.get('status', {})).get('type', {})
+                  if status.get('name') in ('STATUS_POSTPONED', 'STATUS_CANCELED', 'STATUS_CANCELLED'):
+                      continue
+                  if status.get('state') not in ('pre', 'in', 'post') or status.get('name') in ('STATUS_DELAYED', 'STATUS_SUSPENDED', 'STATUS_TBD') or match.get('dateValid') is False or match.get('timeValid') is False:
+                      raise ValueError(f'Horário/status indefinido: {event_id}; agenda preservada')
+                  teams = match.get('competitors', [])
+                  if len(teams) != 2 or {team.get('homeAway') for team in teams} != {'home', 'away'}:
+                      raise ValueError(f'Mandante/visitante inválido: {event_id}')
+                  names = {}
+                  for team in teams:
+                      text = team.get('team', {}).get('displayName', '').strip()
+                      if not text or text.lower() in ('tbd', 'a definir', 'winner', 'loser'):
+                          raise ValueError(f'Equipe indefinida: {event_id}')
+                      names[team['homeAway']] = text
+                  entry = {'time': start.strftime('%H:%M'), 'desc': names['home'] + ' x ' + names['away'] + ' - ' + name}
+                  key = slug + ':' + str(event_id)
+                  if key in result and result[key] != entry:
+                      raise ValueError(f'Jogo divergente: {key}')
+                  result[key] = entry
+              return result
+
+          def collect(target, loader=download, leagues=LEAGUES):
+              # Consultar também o dia UTC seguinte cobre jogos brasileiros após 21h.
+              days = (target, target + dt.timedelta(days=1))
+              def league_job(league):
+                  slug, league_id, name = league
+                  games, sources = {}, []
+                  for day in days:
+                      data, url = loader(slug, day)
+                      entries = parse(data, slug, league_id, name, target)
+                      for key, value in entries.items():
+                          if key in games and games[key] != value:
+                              raise ValueError(f'Horário/equipes divergentes entre consultas: {key}')
+                          games[key] = value
+                      sources.append(url)
+                  return games, {'competition': name, 'count': len(games), 'sources': sources}
+              with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+                  results = list(pool.map(league_job, leagues))
+              games, coverage = {}, []
+              for entries, evidence in results:
+                  games.update(entries)
+                  coverage.append(evidence)
+              agenda = sorted(games.values(), key=lambda item: (item['time'], item['desc']))
+              if len({(item['time'], item['desc']) for item in agenda}) != len(agenda):
+                  raise ValueError('Jogos duplicados com IDs diferentes; agenda preservada')
+              if len(coverage) != len(leagues):
+                  raise ValueError('Cobertura incompleta; agenda preservada')
+              return {'date': target.isoformat(), 'agenda': agenda, 'coverage': coverage}
+
+          def sample(item):
+              key, league=item
+              url='https://site.api.espn.com/apis/site/v2/sports/soccer/'+league[0]+'/scoreboard?dates=20270101-20270331&limit=1000&lang=pt&region=br'
+              with urllib.request.urlopen(url,timeout=25) as f: data=json.load(f)
+              print(key,'2027',len(data['events']),flush=True)
+              days=[dt.date(2026,1,18)]
+              if data['events']: days.append(dt.datetime.fromisoformat(data['events'][0]['date'].replace('Z','+00:00')).astimezone(TZ).date())
+              for day in days:
+                  try:
+                      r=collect(day,leagues=[league])
+                      print(key,day,len(r['agenda']),r['agenda'][:1],flush=True)
+                      if day.year==2026: assert r['agenda']
+                  except Exception as e:
+                      print(key,day,str(e),flush=True)
+                      if day.year==2026: raise
+          with concurrent.futures.ThreadPoolExecutor(4) as pool: list(pool.map(sample,CUP_LEAGUES[-4:]))
           PY
