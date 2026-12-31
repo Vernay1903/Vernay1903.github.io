@@ -146,6 +146,12 @@ jobs:
               dates=sorted({str(d)[:10] for d in calendar if str(d).startswith('2027-')})
               print(key,'datas',dates[:5])
               for date in [dt.date(2026,1,18),day]+[dt.date.fromisoformat(d) for d in dates[:2]]:
-                  result=collect(date,leagues=[league])
+                  try: result=collect(date,leagues=[league])
+                  except ValueError as exc:
+                      print(key,date,str(exc))
+                      for e in download(league[0],date)[0]['events']:
+                          c=e['competitions'][0]
+                          print(e['name'],e['date'],c.get('timeValid'),c.get('dateValid'),e['status']['type']['name'])
+                      continue
                   print(key,date,len(result['agenda']),result['agenda'][:1])
           PY
