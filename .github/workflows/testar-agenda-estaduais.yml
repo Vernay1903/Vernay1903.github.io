@@ -1,0 +1,25 @@
+name: Conferir fontes dos estaduais
+on:
+  push:
+    branches: [agenda-estaduais-2027]
+    paths: ['.github/workflows/testar-agenda-estaduais.yml']
+permissions:
+  contents: read
+jobs:
+  fontes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Identificar ligas brasileiras na ESPN sem publicar
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, re
+          for url in ['https://sports.core.api.espn.com/v2/sports/soccer/leagues?limit=1000','https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?dates=20260118&limit=1000&lang=pt&region=br','https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?dates=20270124&limit=1000&lang=pt&region=br']:
+              try:
+                  with urllib.request.urlopen(url,timeout=25) as f: data=json.load(f)
+                  print(url, len(data.get('events',[])),data.get('count'))
+                  print(sorted(set(re.findall(r'bra\.[a-z0-9_.-]+',json.dumps(data)))))
+                  for l in data.get('leagues',[]):
+                      if l.get('slug','').startswith('bra.'): print(l['slug'],l['id'],l['name'])
+              except Exception as e: print(str(e))
+          PY
