@@ -51,7 +51,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Coletar as 13 competições e validar a data de Brasília
+      - name: Coletar futebol, NBA, NFL e Superligas e validar a data de Brasília
         if: ${{ inputs.verificar_credencial != true }}
         env:
           SIMULAR: ${{ inputs.simular }}
@@ -85,13 +85,17 @@ jobs:
               ('bra.2', '4007', 'Brasileirão Série B'),
           ]
 
-          # Novas copas: fontes independentes, sem bloquear as 13 ligas originais.
+          # Copas e estaduais: fontes independentes, sem bloquear as 13 ligas originais.
           CUP_LEAGUES = [
               ('conference_league', ('uefa.europa.conf', '20296', 'UEFA Conference League')),
               ('coppa_italia', ('ita.coppa_italia', '3956', 'Copa da Itália')),
               ('dfb_pokal', ('ger.dfb_pokal', '3954', 'Copa da Alemanha')),
               ('fa_cup', ('eng.fa', '3918', 'Copa da Inglaterra')),
               ('league_cup', ('eng.league_cup', '3920', 'Copa da Liga Inglesa')),
+              ('gaucho', ('bra.camp.gaucho', '2272', 'Gauchão')),
+              ('paulista', ('bra.camp.paulista', '8207', 'Paulistão')),
+              ('carioca', ('bra.camp.carioca', '2265', 'Carioca')),
+              ('mineiro', ('bra.camp.mineiro', '10872', 'Mineiro')),
           ]
 
           def download(slug, day):
@@ -189,7 +193,7 @@ jobs:
               target = dt.date.fromisoformat(requested) if requested else today
               result = collect(target)
               # Futebol: mantido intacto e obrigatorio (13 competicoes).
-              # Cada nova copa usa exatamente a mesma validacao de data, liga e jogos.
+              # Cada copa ou estadual usa exatamente a mesma validacao de data, liga e jogos.
               def collect_cup(item):
                   key, league = item
                   try:
@@ -396,11 +400,15 @@ jobs:
               {slug: 'coppa_italia', suffix: ' - Copa da Itália'},
               {slug: 'dfb_pokal', suffix: ' - Copa da Alemanha'},
               {slug: 'fa_cup', suffix: ' - Copa da Inglaterra'},
-              {slug: 'league_cup', suffix: ' - Copa da Liga Inglesa'}
+              {slug: 'league_cup', suffix: ' - Copa da Liga Inglesa'},
+              {slug: 'gaucho', suffix: ' - Gauchão'},
+              {slug: 'paulista', suffix: ' - Paulistão'},
+              {slug: 'carioca', suffix: ' - Carioca'},
+              {slug: 'mineiro', suffix: ' - Mineiro'}
             ];
             for (const item of cupSources) {
               if (!collection.cups?.[item.slug] || !['ok', 'unavailable'].includes(collection.cups[item.slug].status)) {
-                throw new Error('Status de coleta de copa ausente ou invalido: ' + item.slug);
+                throw new Error('Status de coleta de copa ou estadual ausente ou invalido: ' + item.slug);
               }
             }
             const cupInfo = cupSources.map(item => item.suffix.slice(3) + ': ' +
@@ -420,7 +428,7 @@ jobs:
                 : 'indisponivel (outras fontes preservadas).')
             ).join(' ');
             await core.summary.addHeading('Agenda de ' + collection.date)
-              .addRaw('Coleta ESPN/CBV: 13 competições de futebol confirmadas. ' + nbaInfo + ' ' + nflInfo + ' ' + volleyballInfo + ' ' + cupInfo + ' ' + collected.length + ' jogo(s).\n')
+              .addRaw('Coleta ESPN/CBV: 13 competições de futebol obrigatórias confirmadas. ' + nbaInfo + ' ' + nflInfo + ' ' + volleyballInfo + ' ' + cupInfo + ' ' + collected.length + ' jogo(s).\n')
               .addTable([
                 [{data: 'Competição', header: true}, {data: 'Jogos', header: true}],
                 ...collection.coverage.map(row => [row.competition, String(row.count)]),
@@ -484,7 +492,7 @@ jobs:
               }
             }
             if (canonicalAgenda(currentAgenda) === canonicalAgenda(collected)) {
-              core.notice('Agenda de ' + date + ' conferida em futebol, copas adicionais, NBA, NFL e Superligas; sem alteracao: ' + collected.length + ' jogo(s).');
+              core.notice('Agenda de ' + date + ' conferida em futebol, copas adicionais, quatro estaduais, NBA, NFL e Superligas; sem alteracao: ' + collected.length + ' jogo(s).');
               await core.summary.addRaw('\nResultado: agenda conferida, sem alteração.\n').write();
               return;
             }
@@ -582,7 +590,7 @@ jobs:
                 base: 'main',
                 title: 'Atualiza agenda de ' + date,
                 body:
-                  'Agenda de ' + date + ' coletada diretamente da ESPN. As 13 competições de futebol foram consultadas com sucesso; coletas das cinco copas adicionais, NBA, NFL e Superligas independentes; ' +
+                  'Agenda de ' + date + ' coletada diretamente da ESPN. As 13 competições de futebol foram consultadas com sucesso; coletas das cinco copas adicionais, quatro estaduais, NBA, NFL e Superligas independentes; ' +
                   'horários convertidos para America/Sao_Paulo. Somente agenda.json foi alterado. ' +
                   'Relatório: https://github.com/' + repoName + '/actions/runs/' + context.runId
               })).data;
@@ -649,7 +657,7 @@ jobs:
             const agenda = JSON.parse(source);
             if (!Array.isArray(agenda)) throw new Error('agenda.json deve ser uma lista.');
             if (canonicalAgenda(agenda) !== canonicalAgenda(collected)) {
-              throw new Error('Agenda do PR diverge da coleta validada de futebol, copas adicionais, NBA, NFL e Superligas; merge recusado.');
+              throw new Error('Agenda do PR diverge da coleta validada de futebol, copas adicionais, quatro estaduais, NBA, NFL e Superligas; merge recusado.');
             }
 
             let last = '';
