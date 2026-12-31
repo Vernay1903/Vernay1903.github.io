@@ -141,10 +141,14 @@ jobs:
 
           def sample(item):
               key, league=item
-              url='https://site.api.espn.com/apis/site/v2/sports/soccer/'+league[0]+'/scoreboard?dates=20270101-20270331&limit=1000&lang=pt&region=br'
-              with urllib.request.urlopen(url,timeout=25) as f: data=json.load(f)
+              url='https://site.api.espn.com/apis/site/v2/sports/soccer/'+league[0]+'/scoreboard?dates=20270101-20270131&limit=1000&lang=pt&region=br'
+              try:
+                  with urllib.request.urlopen(url,timeout=25) as f: data=json.load(f)
+              except Exception as exc:
+                  print(key,str(exc))
+                  data={'events':[]}
               print(key,'2027',len(data['events']),flush=True)
-              days=[dt.date(2026,1,18)]
+              days=[dt.date(2026,1,18),dt.date(2027,1,17)]
               if data['events']: days.append(dt.datetime.fromisoformat(data['events'][0]['date'].replace('Z','+00:00')).astimezone(TZ).date())
               for day in days:
                   try:
