@@ -54,6 +54,9 @@ jobs:
           print(f"noticias-home.json atualizado com {len(noticias_home)} notícias.")
           PY
 
+      - name: Gerar páginas das categorias com paginação
+        run: python scripts/paginar.py --stage
+
       - name: Salvar atualização
         run: |
           git config user.name "github-actions[bot]"
@@ -64,6 +67,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nenhuma alteração necessária."
           else
-            git commit -m "Atualiza noticias-home.json automaticamente"
+            git commit -m "Atualiza noticias-home.json e categorias paginadas automaticamente"
             git push
           fi

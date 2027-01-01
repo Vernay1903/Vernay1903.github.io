@@ -1,0 +1,21 @@
+.paging{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+.paging a,.paging span{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;border-radius:9px;font-size:14px;font-weight:600;line-height:1}
+.paging a{background:white;text-decoration:none;color:#1E4BA5;border:1px solid #bdcae2;padding:0 10px}
+.paging a:hover,.paging [aria-current]{background:#1E4BA5;color:white;border-color:#1E4BA5}
+.paging .gap{min-width:15px;color:#52627a}
+.paging .off{min-width:76px;color:#657186;background:#f3f5f9;padding:0 10px}
+.paging a:focus-visible{outline:3px solid #eba923;outline-offset:2px}
+.bottom{text-align:center;margin:21px auto 0}
+.bottom p{font-size:13px;color:#455772}
+.news-list a,.excerpt{overflow-wrap:anywhere}
+@media(max-width:780px){
+.paging{gap:4px}
+.paging a,.paging span{min-width:32px;padding:0 5px;height:38px;font-size:13px}
+.paging .gap{min-width:9px;padding:0}
+.paging .off{min-width:32px;padding:0 5px}
+.paging .step{font-size:0;min-width:32px}
+.step.back:before{content:"‹";font-size:22px}
+.step.next:after{content:"›";font-size:22px}
+
+}
+@media(max-width:425px){.paging .extra{display:none}.paging{gap:3px}.paging a,.paging span,.paging .step,.paging .off{min-width:30px}.paging .gap{min-width:7px}}

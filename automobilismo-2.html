@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Automobilismo – Página 2 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados e destaques do Automobilismo no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/automobilismo-2.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Automobilismo – Página 2 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados e destaques do Automobilismo no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/automobilismo-2.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FAVICON -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ MESMO AJUSTE DO ATLETISMO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    /* HEADER (STICKY) */
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{
+      font-size:20px;
+      font-weight:700;
+      color:#FFF;
+      letter-spacing:.3px;
+      line-height:1;
+      text-decoration:none;
+    }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu{
+      background:#FFF;
+      padding:15px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      border-bottom:1px solid #E5E5E5;
+      position:sticky;
+      top:0;
+      z-index:999;
+      width: 100%;
+    }
+
+    .sports-menu a{
+      flex:1 1 120px;
+      max-width:150px;
+      text-align:center;
+      padding:12px 8px;
+      border:1px solid #1E4BA5;
+      border-radius:10px;
+      color:#1E4BA5;
+      text-decoration:none;
+      font-size:14px;
+      font-weight:600;
+      background:#FFF;
+      transition:.3s;
+      white-space:nowrap;
+    }
+
+    .sports-menu a:hover{ background:#1E4BA5; color:#FFF; }
+    .sports-menu a.active{ background:#1E4BA5; color:#FFF; }
+
+    /* CONTEÚDO */
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF;
+      border:1px solid #E5E5E5;
+      border-radius:14px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06);
+      margin-bottom:16px;
+      max-width: 100%;
+    }
+
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+
+    .news-list a{
+      text-decoration:none;
+      color:#0A1E3A;
+      font-weight:700;
+      display:inline-block;
+      margin-bottom:6px;
+      font-size:18px;
+      line-height:1.3;
+    }
+
+    .news-list a:hover{ color:#1E4BA5; }
+
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{
+      background:#0A1E3A;
+      text-align:center;
+      padding:20px;
+      font-size:14px;
+      color:#FFF;
+    }
+
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top:0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo" class="active" aria-current="page">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+
+    <div class="hero-central">
+      <h1>Automobilismo</h1>
+      <p>Últimas notícias, resultados e destaques do automobilismo.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/gp-bahrein-malasia-sepang-formula-1-2026-datas-treinos-corrida.html">GP da Fórmula 1: Bahrein será disputado na Malásia com retorno histórico de Sepang</a><p class="excerpt">Pilotos voltam ao Circuito Internacional de Sepang para uma etapa excepcional da temporada 2026; corrida acontece em 4 de outubro e recoloca uma das pistas mais tradicionais da Ásia no calendário.</p><div class="meta">30/09/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-azerbaijao-2026-formula-1-horarios-transmissao-classificacao.html">GP do Azerbaijão de Fórmula 1 2026: datas, horários e história do circuito de Baku</a><p class="excerpt">Pilotos chegam para disputar a corrida entre 24 e 26 de setembro de 2026 para mais um capítulo da história do circuito de Baku. Com longas retas, curvas estreitas e um histórico de corridas surpreendentes, o GP terá uma programação especial, com classificação na sexta-feira e corrida no sábado.</p><div class="meta">21/09/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-san-marino-motogp-2026-misano-horarios-classificacao-historia-circuito.html">GP de San Marino da MotoGP 2026: Misano recebe corrida decisiva neste fim de semana</a><p class="excerpt">A MotoGP desembarca no tradicional Circuit Marco Simoncelli entre 11 e 13 de setembro para a 14ª etapa da temporada, com Jorge Martín chegando como líder, Marc Márquez tentando reduzir uma diferença de apenas 19 pontos e Marco Bezzecchi completa os três primeiros colocados separados por somente 24 pontos.</p><div class="meta">09/09/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-italia-formula-1-2026-monza-horarios-historia.html">GP da Itália de Fórmula 1 2026: veja datas, horários e tudo sobre a corrida</a><p class="excerpt">A Fórmula 1 chega ao lendário Autódromo Nacional de Monza entre 4 e 6 de setembro para a 13ª etapa do campeonato, o “Templo da Velocidade” coloca à prova a nova geração de carros da categoria em um dos circuitos mais rápidos e tradicionais da modalidade.</p><div class="meta">31/08/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-holanda-f1-zandvoort-historia-campeoes-classificacao-horarios-2026.html">GP da Holanda de Fórmula 1: história, circuito e a corrida de 21 a 23 de agosto de 2026</a><p class="excerpt">Os pilotos voltam das férias de verão europeu em um dos circuitos mais particulares do calendário, em Zandvoort, com corrida Sprint inédita na pista e a última edição prevista do evento no atual ciclo da categoria.</p><div class="meta">19/08/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/valentino-rossi-historia-titulos-vitorias-recordes-motogp.html">Valentino Rossi: carreira, títulos, recordes do eterno do número 46 na MotoGP</a><p class="excerpt">Protagonista de uma carreira que atravessou 26 temporadas, o piloto italiano se transformou em um dos maiores símbolos da história do motociclismo.</p><div class="meta">05/08/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-gra-bretanha-motogp-2026-diogo-moreira-eric-granado.html">GP de Silverstone da MotoGP 2026 marca retorno da categoria com Diogo Moreira e Eric Granado</a><p class="excerpt">O circuito mundial volta às pistas entre 7 e 9 de agosto após a pausa de meio de temporada, com os brasileiros na disputa da prova principal e defendendo a liderança da Copa do Mundo de Baggers.</p><div class="meta">04/08/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/rubens-barrichello-carreira-vitorias-recordes-formula-1.html">Rubens Barrichello: carreira e vitórias de Rubinho no automobilismo</a><p class="excerpt">O piloto brasileiro tem uma das trajetórias mais longas da Fórmula 1, transformou talento, regularidade e paixão pelas pistas em uma carreira histórica dentro e fora da principal categoria do automobilismo mundial.</p><div class="meta">03/08/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-hungria-2026-formula-1-historia-circuito.html">GP da Hungria de F1 2026: programação, onde assistir e o que esperar do Hungaroring</a><p class="excerpt">A temporada chega á sua próxima etapa entre 24 e 26 de julho, com poucas retas, curvas encadeadas e ultrapassagens difíceis, o circuito pode transformar classificação, estratégia e controle de pneus em fatores decisivos.</p><div class="meta">21/07/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/ferrari-historia-titulos-pilotos-formula-1.html">Ferrari na Fórmula 1: história, títulos e os pilotos que fizeram a lenda de Maranello</a><p class="excerpt">Ela nasceu das corridas, virou símbolo mundial de luxo e sofisticação, atravessou todas as eras da Fórmula 1 e segue sendo a equipe mais tradicional da categoria, agora com Lewis Hamilton tentando recolocar o vermelho de Maranello no topo.</p><div class="meta">09/07/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/lewis-hamilton-historia-titulos-equipes-ferrari-formula-1.html">Lewis Hamilton: história, títulos e o novo capítulo do heptacampeão na Ferrari</a><p class="excerpt">Heptacampeão mundial, Hamilton segue em atividade na Fórmula 1 e escreve novo capítulo da carreira com a Ferrari após marcar época por McLaren e Mercedes.</p><div class="meta">25/06/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-austria-f1-2026-cronograma-historia-titulo.html">GP da Áustria da F1 2026: cronograma, disputa pelo título e história do Red Bull Ring</a><p class="excerpt">Principal categoria do automobilismo mundial chega ao Red Bull Ring com Antonelli líder, Hamilton em reação pela Ferrari e disputa acirrada pelo topo na Fórmula 1.</p><div class="meta">23/06/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-monaco-2026-formula-1-horarios-transmissao-pilotos.html">GP de Mônaco 2026: horários, transmissão e como chegam os pilotos</a><p class="excerpt">Corrida acontece entre os dias 5 e 7 de junho, em Monte Carlo, com Kimi Antonelli líder do campeonato, Charles Leclerc correndo em casa, McLaren em seu milésimo GP e uma lista de campeões mundiais e vencedores da prova no grid.</p><div class="meta">02/06/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-interlagos-historia-formula-1-senna-maiores-campeoes.html">GP de Interlagos: história, tradição e os campeões do circuito</a><p class="excerpt">O palco mais tradicional da Fórmula 1 no país, recebeu a primeira vitória de Emerson Fittipaldi em casa, viu provas históricas de Ayrton Senna, decisões de título, corridas caóticas e se consolidou como um dos circuitos mais especiais do calendário.</p><div class="meta">02/06/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/isle-of-man-tt-2026-corrida-moto-ilha-man.html">Isle of Man TT 2026: corrida de moto da Ilha de Man começa em Maio</a><p class="excerpt">Tradicional corrida de motos com pilotos acelerando em estradas públicas fechadas no clássico circuito.</p><div class="meta">12/05/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/resultado-gp-miami-formula-1-antonelli-norris-sprint.html">Antonelli vence GP de Miami e Norris leva Sprint na Fórmula 1</a><p class="excerpt">Fim de semana da Fórmula 1 em Miami teve vitória de Kimi Antonelli na corrida principal, triunfo de Lando Norris na Sprint, pódio duplo da McLaren e liderança ampliada da Mercedes no Mundial.</p><div class="meta">04/05/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/corrida-sprint-formula-1-gp-miami-2026.html">Sprint volta em Miami e muda rotina da Fórmula 1</a><p class="excerpt">A corrida Sprint volta ao calendário no GP de Miami com prova curta, pontos extras e menos tempo de preparação para equipes e pilotos antes da corrida principal.</p><div class="meta">27/04/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/circuito-monaco-formula-1-historia-tradicao-maiores-campeoes.html">Circuito de Mônaco na Fórmula 1: história, tradição e os maiores campeões</a><p class="excerpt">Símbolo máximo da tradição na Fórmula 1, o Circuito de Mônaco combina ruas estreitas, dificuldade extrema, glamour e uma lista de vencedores históricos que ajudaram a transformar o GP em um dos mais prestigiados do automobilismo.</p><div class="meta">17/04/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/ayrton-senna-historia-titulos-legado-formula-1.html">Ayrton Senna: história, títulos e legado do maior ídolo brasileiro da Fórmula 1</a><p class="excerpt">Ayrton Senna marcou a Fórmula 1 com três títulos mundiais, 41 vitórias, 65 poles, rivalidade histórica com Alain Prost e um legado que transformou o automobilismo no Brasil.</p><div class="meta">16/04/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-de-miami-2026-historia-maiores-campeoes-formula-1.html">GP de Miami 2026: como a corrida na Flórida virou peça estratégica da Fórmula 1</a><p class="excerpt">Próxima etapa da temporada 2026, o GP de Miami ganhou peso estratégico no calendário da Fórmula 1 ao unir mercado forte, projeção global, circuito recente e uma lista inicial de campeões que já retrata mudanças no topo da categoria.</p><div class="meta">06/04/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/stock-car-historia-maiores-campeoes-calendario-2026.html">Stock Car: história, maiores campeões e o calendário 2026 da principal categoria do automobilismo brasileiro</a><p class="excerpt">Criada em 1979, a Stock Car construiu uma trajetória marcada por tradição, grandes campeões, nomes com passagem pela Fórmula 1 e um calendário 2026 que reforça seu peso no automobilismo nacional.</p><div class="meta">27/03/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/michael-schumacher-historia-titulos-recordes-legado-formula-1.html">Michael Schumacher: história, títulos, recordes e legado de uma lenda da Fórmula 1</a><p class="excerpt">Sete vezes campeão mundial, Michael Schumacher marcou época na Fórmula 1 com domínio, recordes, protagonismo na Ferrari e um legado que atravessa gerações.</p><div class="meta">21/03/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/motogp-2026-calendario-circuitos-pilotos-equipes.html">MotoGP 2026: calendário, circuitos, equipes e pilotos para acompanhar ao longo do ano</a><p class="excerpt">A temporada da MotoGP reúne pistas tradicionais, retorno do GP do Brasil, nomes fortes no grid e um calendário que ajuda a explicar a disputa ao longo do ano.</p><div class="meta">16/03/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-china-2026-resultado-classificacao-bortoleto.html">Antonelli vence o GP da China, Mercedes faz dobradinha e muda cenário do Mundial</a><p class="excerpt">Kimi Antonelli conquistou a primeira vitória da carreira em Xangai, liderou a dobradinha da Mercedes com George Russell em segundo e viu o Mundial de 2026 ganhar força logo na segunda etapa da temporada.</p><div class="meta">15/03/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-china-formula-1-2026-xangai-historia-pista.html">GP da China de Fórmula 1 2026: Russell sai na frente no sprint, Shanghai volta ao centro do calendário e pista carrega história da categoria</a><p class="excerpt">O GP da China recoloca a Fórmula 1 em uma pista tradicional do calendário, com George Russell largando na frente no sprint e Xangai trazendo de volta toda a história de um circuito marcante da categoria.</p><div class="meta">13/03/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gp-australia-formula-1-2026-resultado-grid.html">Grande Prêmio da Austrália abre temporada da Fórmula 1 em Melbourne</a><p class="excerpt">George Russell vence o Grande Prêmio da Austrália após largar na pole position, Kimi Antonelli completa a dobradinha da Mercedes e Gabriel Bortoleto termina em 9º na abertura da temporada 2026 da Fórmula 1.</p><div class="meta">10/03/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/gabriel-bortoleto-formula-1-2026-sauber-estreia-nova-era.html">Gabriel Bortoleto na Fórmula 1 2026: o brasileiro que chega à Sauber na temporada que pode mudar tudo</a><p class="excerpt">Gabriel Bortoleto estreia na Fórmula 1 em 2026 pela Sauber em meio à nova era técnica da categoria. Veja o que está em jogo para o brasileiro na temporada que pode redefinir seu papel no grid.</p><div class="meta">24/02/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/calendario-formula-1-2026-datas-pistas-e-programacao-completa.html">Fórmula 1 2026: mudanças, história e o calendário que vai marcar a nova era</a><p class="excerpt">A temporada 2026 da Fórmula 1 chega com novas regras, 24 etapas entre março e dezembro e um calendário global com pistas tradicionais e o novo desafio em Madrid.</p><div class="meta">24/02/2026 • Automobilismo</div></li>
+<li><a href="https://cortedosesportes.com.br/rally-dakar-o-que-e-como-funciona-prova-mais-dificil-automobilismo.html">Rally Dakar: a prova mais difícil e temida do automobilismo mundial</a><p class="excerpt">Entenda o que é o Rally Dakar, sua história, fases, categorias e por que a competição é considerada o maior desafio do automobilismo off-road mundial.</p><div class="meta">20/02/2026 • Automobilismo</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Automobilismo"><a href="automobilismo.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="automobilismo.html" class="" aria-label="Página 1">1</a><span aria-current="page" aria-label="Página 2">2</span><span class="off step next" aria-disabled="true" aria-label="Próxima página">Próxima ›</span></nav><p>Página <b>2 de 2</b> &nbsp;·&nbsp; Matérias 31–59 de 59</p></div>
+<!-- CDE fim da lista -->
+
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Tênis – Página 2 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados e destaques do Tênis no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/tenis-2.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Tênis – Página 2 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados e destaques do Tênis no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/tenis-2.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FAVICON -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{
+      font-size:20px;
+      font-weight:700;
+      color:#FFF;
+      letter-spacing:.3px;
+      line-height:1;
+      text-decoration:none;
+    }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu{
+      background:#FFF;
+      padding:15px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      border-bottom:1px solid #E5E5E5;
+      position:sticky;
+      top:0;
+      z-index:999;
+      width: 100%;
+    }
+
+    .sports-menu a{
+      flex:1 1 120px;
+      max-width:150px;
+      text-align:center;
+      padding:12px 8px;
+      border:1px solid #1E4BA5;
+      border-radius:10px;
+      color:#1E4BA5;
+      text-decoration:none;
+      font-size:14px;
+      font-weight:600;
+      background:#FFF;
+      transition:.3s;
+      white-space:nowrap;
+    }
+
+    .sports-menu a:hover{ background:#1E4BA5; color:#FFF; }
+    .sports-menu a.active{ background:#1E4BA5; color:#FFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF;
+      border:1px solid #E5E5E5;
+      border-radius:14px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06);
+      margin-bottom:16px;
+    }
+
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+
+    .news-list a{
+      text-decoration:none;
+      color:#0A1E3A;
+      font-weight:700;
+      display:inline-block;
+      margin-bottom:6px;
+      font-size:18px;
+      line-height:1.3;
+    }
+
+    .news-list a:hover{ color:#1E4BA5; }
+
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{
+      background:#0A1E3A;
+      text-align:center;
+      padding:20px;
+      font-size:14px;
+      color:#FFF;
+    }
+
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top:0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis" class="active" aria-current="page">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+
+    <div class="hero-central">
+      <h1>Tênis</h1>
+      <p>Últimas notícias, resultados e destaques da modalidade.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/tenis-2026-wta-ningbo-atp-almaty-lyon-bruxelas-medvedev-rybakina-wawrinka-goffin.html">Tênis 2026: Medvedev e Rybakina avançam, Wawrinka cai em Lyon e Goffin se despede em Bruxelas</a><p class="excerpt">A reta final da temporada ganha novos capítulos nos torneios de Almaty, Ningbo, Lyon e Bruxelas. Enquanto Medvedev e Rybakina seguem na disputa pelos títulos, dois veteranos históricos vivem momentos decisivos de suas carreiras.</p><div class="meta">22/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/maja-chwalinska-campea-wta-wuhan-2026-final-sonay-kartal-tenis.html">Maja Chwalinska é campeã do WTA 1000 de Wuhan 2026 em final de três sets</a><p class="excerpt">A polonesa conquistou o primeiro título da carreira no circuito WTA ao derrotar a britânica Sonay Kartal por 2 sets a 1. A decisão em Wuhan também teve uma conquista brasileira nas duplas, com Luisa Stefani e Gabriela Dabrowski levantando o troféu.</p><div class="meta">18/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/wta-wuhan-2026-semifinais-resultados-final-horario-transmissao.html">WTA Wuhan 2026: semifinais têm zebra, virada e final inédita na China</a><p class="excerpt">Maja Chwalinska elimina Iga Swiatek em duelo polonês, enquanto Sonay Kartal supera Jelena Ostapenko em dois tie-breaks. A decisão do WTA 1000 reúne duas tenistas em busca do maior título de suas carreiras.</p><div class="meta">17/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/tenis-wta-wuhan-2026-quartas-resultados-semifinais-horarios-transmissao.html">WTA Wuhan 2026: quartas de final têm surpresas e são semifinais definidas</a><p class="excerpt">A competição conheceu suas quatro semifinalistas nesta sexta-feira, 16 de outubro. Iga Swiatek avançou com autoridade, Maja Chwalinska venceu uma batalha de três sets, Sonay Kartal protagonizou uma das grandes surpresas do torneio e Jelena Ostapenko confirmou sua força em uma rodada marcada por resultados expressivos no tênis feminino.</p><div class="meta">16/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/tenis-wta-wuhan-2026-oitavas-resultados-quartas-horarios.html">WTA Wuhan 2026: oitavas de final têm grandes surpresas e quartas definidas</a><p class="excerpt">Iga Swiatek avança, Sonay Kartal atropela Jasmine Paolini e Diana Shnaider elimina Karolina Muchova. Confira todos os resultados das oitavas de final do WTA 1000 e os confrontos que definiram a disputa por uma vaga nas semifinais.</p><div class="meta">15/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/tenis-wta-wuhan-2026-jogos-horarios-transmissao-premiacao.html">WTA Wuhan 2026: veja os confrontos das oitavas de final</a><p class="excerpt">Um dos principais torneios do tênis feminino mundial e  WTA1000, reúne estrelas do circuito, distribui mil pontos à campeã. A edição desta temporada ganhou destaque pelas eliminações de Aryna Sabalenka e Jessica Pegula, enquanto outras candidatas ao título avançaram na competição, acompanhe o formato, premiação, história e as grandes surpresas do torneio na China.</p><div class="meta">14/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/tenis-china-open-feminino-2026-resultados-semifinais-andreeva-zheng-final.html">China Open feminino 2026: Andreeva e Zheng fazem final histórica em Pequim</a><p class="excerpt">Mirra Andreeva e Zheng Qinwen venceram suas semifinais neste sábado, 10 de outubro, e decidirão o título do WTA 1000 de Pequim no domingo (11). A final reúne uma campeã de Grand Slam em grande fase e uma chinesa que busca uma conquista inédita diante de sua torcida.</p><div class="meta">10/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/china-open-feminino-2026-confrontos-horarios-semifinais.html">China Open de tênis feminino 2026: veja semifinais definidas</a><p class="excerpt">Mirra Andreeva, Nikola Bartunkova, Zheng Qinwen e Elise Mertens avançaram às semifinais em Pequim após uma rodada marcada por surpresas, vitórias expressivas e a eliminação de Iga Swiatek.</p><div class="meta">09/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/china-open-tenis-feminino-2026-semifinais-horarios-transmissao.html">China Open tênis feminino 2026 entra na reta decisiva com favoritas eliminadas</a><p class="excerpt">WTA 1000 de Pequim chega à fase decisiva depois das quedas de Elena Rybakina, Aryna Sabalenka e Coco Gauff; Iga Swiatek, Mirra Andreeva, Karolina Muchova e outras candidatas seguem na disputa pelo título.</p><div class="meta">07/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/novak-djokovic-campeao-china-open-2026-historico-pequim.html">Djokovic é heptacampeão do China Open e mantém invencibilidade histórica em Pequim</a><p class="excerpt">Sérvio conquista o torneio pela sétima vez, chega a 34 vitórias em 34 jogos e amplia uma relação perfeita com Pequim iniciada ainda em 2009.</p><div class="meta">06/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/china-open-2026-djokovic-de-minaur-final-horario.html">China Open 2026: Djokovic e De Minaur chegam à final após semifinais marcadas por desclassificação e abandono</a><p class="excerpt">Novak Djokovic e Alex de Minaur garantiram lugar na decisão masculina do China Open 2026, em Pequim, em uma rodada de semifinais incomum: Daniil Medvedev foi desclassificado diante do sérvio, enquanto Hubert Hurkacz abandonou o confronto contra o australiano por lesão.</p><div class="meta">05/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/djokovic-semifinal-china-open-2026-medvedev.html">Djokovic vence e vai à semifinal do China Open; veja confrontos e horários</a><p class="excerpt">Novak Djokovic derrotou Alexander Zverev de virada, manteve uma invencibilidade impressionante  no torneio chines e agora enfrenta Daniil Medvedev por uma vaga na decisão. Do outro lado da chave, Alex de Minaur encara Hubert Hurkacz.</p><div class="meta">04/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/china-open-2026-tenis-feminino-datas-wta.html">China Open 2026 reúne elite das tenistas na reta decisiva da temporada da WTA</a><p class="excerpt">WTA 1000 disputado em Pequim entre 30 de setembro e 11 de outubro, distribui 1.000 pontos à campeã e reforça o peso da gira asiática no calendário feminino. Veja as atletas confirmadas, datas e história do torneio.</p><div class="meta">01/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/shanghai-masters-2026-datas-tenistas-confirmados-historia-campeoes.html">Shanghai Masters 2026: datas, tenistas confirmados, história e campeões</a><p class="excerpt">O Masters 1000 de Xangai terá qualifying nos dias 5 e 6 de outubro e chave principal entre 7 e 18 de outubro de 2026, com estrelas de diferentes gerações do tênis masculino e 1.000 pontos no ranking reservados ao campeão.</p><div class="meta">01/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/calendario-tenis-atp-wta-torneios-grand-slams-campeoes.html">Calendário do tênis: veja todos os torneios da temporada ATP e WTA e os campeões atuais</a><p class="excerpt">Do Australian Open aos ATP, chegando no WTA Finals, a temporada profissional de tênis percorre diferentes continentes, pisos e categorias. Veja como funciona a ordem do calendário, quais são os principais torneios masculinos e femininos e quem ocupa atualmente o posto de campeão de simples de cada competição.</p><div class="meta">01/10/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/laver-cup-2026-datas-jogadores-formato-quadra-onde-assistir.html">Laver Cup 2026: datas, jogadores e formato do torneio que coloca Europa contra o resto do mundo no tênis</a><p class="excerpt">A competição acontece entre 25 e 27 de setembro, em Londres, reunindo Carlos Alcaraz, Alexander Zverev, Taylor Fritz, Alex de Minaur e outros grandes nomes do tênis masculino em uma mescla de equipes que transforma rivais do circuito em companheiros.</p><div class="meta">22/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/billie-jean-king-cup-2026-jogos-horarios-tenistas-final.html">Billie Jean King Cup 2026: veja jogos, história, formato e horários</a><p class="excerpt">Oito seleções disputam o título mundial do tênis feminino na China. A fase decisiva da competição acontece entre 22 e 27 de setembro, em Shenzhen. República Tcheca, Grã-Bretanha, Espanha, Cazaquistão, Ucrânia, Bélgica, China e Itália disputam o título em um mata-mata que começa nas quartas de final e termina no domingo.</p><div class="meta">21/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/copa-davis-historia-formato-maiores-campeoes-brasil.html">Copa Davis: história, formato e maiores campeões do Mundial de tênis</a><p class="excerpt">Criada em 1900, é a principal competição masculina da modalidade entre seleções nacionais. Conheça sua origem, entenda como funciona o torneio, descubra os países com mais títulos e relembre as campanhas históricas do Brasil.</p><div class="meta">21/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/us-open-tenis-grand-slam-historia-tradicao-maiores-campeoes.html">US Open: história, tradição, maiores campeões e os recordes do Grand Slam de Nova York</a><p class="excerpt">Criado em 1881, o torneio atravessou diferentes sedes, superfícies e gerações até se transformar em um dos maiores eventos do tênis mundial, responsável por fechar a temporada de Slams, o torneio reúne nostalgia, inovação, sessões noturnas históricas e uma galeria de campeões que ajuda a contar a evolução do esporte.</p><div class="meta">16/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/us-open-2026-zverev-rybakina-campeoes-finais.html">US Open 2026: Zverev e Rybakina são campeões em Nova York</a><p class="excerpt">Alexander Zverev derrotou Ben Shelton e conquistou pela primeira vez o torneio americano, enquanto Elena Rybakina superou Aryna Sabalenka, levantou seu terceiro troféu de Grand Slam e confirmou uma mudança importante no topo do tênis feminino.</p><div class="meta">14/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/us-open-2026-semifinais-resultados-finais-datas-horarios.html">Finais do US Open 2026: Sabalenka x Rybakina no feminino e Zverev x Shelton no masculino</a><p class="excerpt">As semifinais foram marcadas por virada, domínio dos favoritos, pressão em tiebreaks e um confronto histórico entre norte-americanos. Aryna Sabalenka e Elena Rybakina avançaram no feminino, enquanto Alexander Zverev e Ben Shelton garantiram as vagas na decisão masculina.</p><div class="meta">12/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/us-open-2026-quartas-semifinais-resultados-confrontos.html">US Open 2026: quartas têm viradas dramáticas e semifinais definidas em Nova York</a><p class="excerpt">Ben Shelton eliminou o atual campeão Carlos Alcaraz em uma madrugada histórica, Coco Gauff salvou dois match points, Aryna Sabalenka sobreviveu a uma batalha de três sets e às semifinais têm confrontos de peso nos torneios masculino e feminino.</p><div class="meta">10/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/us-open-2026-oitavas-resultados-quartas-confrontos-horarios.html">US Open 2026: como foram as oitavas de final e os confrontos das quartas</a><p class="excerpt">Já estão definidos os oito sobreviventes de cada chave em Nova York, com Alcaraz, Zverev, Sabalenka e Gauff avançando, grandes partidas em cinco sets e eliminações importantes antes das quartas.</p><div class="meta">08/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/us-open-2026-resultados-oitavas-confrontos-horarios-transmissao.html">US Open 2026 entra nas oitavas com zebras e confrontos de peso definidos</a><p class="excerpt">A terceira rodada terminou com quedas de cabeças de chave, viradas marcantes e a confirmação de duelos importantes para as oitavas de final. Francisco Cerúndolo eliminou Taylor Fritz, Qinwen Zheng salvou match point contra Madison Keys, enquanto Coco Gauff, Iga Swiatek, Naomi Osaka, Elena Rybakina e Alexander Zverev avançaram.</p><div class="meta">06/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/us-open-2026-resultados-3-setembro-terceira-rodada-confrontos.html">US Open 2026: resultados e próximos confrontos da terceira rodada</a><p class="excerpt">A segunda rodada teve vitórias de Coco Gauff, Naomi Osaka, Iga Swiatek, Taylor Fritz e Alexander Zverev, além de eliminações importantes no masculino e como ficou o caminho para a terceira rodada em Nova York.</p><div class="meta">04/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/us-open-2026-resultados-jogos-hoje-horarios-transmissao.html">US Open 2026: resultados de 1º de setembro, destaques e próximos confrontos em NY</a><p class="excerpt">Zverev precisou de cinco sets para avançar, Coco Gauff estreou com vitória segura, Gael Monfils celebrou os 40 anos dentro de quadra e Yulia Putintseva protagonizou uma das principais zebras do dia e a segunda rodada já reserva duelos importantes para Alcaraz, Sabalenka e outros candidatos ao título.</p><div class="meta">02/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/us-open-2026-resultados-classificados-proximos-jogos.html">US Open 2026: resultados, zebras, classificados e próximos jogos das chaves principais</a><p class="excerpt">Os primeiros dias em Nova York já tiveram queda de Djokovic, retorno vitorioso de Carlos Alcaraz, avanços de Aryna Sabalenka e Iga Swiatek e uma segunda rodada com confrontos importantes encaminhados.</p><div class="meta">01/09/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/us-open-2026-chave-principal-datas-favoritos-confrontos-transmissao.html">US Open 2026 tem chaves principais definidas: favoritos e confrontos</a><p class="excerpt">Sorteio coloca Carlos Alcaraz e Novak Djokovic na mesma metade da chave masculina, enquanto Alexander Zverev assume o posto de cabeça de chave número 1 após a ausência de Jannik Sinner, no feminino, Aryna Sabalenka inicia a busca pelo tricampeonato consecutivo, com Elena Rybakina posicionada no lado oposto da chave.</p><div class="meta">28/08/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/joao-fonseca-classificado-terceira-rodada-cincinnati-open-2026.html">João Fonseca vence em Cincinnati e avança; veja próximo rival e panorama do torneio</a><p class="excerpt">Brasileiro supera Botic Zandschulp em sets diretos, alcança marca histórica e agora enfrenta Christopher O’Connell. Torneio já teve queda de Novak Djokovic e mantém grandes nomes vivos nas chaves masculina e feminina.</p><div class="meta">16/08/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/joao-fonseca-cincinnati-open-2026-adversario-horario-transmissao.html">João Fonseca no Cincinnati Open 2026: adversário confirmado, história e campeões do torneio</a><p class="excerpt">Brasileiro entra direto na segunda rodada do Masters 1000 e terá Botic Van pela frente; torneio centenário reúne estrelas da ATP e da WTA e já teve gigantes entre seus campeões.</p><div class="meta">15/08/2026 • Tênis</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Tênis"><a href="tenis.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="tenis.html" class="" aria-label="Página 1">1</a><span aria-current="page" aria-label="Página 2">2</span><a href="tenis-3.html" class="" aria-label="Página 3">3</a><a href="tenis-4.html" class="" aria-label="Página 4">4</a><a href="tenis-3.html" class="step next" aria-label="Próxima página">Próxima ›</a></nav><p>Página <b>2 de 4</b> &nbsp;·&nbsp; Matérias 31–60 de 113</p></div>
+<!-- CDE fim da lista -->
+
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+

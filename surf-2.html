@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Surf – Página 2 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados e destaques do Surf no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/surf-2.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Surf – Página 2 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados e destaques do Surf no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/surf-2.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FAVICON -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{
+      font-size:20px;
+      font-weight:700;
+      color:#FFF;
+      letter-spacing:.3px;
+      line-height:1;
+      text-decoration:none;
+    }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu{
+      background:#FFF;
+      padding:15px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      border-bottom:1px solid #E5E5E5;
+      position:sticky;
+      top:0;
+      z-index:999;
+      width: 100%;
+    }
+
+    .sports-menu a{
+      flex:1 1 120px;
+      max-width:150px;
+      text-align:center;
+      padding:12px 8px;
+      border:1px solid #1E4BA5;
+      border-radius:10px;
+      color:#1E4BA5;
+      text-decoration:none;
+      font-size:14px;
+      font-weight:600;
+      background:#FFF;
+      transition:.3s;
+      white-space:nowrap;
+    }
+
+    .sports-menu a:hover{ background:#1E4BA5; color:#FFF; }
+    .sports-menu a.active{ background:#1E4BA5; color:#FFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF;
+      border:1px solid #E5E5E5;
+      border-radius:14px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06);
+      margin-bottom:16px;
+    }
+
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+
+    .news-list a{
+      text-decoration:none;
+      color:#0A1E3A;
+      font-weight:700;
+      display:inline-block;
+      margin-bottom:6px;
+      font-size:18px;
+      line-height:1.3;
+    }
+
+    .news-list a:hover{ color:#1E4BA5; }
+
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{
+      background:#0A1E3A;
+      text-align:center;
+      padding:20px;
+      font-size:14px;
+      color:#FFF;
+    }
+
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top:0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf" class="active" aria-current="page">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+
+    <div class="hero-central">
+      <h1>Surf</h1>
+      <p>Últimas notícias, resultados e destaques do surf.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/wsl-tahiti-pro-2026-baterias-brasileiros-previsao-ondas-teahupoo.html">Tahiti Pro 2026 tem baterias confirmadas e previsão de swell gigante</a><p class="excerpt">A janela do Outerknown começa oficialmente em 8 de agosto, com a primeira chamada prevista para 14h30 no horário de Brasília, as baterias iniciais já foram confirmadas e Teahupo’o pode receber ondas  superiores a seis metros nos primeiros dias, embora o vento forte apareça como possível obstáculo.</p><div class="meta">07/08/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/guilherme-tamega-historia-titulos-bodyboard.html">Guilherme Tâmega: títulos e trajetória do maior campeão brasileiro de bodyboard</a><p class="excerpt">Hexacampeão mundial, dono de uma trajetória marcada por Pipeline, Shark Island e rivalidades históricas, ele é o maior vencedor brasileiro da modalidade e o principal campeão da era moderna do circuito internacional.</p><div class="meta">07/08/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-tahiti-pro-2026-surf-teahupoo-ranking-brasileiros-kelly-slater.html">Próxima etapa da WSL 2026 será em Teahupo’o: ranking, brasileiros e retorno de Kelly Slater</a><p class="excerpt">O Tahiti Pro será disputado entre 8 e 18 de agosto em uma das ondas mais perigosas do mundo, com brasileiros na disputa direta pela liderança, Luana Silva entre as primeiras do feminino e Kelly Slater como uma das grandes atrações.</p><div class="meta">13/07/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/yago-dora-campeao-rio-pro-2026-surf-saquarema-wsl.html">Yago Dora vence Rio Pro 2026 em Saquarema; Sawyer Lindblad ganha pela 1ª vez na WSL</a><p class="excerpt">Surfista brasileiro brilhou em Itaúna, venceu Leonardo Fioravanti na final masculina e a americana conquistou sua primeira etapa no CT.</p><div class="meta">26/06/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/rio-pro-2026-day-off-semifinais-final-previsao-mar-saquarema.html">Rio Pro 2026 faz day off e mira finais com João Chianca e Yago Dora</a><p class="excerpt">Etapa brasileira da WSL pausa nesta terça-feira, tem próxima chamada às 7h de quarta e ainda precisa definir semifinais masculinas e finais em Itaúna.</p><div class="meta">23/06/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/rio-pro-wsl-2026-brasileiros-quartas-final-classificados-eliminados-saquarema.html">Brasil mantém quatro nomes nas quartas do WSL em Saquarema</a><p class="excerpt">Yago Dora, João Chianca, Samuel Pupo e Miguel Pupo avançam no masculino; Luana Silva cai nas quartas, Tati Weston-Webb e Italo Ferreira também se despedem da etapa brasileira.</p><div class="meta">21/06/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/rio-pro-wsl-2026-surf-primeiro-dia-classificados-eliminados-saquarema.html">Rio Pro da WSL começa com Braziliam Storm dominando, mas com baixas importantes</a><p class="excerpt">Primeiro dia da janela em Itaúna já teve baterias decisivas, mar pesado, brasileiros avançando e eliminações importantes e com torcida em peso na areia.</p><div class="meta">19/06/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/rio-pro-wsl-2026-saquarema-itauna-brasileiros-previsao-mar-19-27-junho.html">Rio Pro da WSL 2026: janela, previsão do mar e os brasileiros na etapa</a><p class="excerpt">VIVO Rio Pro 2026 acontece de 19 a 27 de junho na Praia de Itaúna, em Saquarema, com Brazilian Storm em alta, janela aberta para boas ondas e transmissão ao vivo no Brasil.</p><div class="meta">18/06/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/italo-medina-wsl-el-salvador-punta-roca-final-ranking.html">Ítalo Ferreira perde final em El Salvador mas segue líder da WSL</a><p class="excerpt">Depois de dois dias de day off em Punta Roca, o Surf City El Salvador Pro voltou com semifinal brasileira, título inédito de Leonardo Fioravanti, Carissa Moore campeã no feminino e mudanças importantes nos rankings da WSL.</p><div class="meta">14/06/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-el-salvador-pro-day-off-punta-roca-proxima-chamada.html">WSL mantém El Salvador Pro parado pelo segundo dia e mira reta final da janela</a><p class="excerpt">Competição teve novo day off em Punta Roca, com próxima chamada marcada para sábado; janela termina na segunda-feira e o evento pode ser encerrado assim que as condições melhorarem.</p><div class="meta">12/06/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-el-salvador-2026-dia-5-italo-medina-quartas.html">Ítalo e Medina avançam em El Salvador; Samuel e Chumbinho caem em dia difícil da WSL</a><p class="excerpt">Quinto dia do Surf City El Salvador Pro teve retomada após day off, apenas baterias masculinas, mar mexido em Punta Roca e brasileiros divididos entre classificações e eliminações.</p><div class="meta">10/06/2026 • surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-el-salvador-2026-4-dia-brasileiros-vento.html">WSL El Salvador: vento cancela baterias, Luana vai às quartas e Yago cai por 0,01</a><p class="excerpt">Quarto dia da etapa de El Salvador da WSL teve eliminação dramática de Yago Dora, Luana Silva classificada para enfrentar Carissa Moore e programação interrompida por vento forte em Punta Roca.</p><div class="meta">08/06/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-el-salvador-2026-segundo-dia-brasileiros-classificados.html">Italo, Medina, Samuel e João avançam no segundo dia da WSL em El Salvador</a><p class="excerpt">Segundo dia do Surf City El Salvador Pro teve retomada adiada por condições ruins, apenas baterias masculinas em Punta Roca, quatro brasileiros classificados às oitavas e eliminações de Filipe Toledo e Mateus Herdy.</p><div class="meta">06/06/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-el-salvador-2026-primeiro-dia-brasileiros-punta-roca.html">Yago Dora avança, Miguel e Alejo caem na estréia da WSL em El Salvador</a><p class="excerpt">Primeiro dia do Surf City El Salvador Pro teve ondas fortes em Punta Roca, Yago Dora classificado às oitavas, Miguel Pupo e Alejo Muniz eliminados, Luana Silva com estreia definida e mais brasileiros ainda vivos na etapa.</p><div class="meta">06/06/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/italo-ferreira-campeao-nova-zelelandia-lider-ranking-wsl.html">Italo Ferreira vence na Nova Zelândia e assume liderança da WSL</a><p class="excerpt">Surfista brasileiro conquista etapa histórica em Raglan, supera Yago Dora em semifinal marcada por interrupção de segurança e vence Morgan Cibilic na decisão para assumir a liderança da WSL.</p><div class="meta">25/05/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-nova-zelandia-yago-italo-semifinal-resultados.html">Yago Dora tira nota 10, Italo avança e Brasil terá semifinal na WSL da Nova Zelândia</a><p class="excerpt">Os dois brasileiros avançam no New Zealand Pro, garantem um represantante do país na final e mantêm o Brasil vivo na briga pelo título em Raglan.</p><div class="meta">24/05/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-nova-zelandia-brasileiros-classificados-italo-yago-pupo.html">Brasil terá quatro surfistas nas quartas da WSL na Nova Zelândia</a><p class="excerpt">Filipe Toledo supera Gabriel Medina em bateria acirrada, enquanto Yago Dora, Italo Ferreira e Miguel Pupo também avançam em Raglan.</p><div class="meta">23/05/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/brasileiros-wsl-surf-nova-zelandia-medina-filipe-classificados-luana-silva.html">Brasileiros iniciam na WSL da Nova Zelândia</a><p class="excerpt">New Zealand Pro estreia em Manu Bay com Medina e Luana Silva de lycra amarela, vitórias brasileiras no primeiro dia e duelo entre Medina e Filipe Toledo nas oitavas.</p><div class="meta">15/05/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/luana-silva-lider-ranking-wsl-historia-carreira.html">Luana Silva: quem é a brasileira que lidera a WSL</a><p class="excerpt">Aos 21 anos, nascida no Havaí e filha de brasileiros, Luana Silva virou uma das grandes histórias da WSL ao assumir a liderança do ranking mundial feminino.</p><div class="meta">04/05/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/resultado-brasileiros-gold-coast-wsl-luana-lider-medina-ranking.html">Resultado dos brasileiros em Gold Coast tem Luana Silva e Gabriel Medina no topo da WSL</a><p class="excerpt">Luana Silva fica com o vice em Gold Coast e assume a liderança mundial da WSL, enquanto Filipe Toledo chega à semifinal e Gabriel Medina segue no topo do ranking após a perna australiana.</p><div class="meta">04/05/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/brasileiros-classificados-quartas-final-gold-coast-wsl.html">Brasileiros brilham em Gold Coast e avançam na WSL</a><p class="excerpt">Filipe Toledo elimina Gabriel Medina, Samuel Pupo vence duelo contra Miguel, Mateus Herdy avança e Luana Silva mantém o Brasil vivo no feminino em Gold Coast.</p><div class="meta">03/05/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/brasileiros-classificados-oitavas-final-gold-coast-wsl.html">Brasileiros avançam às oitavas em Gold Coast pela WSL</a><p class="excerpt">Filipe Toledo, Gabriel Medina, Italo Ferreira, Samuel Pupo, Miguel Pupo e Mateus Herdy avançam às oitavas em Gold Coast; Luana Silva mantém o Brasil vivo no feminino.</p><div class="meta">02/05/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/etapa-gold-coast-wsl-snapper-rocks-baterias-brasileiros.html">Brasileiros na etapa da Gold Coast da WSL</a><p class="excerpt">Mateus Herdy estreia com vitória em Snapper Rocks, enquanto Gabriel Medina, Filipe Toledo, Ítalo Ferreira, Yago Dora, Luana Silva e outros brasileiros se preparam para as próximas baterias.</p><div class="meta">01/05/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/gabriel-medina-vice-margaret-river-lider-ranking-wsl.html">Gabriel Medina é vice em Margaret River e assume liderança da WSL</a><p class="excerpt">Gabriel Medina venceu Samuel Pupo na semifinal, mas acabou perdendo a final para George Pittar e confirmou um retorno com protagonismo ao Circuito Mundial, com semifinal em Bells Beach e vice em Margaret River.</p><div class="meta">26/04/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/gabriel-medina-margaret-river-wsl-2026-semifinal-brasileira.html">Medina avança e Brasil domina Margaret River na WSL</a><p class="excerpt">Gabriel Medina vence Crosby Colapinto, faz o maior somatório da etapa e vai enfrentar Samuel Pupo em semifinal brasileira no Margaret River Pro, que também tem Ítalo Ferreira e Luana Silva vivos na briga pelo título.</p><div class="meta">25/04/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/brasileiros-quartas-de-final-margaret-river-wsl.html">Brasileiros avançam em Margaret River, e Medina lidera corrida por vaga nas quartas</a><p class="excerpt">Brasil chega forte à reta decisiva da etapa de Margaret River da WSL, com Gabriel Medina, Samuel Pupo, Yago Dora, Ítalo Ferreira e Luana Silva ainda vivos na Austrália.</p><div class="meta">19/04/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/miguel-pupo-campeao-bells-beach-yago-dora-medina.html">Miguel Pupo é campeão em Bells Beach após semifinal histórica entre Yago Dora e Gabriel Medina</a><p class="excerpt">A Brazilian Storm brilhou na abertura da temporada 2026 da WSL em Bells Beach, com semifinal eletrizante entre Yago Dora e Gabriel Medina e título histórico de Miguel Pupo na final brasileira.</p><div class="meta">11/04/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/classificados-brasileiros-bells-beach-medina-italo-quartas-wsl.html">Bells Beach chega às quartas com brasileiros classificados e vitória de Gabriel Medina sobre Italo Ferreira</a><p class="excerpt">A etapa de Bells Beach entrou nas quartas de final com forte presença brasileira, destaque para a vitória de Gabriel Medina sobre Italo Ferreira e a definição dos próximos confrontos da Brazilian Storm na WSL.</p><div class="meta">09/04/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/brasileiros-bells-beach-wsl-2026-etapa.html">Brasileiros seguem vivos em Bells Beach e mantêm presença na fase decisiva da etapa</a><p class="excerpt">Com nomes já classificados às oitavas, outros ainda na disputa e a programação interrompida por causa das condições do mar, o Brasil segue forte em Bells Beach e mantém presença relevante na etapa australiana da WSL.</p><div class="meta">06/04/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/mundial-surf-longboard-2026-datas-etapas-essencia-wsl.html">Mundial de Surf Longboard 2026: veja as datas e etapas do circuito da WSL</a><p class="excerpt">Com paradas nos Estados Unidos, Austrália, Filipinas e El Salvador, o circuito reforça a identidade de uma modalidade marcada por tradição, estilo e uma ligação direta com a fase mais clássica do surfe.</p><div class="meta">28/03/2026 • Surf</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Surf"><a href="surf.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="surf.html" class="" aria-label="Página 1">1</a><span aria-current="page" aria-label="Página 2">2</span><a href="surf-3.html" class="" aria-label="Página 3">3</a><a href="surf-3.html" class="step next" aria-label="Próxima página">Próxima ›</a></nav><p>Página <b>2 de 3</b> &nbsp;·&nbsp; Matérias 31–60 de 64</p></div>
+<!-- CDE fim da lista -->
+
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
+

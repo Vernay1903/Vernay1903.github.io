@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Surf – Página 3 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados e destaques do Surf no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/surf-3.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Surf – Página 3 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados e destaques do Surf no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/surf-3.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FAVICON -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{
+      font-size:20px;
+      font-weight:700;
+      color:#FFF;
+      letter-spacing:.3px;
+      line-height:1;
+      text-decoration:none;
+    }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu{
+      background:#FFF;
+      padding:15px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      border-bottom:1px solid #E5E5E5;
+      position:sticky;
+      top:0;
+      z-index:999;
+      width: 100%;
+    }
+
+    .sports-menu a{
+      flex:1 1 120px;
+      max-width:150px;
+      text-align:center;
+      padding:12px 8px;
+      border:1px solid #1E4BA5;
+      border-radius:10px;
+      color:#1E4BA5;
+      text-decoration:none;
+      font-size:14px;
+      font-weight:600;
+      background:#FFF;
+      transition:.3s;
+      white-space:nowrap;
+    }
+
+    .sports-menu a:hover{ background:#1E4BA5; color:#FFF; }
+    .sports-menu a.active{ background:#1E4BA5; color:#FFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF;
+      border:1px solid #E5E5E5;
+      border-radius:14px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06);
+      margin-bottom:16px;
+    }
+
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+
+    .news-list a{
+      text-decoration:none;
+      color:#0A1E3A;
+      font-weight:700;
+      display:inline-block;
+      margin-bottom:6px;
+      font-size:18px;
+      line-height:1.3;
+    }
+
+    .news-list a:hover{ color:#1E4BA5; }
+
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{
+      background:#0A1E3A;
+      text-align:center;
+      padding:20px;
+      font-size:14px;
+      color:#FFF;
+    }
+
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top:0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf" class="active" aria-current="page">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+
+    <div class="hero-central">
+      <h1>Surf</h1>
+      <p>Últimas notícias, resultados e destaques do surf.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/wsl-2026-surf-etapas-tradicao-praias.html">WSL 2026: etapas, tradição das praias e o que cada onda exige dos surfistas</a><p class="excerpt">O calendário da WSL em 2026 reúne ondas clássicas, novidade na rota, etapa em piscina e o fechamento em Pipeline, mostrando como cada praia muda a exigência do circuito.</p><div class="meta">23/03/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/kelly-slater-historia-surfe-titulos-pipeline.html">Kelly Slater: títulos, recordes e por que ele marcou a história do surfe</a><p class="excerpt">Com 11 títulos mundiais e feitos separados por três décadas, ele transformou domínio, técnica e longevidade em um legado sem paralelo no surfe profissional.</p><div class="meta">18/03/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/ondas-gigantes-nazare-portugal-recordes-brasileiros-burle-maya-chumbo.html">Ondas de Nazaré: o fenômeno gigante de Portugal que redefiniu o surfe de ondas grandes</a><p class="excerpt">Entenda por que Nazaré virou referência mundial em ondas gigantes, os recordes históricos e o protagonismo brasileiro com Carlos Burle, Maya Gabeira e Lucas Chumbo.</p><div class="meta">25/02/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-2026-como-funciona-circuito-surf-brasil-brazilian-storm.html">WSL 2026: como funciona o circuito mundial de surf e por que o Brasil virou potência com a Brazilian Storm</a><p class="excerpt">Entenda como funciona o circuito mundial da WSL, a lógica das etapas e por que o Brasil virou potência no surf com a Brazilian Storm.</p><div class="meta">19/02/2026 • Surf</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Surf"><a href="surf-2.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="surf.html" class="" aria-label="Página 1">1</a><a href="surf-2.html" class="" aria-label="Página 2">2</a><span aria-current="page" aria-label="Página 3">3</span><span class="off step next" aria-disabled="true" aria-label="Próxima página">Próxima ›</span></nav><p>Página <b>3 de 3</b> &nbsp;·&nbsp; Matérias 61–64 de 64</p></div>
+<!-- CDE fim da lista -->
+
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
+

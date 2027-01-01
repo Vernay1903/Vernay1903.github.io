@@ -222,6 +222,7 @@
       .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
     }
   </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
 </head>
 
 <body>
@@ -249,7 +250,7 @@
   <a href="handebol.html" data-slug="handebol">Handebol</a>
   <a href="lutas.html" data-slug="lutas">Lutas</a>
   <a href="skate.html" data-slug="skate">Skate</a>
-  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="surf.html" data-slug="surf" class="active" aria-current="page">Surf</a>
   <a href="tenis.html" data-slug="tenis">Tênis</a>
   <a href="volei.html" data-slug="volei">Vôlei</a>
   <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
@@ -263,16 +264,40 @@
       <p>Últimas notícias, resultados e destaques do surf.</p>
     </div>
 
-    <div class="card">
-      <h2 class="section-title"></h2>
-      <ul class="news-list" id="categoryList">
-        <li>
-          <a href="#">Carregando...</a>
-          <p class="excerpt">Aguarde...</p>
-          <div class="meta"></div>
-        </li>
-      </ul>
-    </div>
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/retrospectiva-surf-2026-gabriel-medina-tetracampeao-mundial-wsl.html">Retrospectiva Surf: Gabriel Medina conquista o tetra e Brasil domina o Mundial</a><p class="excerpt">Medina conquistou seu quarto título mundial, Molly Picklum garantiu o bicampeonato consecutivo e o Brasil terminou a temporada com quatro surfistas entre os seis melhores do mundo. No cenário nacional, Douglas Silva alcançou um tricampeonato inédito, enquanto Juliana dos Santos voltou ao topo do surfe brasileiro.</p><div class="meta">28/12/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/gabriel-medina-tetracampeao-mundial-surfe-wsl-pipe-masters-havai-2026.html">Gabriel Medina conquista o tetracampeonato mundial no Havaí</a><p class="excerpt">Após ficar afastado das competições durante toda a temporada de 2025, Medina conquistou seu quarto título mundial de surfe. O brasileiro garantiu a conquista nas quartas de final do Pipe Masters, igualou o australiano Mark Richards e agora tem apenas Kelly Slater à sua frente entre os maiores campeões da história da modalidade.</p><div class="meta">19/12/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-pipe-masters-2026-terceiro-dia-gabriel-medina-resultados-quartas-de-final.html">Pipe Masters 2026: Gabriel Medina fica a uma vitória do tetracampeonato mundial</a><p class="excerpt">Medina avançou às quartas de final em Pipeline e ficou a uma vitória de conquistar seu quarto título mundial de surfe. O terceiro dia de competição também foi marcado pela eliminação de Yago Dora e John John Florence, pela despedida de Alejo Muniz e pelas classificações de Italo Ferreira e Miguel Pupo. Apenas três surfistas seguem na disputa pelo título mundial masculino.</p><div class="meta">18/12/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-havai-pipe-masters-2026-segundo-dia-resultados-baterias-final-feminina.html">WSL Pipe Masters: segundo dia define finalistas no feminino</a><p class="excerpt">Após cinco dias consecutivos de day off, o Pipe Masters voltou a ter baterias com uma programação inteiramente dedicada à categoria feminina. Luana Silva chegou às semifinais e encerrou a melhor temporada de sua carreira, enquanto Carissa Moore e Molly Picklum vão decidir o título mundial.</p><div class="meta">16/12/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-havai-pipe-masters-2026-primeiro-dia-resultados-john-john-florence.html">Pipe Masters começa com ondas gigantes e domínio havaiano no primeiro dia</a><p class="excerpt">John John Florence foi o grande destaque da abertura da última etapa da temporada, vencendo duas baterias e avançando na competição. Com ondas de até 4,5 metros e condições desafiadoras em Pipeline, os brasileiros ainda não estrearam na disputa que definirá os campeões mundiais da temporada.</p><div class="meta">10/12/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-havai-pipe-masters-2026-titulo-mundial-datas-previsao-ondas.html">WSL no Havaí: Pipe Masters define os campeões mundiais da temporada</a><p class="excerpt">Com cinco brasileiros na disputa pelos títulos mundiais, o Circuito Mundial de Surfe encerra a temporada de 2026 entre os dias 8 e 20 de dezembro, nas tradicionais ondas de Pipeline. Confira os detalhes da competição, os cenários para os títulos e a história de uma das etapas mais emblemáticas da modalidade.</p><div class="meta">04/12/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-filipinas-2026-finals-day-gabriel-medina-caitlin-simmers-campeoes.html">WSL Filipinas: Gabriel Medina é campeão em Cloud 9</a><p class="excerpt">Surfista brasileiro encerrou um jejum de mais de três anos sem títulos no Circuito Mundial, enquanto Caitlin Simmers conquistou a decisão feminina. A competição deste ano marcou a estreia das Filipinas na elite da WSL e teve impacto direto na corrida pelos títulos mundiais.</p><div class="meta">03/11/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-filipinas-2026-terceiro-dia-resultados-semifinais.html">WSL Filipinas: semifinais definidas em terceiro dia de grandes atuações em Cloud 9</a><p class="excerpt">O terceiro dia do Philippines Pro teve nota 9,87 de Yago Dora, virada decisiva de Gabriel Medina, eliminação de Filipe Toledo e Luana Silva, além de uma grande surpresa no feminino com a queda da líder mundial Molly Picklum.</p><div class="meta">02/11/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-filipinas-2026-segundo-dia-resultados-brasileiros-eliminacoes-classificados.html">WSL Filipinas: 2º dia tem eliminação de Italo Ferreira e destaque dos surfistas locais</a><p class="excerpt">O segundo dia do Philippines Pro, disputado em Cloud 9, teve 16 baterias, eliminações importantes na disputa pelo título mundial, classificação de Luana Silva e atuações surpreendentes dos representantes filipinos.</p><div class="meta">01/11/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-filipinas-2026-primeiro-dia-resultados-brasileiros-previsao-ondas.html">WSL Filipinas 2026: Simmers brilha com nota 9,00 e vento interrompe primeiro dia em Cloud 9</a><p class="excerpt">A estreia histórica do Championship Tour nas Filipinas teve apenas duas baterias femininas, mas já provocou mudanças importantes na corrida pelo título mundial. Caitlin Simmers e Yolanda Hopkins avançaram às quartas de final, enquanto os oito brasileiros aguardam suas estreias.</p><div class="meta">31/10/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/nazare-big-wave-challenge-2026-2027-datas-brasileiros-transmissao.html">Nazaré Big Wave Challenge: campeonato de ondas gigantes reúne elite do surfe mundial</a><p class="excerpt">Organizado pela WSL, a competição transforma a Praia do Norte, num palco de uma das competições mais extremas do surfe. A temporada 2026/2027 reúne brasileiros e com disputas definidas pelas condições do Oceano Atlântico.</p><div class="meta">29/10/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-filipinas-2026-inicio-brasileiros-baterias-previsao-ondas-horarios.html">WSL Filipinas 2026: início, brasileiros, baterias, previsão das ondas e horários</a><p class="excerpt">O Philippines Pro marca a entrada da famosa onda de Cloud 9, na ilha de Siargao, na elite do surfe mundial. A competição integra a reta final do Championship Tour e representa um capítulo histórico para o surfe filipino.</p><div class="meta">28/10/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-portugal-2026-surf-finals-day-resultados-campeoes-ranking.html">WSL Portugal 2026: Gabriel Medina é vice-campeão e Molly Picklum conquista o título no feminino</a><p class="excerpt">O Finals Day do MEO Rip Curl Pro teve uma virada espetacular na decisão masculina, três brasileiros nas semifinais e mudança na liderança do ranking feminino. Griffin Colapinto e Molly Picklum foram os campeões em Supertubos, em um dia decisivo para a corrida pelos títulos mundiais de surf.</p><div class="meta">23/10/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-portugal-2026-peniche-resultados-baterias-quartas-de-final-brasileiros-semifinais.html">WSL Portugal 2026: resultados das baterias das quartas de final e brasileiros nas semifinais</a><p class="excerpt">Após dois dias de day off, a WSL voltou a Peniche e definiu as semifinais. Confira os resultados das baterias, os destaques brasileiros e os próximos confrontos.</p><div class="meta">20/10/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-portugal-2026-segundo-dia-resultados-proxima-chamada-previsao-mar.html">WSL Portugal 2026: segundo dia tem piora do mar e competição é interrompida</a><p class="excerpt">O MEO Rip Curl Pro avançou com duas baterias das quartas de final femininas neste sábado, 17 de outubro, antes de ser paralisado pela deterioração das ondas em Supertubos. A organização marcou uma reavaliação das condições do mar, e a previsão indica mudanças importantes para a sequência da etapa.</p><div class="meta">17/10/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-portugal-2026-primeiro-dia-resultados-confrontos-quartas-de-final.html">WSL Portugal 2026: brasileiros avançam e primeiro dia tem grandes surpresas em Peniche</a><p class="excerpt">A abertura do MEO Rip Curl Pro teve vitórias importantes do Brasil, eliminações de favoritos e uma atuação histórica dos surfistas portugueses. Gabriel Medina, Ítalo Ferreira e Yago Dora chegaram às quartas de final, enquanto a disputa feminina surpreendeu com a queda da líder mundial Gabriela Bryan.</p><div class="meta">16/10/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-portugal-2026-peniche-datas-brasileiros-ranking-baterias-onde-assistir.html">WSL Portugal 2026: datas, brasileiros e baterias iniciais confirmadas</a><p class="excerpt">O MEO Rip Curl Pro Portugal será disputado de 16 a 25 de outubro, na Praia de Supertubos, e marcará a entrada do Circuito Mundial de Surfe em sua fase decisiva, com Yago Dora na liderança e oito brasileiros na disputa.</p><div class="meta">13/10/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-trestles-2026-miguel-pupo-campeao-erin-brooks-finals-day.html">Miguel Pupo vence Trestles e Erin Brooks faz história na Califórnia</a><p class="excerpt">Brasileiro supera Kanoa Igarashi em final decidida nos minutos finais, conquista sua segunda etapa na temporada e sobe no ranking; no feminino, Erin Brooks emenda o terceiro título consecutivo no Championship Tour.</p><div class="meta">18/09/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-trestles-2026-brasileiros-quartas-finals-day.html">WSL em Trestles: dia de zebras, brilho brasileiro e definição das quartas de final</a><p class="excerpt">Yago Dora, Miguel Pupo, Mateus Herdy e Luana Silva avançaram em baterias marcadas pela queda de Gabriel Medina, Italo Ferreira e Filipe Toledo e por mudanças importantes na disputa do ranking mundial.</p><div class="meta">17/09/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-trestles-2026-round-2-baterias-resultados.html">WSL retoma Trestles após três dias de day off</a><p class="excerpt">Lexus Trestles Pro voltou à água nesta quarta-feira após três dias seguidos de paralisação. Yago Dora e Ítalo Ferreira venceram suas baterias, João Chianca e Alejo Muniz foram eliminados e a WSL já marcou nova chamada para esta quinta-feira, quando pretende acelerar a disputa em Lower Trestles.</p><div class="meta">17/09/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-trestles-2026-day-off-proxima-chamada-confrontos-previsao-ondas.html">WSL Trestles Pro 2026: início com dois dias de day off e novo swell no radar</a><p class="excerpt">Lexus Trestles começou com apenas sete baterias disputadas em dois dias antes da organização decretar pausa no domingo e nesta segunda-feira. A próxima chamada será na terça, mas a previsão aponta quarta e quinta como os dias mais promissores para a volta das ondas.</p><div class="meta">14/09/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/lexus-trestles-pro-2026-wsl-brasileiros-ranking-previsao-baterias-ondas-datas.html">Lexus Trestles Pro da WSL 2026: tradição, alta performance e peso decisivo na temporada</a><p class="excerpt">A nona e última etapa regular do Championship Tour da World Surf League, chega a Lower Trestles e ocupa um lugar especial no surfe profissional. Em 2026, o Lexus Pro será disputado entre 11 e 20 de setembro, em San Clemente, na Califórnia.</p><div class="meta">08/09/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/fiji-pro-2026-resultados-final-medina-ranking-wsl.html">Fiji Pro 2026: Medina fica com o vice e Brooks leva título no feminino em Cloudbreak</a><p class="excerpt">Cole Houshmand vence Gabriel Medina na final do Fiji Pro 2026, Erin Brooks leva o título feminino e a etapa muda o ranking da WSL.</p><div class="meta">02/09/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/fiji-pro-2026-dia-5-final-feminina-semifinal-masculina.html">Quinto dia do Fiji Pro 2026 tem nota 10 e Gabriel Medina vivo em Cloudbreak</a><p class="excerpt">A sequência da competição transformou algumas das baterias mais importantes da oitava etapa do Championship Tour, com ondas de seis a oito pés, o evento avançou até a definição da final feminina e das primeiras vagas nas semifinais masculinas.</p><div class="meta">02/09/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/fiji-pro-2026-dia-3-cloudbreak-quartas-previsao-ondas.html">Fiji Pro volta com zebras no feminino em Cloudbreak e swell gigante entra no radar da WSL</a><p class="excerpt">Depois de uma sequência de paralisações e dayoff, o Championship Tour voltou à água para uma sessão curta e exclusivamente feminina, com as quartas de final definidas e cinco brasileiros aguardando o Round 3 masculino, a próxima chamada será na quarta-feira em Fiji, quando a previsão aponta a chegada do maior swell da janela do evento.</p><div class="meta">31/08/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/fiji-pro-2026-segundo-dia-medina-italo-brasileiros-cloudbreak.html">WSL Fiji Pro 2026: Medina, Italo, Samuel e Miguel Pupo avançam para as oitavas</a><p class="excerpt">O segundo dia completou o Round 2 masculino em Cloudbreak e colocou cinco brasileiros nas oitavas de final, juntando-se a Yago Dora, que já havia avançado no primeiro dia, Filipe Toledo, João Chianca e Alejo Muniz foram eliminados.</p><div class="meta">27/08/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/fiji-pro-2026-primeiro-dia-resultados-cloudbreak-wsl.html">Fiji Pro 2026 começa com nota 10 de Erin Brooks e vitória de Yago Dora em Cloudbreak</a><p class="excerpt">A abertura da etapa teve ondas de 4 a 8 pés, uma nota perfeita, bateria brasileira e um contexto importante na corrida pelo título mundial, com Italo Ferreira chegando à etapa usando a lycra amarela de líder.</p><div class="meta">26/08/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/tahiti-pro-2026-teahupoo-surf-campeoes-brasileiros-ranking-wsl.html">Tahiti Pro 2026 em Teahupo’o: campeões, resultados dos brasileiros e ranking após a etapa</a><p class="excerpt">Seth Moniz e Erin Brooks conquistaram Teahupo’o em um Finals Day de tubos e viradas. Ítalo Ferreira foi o melhor brasileiro, chegou à semifinal e deixou o Taiti como líder do ranking mundial, enquanto Luana Silva caiu cedo mas ocupa a 5ª posição entre as mulheres.</p><div class="meta">14/08/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/gabriel-medina-surfista-carreira-titulos.html">Gabriel Medina: títulos, Olimpíadas e a trajetória do atleta que mudou o surfe brasileiro</a><p class="excerpt">Tricampeão mundial, medalhista olímpico e primeiro brasileiro a conquistar o título da elite do surfe, ele se tornou um dos principais símbolos da geração que transformou o Brasil em potência no circuito mundial.</p><div class="meta">13/08/2026 • Surf</div></li>
+<li><a href="https://cortedosesportes.com.br/wsl-teahupoo-2026-brasileiros-classificados-oitavas-resultados.html">WSL Teahupo’o 2026: brasileiros avançam às oitavas em dia de mar pesado</a><p class="excerpt">Tahiti Pro entra nas oitavas de final com Italo Ferreira, João Chianca, Alejo Muniz e Miguel Pupo ainda na disputa, em fase marcada pelo confronto de Gabriel Medina x Kely Slater.</p><div class="meta">11/08/2026 • Surf</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Surf"><span class="off step back" aria-disabled="true" aria-label="Página anterior">‹ Anterior</span><span aria-current="page" aria-label="Página 1">1</span><a href="surf-2.html" class="" aria-label="Página 2">2</a><a href="surf-3.html" class="" aria-label="Página 3">3</a><a href="surf-2.html" class="step next" aria-label="Próxima página">Próxima ›</a></nav><p>Página <b>1 de 3</b> &nbsp;·&nbsp; Matérias 1–30 de 64</p></div>
+<!-- CDE fim da lista -->
 
   </div>
 </main>
@@ -285,80 +310,7 @@
   <a href="termos.html">Termos de Uso</a>
 </footer>
 
-<script>
-  const NEWS_JSON_URL = "noticias.json";
-  const CATEGORY_SLUG = "surf";
-  const CATEGORY_NAME = "Surf";
-  const MAX_ITEMS = 999;
 
-  document.querySelectorAll("#sportsMenu a").forEach(a => {
-    if (a.dataset.slug === CATEGORY_SLUG) a.classList.add("active");
-  });
-
-  function escapeHtml(str) {
-    return String(str || "").replace(/[&<>"']/g, s => ({
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      '"': "&quot;",
-      "'": "&#39;"
-    }[s]));
-  }
-
-  function norm(str){
-    return String(str||"").normalize("NFD")
-      .replace(/[\u0300-\u036f]/g,"")
-      .toLowerCase().trim();
-  }
-
-  function renderList(items) {
-    const list = document.getElementById("categoryList");
-
-    if (!items.length) {
-      list.innerHTML = `
-        <li>
-          <p class="empty">
-            Ainda não há notícias em <b>${escapeHtml(CATEGORY_NAME)}</b>.
-            <br>Adicione notícias no <b>noticias.json</b> com category: "${escapeHtml(CATEGORY_NAME)}".
-          </p>
-        </li>
-      `;
-      return;
-    }
-
-    list.innerHTML = items.slice(0, MAX_ITEMS).map(it => `
-      <li>
-        <a href="${escapeHtml(it.url || "#")}">${escapeHtml(it.title || "Sem título")}</a>
-        <p class="excerpt">${escapeHtml(it.excerpt || "")}</p>
-        <div class="meta">${escapeHtml(it.date || "Hoje")} • ${escapeHtml(it.category || CATEGORY_NAME)}</div>
-      </li>
-    `).join("");
-  }
-
-  async function loadCategory(){
-    try{
-      const res = await fetch(NEWS_JSON_URL,{cache:"no-store"});
-      if(!res.ok) throw new Error("Falha ao carregar noticias.json");
-      const data = await res.json();
-
-      const items = Array.isArray(data) ? data : (Array.isArray(data.items) ? data.items : []);
-
-      const filtered = items.filter(it => {
-        const c = norm(it.category);
-        return c === norm(CATEGORY_NAME) || c === norm(CATEGORY_SLUG);
-      });
-
-      renderList(filtered);
-
-    }catch(e){
-      document.getElementById("categoryList").innerHTML =
-        `<li><p class="empty">Não foi possível carregar as notícias.<br>Verifique se <b>noticias.json</b> está na raiz do site.</p></li>`;
-      console.error(e);
-    }
-  }
-
-  loadCategory();
-</script>
 
 <script src="share.js"></script>
 

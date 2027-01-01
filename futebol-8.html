@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Futebol – Página 8 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/futebol-8.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Futebol – Página 8 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/futebol-8.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{ font-size:20px; font-weight:700; color:#FFF; letter-spacing:.3px; line-height:1; text-decoration:none; }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu {
+      background: #FFFFFF;
+      padding: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      border-bottom: 1px solid #E5E5E5;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      width: 100%;
+    }
+
+    .sports-menu a {
+      flex: 1 1 120px;
+      max-width: 150px;
+      text-align: center;
+      padding: 12px 8px;
+      border: 1px solid #1E4BA5;
+      border-radius: 10px;
+      color: #1E4BA5;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      background-color: #FFFFFF;
+      transition: 0.3s;
+      white-space: nowrap;
+    }
+
+    .sports-menu a:hover { background: #1E4BA5; color: #FFFFFF; }
+    .sports-menu a.active { background: #1E4BA5; color: #FFFFFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF; border:1px solid #E5E5E5; border-radius:14px; padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06); margin-bottom:16px;
+    }
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+    .news-list a{ text-decoration:none; color:#0A1E3A; font-weight:700; display:inline-block; margin-bottom:6px; font-size:18px; line-height:1.3; }
+    .news-list a:hover{ color:#1E4BA5; }
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{ background:#0A1E3A; text-align:center; padding:20px; font-size:14px; color:#FFF; }
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top: 0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol" class="active" aria-current="page">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+    <div class="hero-central">
+      <h1>Futebol</h1>
+      <p>Últimas notícias, resultados, campeonatos e destaques do futebol.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/argentina-derrota-final-copa-mundo-2026-messi.html">Argentina perde a final da Copa do Mundo de 2026: domínio espanhol e a despedida de Messi</a><p class="excerpt">Atual campeã mundial, chegou à segunda decisão consecutiva, mas foi completamente neutralizada e perdeu na prorrogação, a derrota também marcou a provável despedida de Lionel Messi das Copas e abriu dúvidas sobre a continuidade da geração comandada por Lionel Scaloni.</p><div class="meta">20/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/artilheiros-copa-do-mundo-lista-completa-maior-goleador-historia.html">Artilheiros da Copa do Mundo: lista completa desde 1930 e o maior goleador da história</a><p class="excerpt">Veja todos os artilheiros de todas as Copas do Mundo desde 1930, o recorde de gols em uma única edição e quem é o maior goleador da história do torneio.</p><div class="meta">20/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/fluminense-titulo-libertadores-campanha-completa.html">Título do Fluminense na Libertadores: campanha completa do título inédito</a><p class="excerpt">Tricolor Carioca conquistou sua primeira conquista em 2023, com uma campanha histórica, final no Maracanã, John Kennedy herói da prorrogação e Fernando Diniz no comando de um time que transformou técnica, coragem e identidade em glória eterna.</p><div class="meta">19/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/inglaterra-franca-terceiro-lugar-copa-do-mundo-2026.html">Inglaterra vence França e conquista o terceiro lugar da Copa do Mundo 2026</a><p class="excerpt">Em duelo histórico de dez gols, seleção inglesa abre 4 a 0 no primeiro tempo, resiste à reação francesa e garante sua melhor colocação em um Mundial desde o título de 1966.</p><div class="meta">18/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/cruzeiro-titulos-libertadores-campanhas-completas.html">Títulos do Cruzeiro na Libertadores: campanhas completas das conquistas celeste</a><p class="excerpt">Clube mineiro é bicampeão da América, da máquina de Palhinha, Nelinho e Jairzinho ao time de Dida, Marcelo Ramos e Elivélton, a Raposa construiu uma história continental marcada por gols históricos, decisões dramáticas, Mineirão lotado e noites eternas para a torcida celeste.</p><div class="meta">18/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/finais-libertadores-sul-americana-2026-cidades-estadios.html">Finais da Libertadores e Sul-Americana 2026: cidades e estádios</a><p class="excerpt">Montevidéu e Barranquilla receberão as duas principais decisões do futebol sul-americano em novembro, além das datas, conheça a história dos estádios e as regiões onde estão localizados.</p><div class="meta">18/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/atletico-mg-titulo-libertadores-campanha-completa.html">Título do Atlético-MG na Libertadores: campanha completa da conquista do Galo</a><p class="excerpt">Clube mineiro conquistou a América em uma campanha épica, com viradas, defesas históricas, pênaltis dramáticos, Ronaldinho como maestro e Victor canonizado pela Massa.</p><div class="meta">17/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/iker-casillas-goleiro-carreira-titulos-espanha-real-madrid.html">Iker Casillas: carreira e história do ídolo da Espanha e do Real Madrid</a><p class="excerpt">O ex goleiro construiu uma carreira marcada por reflexos extraordinários, liderança e defesas decisivas nos maiores palcos do futebol.</p><div class="meta">17/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/final-copa-do-mundo-2026-espanha-argentina.html">Argentina x Espanha na final da Copa do Mundo 2026: campanhas e o peso histórico da decisão</a><p class="excerpt">Espanhóis e argentinos disputam o título da primeira Copa do Mundo com 48 seleções em uma final inédita, marcada pelo confronto entre o melhor ataque e a melhor defesa da competição, pelo encontro de Lionel Messi com a geração de Lamine Yamal.</p><div class="meta">16/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/internacional-titulos-libertadores-campanhas-completas.html">Títulos do Internacional na Libertadores: campanhas completas das conquistas coloradas</a><p class="excerpt">Clube gaúcho é bicampeão da América, com conquistas em 2006 e 2010, com times de Fernandão, Rafael Sóbis e Abel Braga ao de D’Alessandro, Giuliano e Sóbis, o Colorado construiu uma história continental marcada por Beira-Rio pulsante, decisões brasileiras, viradas, gol fora de casa e noites eternas para a torcida.</p><div class="meta">16/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/argentina-classificada-final-copa-do-mundo-2026-semifinal-inglaterra.html">Argentina vira sobre a Inglaterra no fim e avança à final da Copa do Mundo de 2026</a><p class="excerpt">Atual campeã mundial marcou duas vezes nos minutos finais, venceu um duelo carregado de rivalidade e chega a segunda final seguida.</p><div class="meta">15/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/gianluigi-buffon-goleiro-carreira-titulos-italia-juventus.html">Gianluigi Buffon: carreira, títulos da lenda debaixo das traves</a><p class="excerpt">Campeão da Copa do Mundo, recordista de jogos pela seleção da Itália e símbolo de Parma e Juventus, o goleiro construiu uma trajetória de 28 anos marcada por longevidade, liderança, defesas decisivas e uma permanência rara entre os melhores da posição do futebol mundial.</p><div class="meta">15/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/espanha-classificada-final-copa-do-mundo-2026.html">Espanha vence a França e está classificada para a final da Copa do Mundo 2026</a><p class="excerpt">Com gols de Mikel Oyarzabal e Pedro Porro, seleção espanhola controla a semifinal em Dallas, neutraliza Kylian Mbappé e garante presença na decisão do Mundial após 16 anos</p><div class="meta">14/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/corinthians-titulo-libertadores-campanha-completa.html">Título do Corinthians na Libertadores: campanha completa, gols e os destaques da conquista</a><p class="excerpt">Clube alvinegro conquistou seu primeiro e único troféu em 2012, de forma invicta, com uma campanha histórica, defesa quase impenetrável, Cássio decisivo, Emerson Sheik herói da final e Tite no comando de um time que marcou para sempre a Fiel.</p><div class="meta">14/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/manuel-neuer-goleiro-carreira-titulos-bayern-alemanha.html">Manuel Neuer: carreira, títulos e a revolução do goleiro alemão</a><p class="excerpt">Ídolo do Bayern de Munique e referência de goleiro-líbero, Neuer transformou a maneira de atuar na posição, o alemão encerrou seu ciclo na seleção após disputar sua quinta e última Copa do Mundo, em 2026.</p><div class="meta">14/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/rogerio-ceni-goleiro-carreira-titulos-gols-sao-paulo.html">Rogério Ceni: carreira, títulos, gols e a ligação com o São Paulo</a><p class="excerpt">Recordista de partidas pelo clube paulista e maior goleiro-artilheiro da história do futebol, construiu uma carreira marcada por longevidade, liderança, grandes defesas, títulos internacionais e uma identificação praticamente inseparável do clube do Morumbi.</p><div class="meta">13/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/sao-paulo-titulos-libertadores-campanhas-completas.html">Títulos do São Paulo na Libertadores: campanhas completas, gols e craques históricos</a><p class="excerpt">Clube paulista é tricampeão da Continental, com conquistas em 1992, 1993 e 2005, com Telê Santana a Paulo Autuori, de Raí a Rogério Ceni, o Tricolor construiu uma das histórias mais fortes do futebol brasileiro na América.</p><div class="meta">13/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/semifinais-copa-do-mundo-2026-datas-horarios-jogos.html">Semifinais definidas da Copa do Mundo de 2026 reúnem apenas campeãs</a><p class="excerpt">Argentina, Inglaterra, França e Espanha carregam sete títulos mundiais, ataques decisivos, defesas históricas e rivalidades que atravessam gerações em duas semifinais que já nascem inesquecíveis.</p><div class="meta">12/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/argentina-suica-classificacao-semifinal-copa-do-mundo-2026.html">Argentina vence a Suíça na prorrogação e avança à semifinal da Copa do Mundo 2026 </a><p class="excerpt">Mac Allister abriu o placar, Ndoye empatou, e gols de Julián Álvarez e Lautaro Martínez no tempo extra garantiram a vitória por 3 a 1 e a classificação para enfrentar a Inglaterra.</p><div class="meta">12/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/inglaterra-noruega-classificacao-semifinal-copa-do-mundo-2026.html">Inglaterra vence a Noruega e avança à semifinal da Copa do Mundo de 2026</a><p class="excerpt">ude Bellingham marcou os dois gols da vitória inglesa por 2 a 1, conteve o avanço histórico da Noruega de Erling Haaland e colocou os Three Lions entre as quatro melhores seleções do Mundial de 2026.</p><div class="meta">11/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/santos-titulos-libertadores-pele-neymar-campanhas.html">Títulos do Santos na Libertadores: campanhas completas, gols e craques das conquitas</a><p class="excerpt">Clube paulista é tricampeão da Copa Libertadores tendo times histórico de Pelé ao Neymar, construiu uma trajetória continental marcada por futebol ofensivo, decisões contra gigantes, noites históricas na Vila Belmiro, Pacaembu e Maracanã.</p><div class="meta">11/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/espanha-belgica-classificacao-semifinal-copa-do-mundo-2026.html">Espanha vence a Bélgica e avança à semifinal da Copa do Mundo de 2026</a><p class="excerpt">Seleção espanhola ganhou por 2 a 1 em Los Angeles, manteve a campanha invicta no Mundial e avançou para enfrentar a França em um novo capítulo de uma das grandes rivalidades europeias.</p><div class="meta">10/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/inicio-campeonatos-europeus-futebol-2026-2027.html">Quando começam as ligas europeias 2026/27: Datas, mudanças de tabela e favoritos</a><p class="excerpt">Premier League, LaLiga, Serie A, Ligue 1 e Campeonato Português abrem a temporada entre 9 e 23 de agosto. Veja quem defende o título, os clubes que conquistaram o acesso e as principais mudanças no calendário europeu.</p><div class="meta">10/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/gremio-titulos-libertadores-campanhas-completas.html">Títulos do Grêmio na Libertadores: campanhas completas do Imortal Tricolor</a><p class="excerpt">Clube gaúcho é tricampeão continental, com títulos em 1983, 1995 e 2017. Do time guerreiro de Valdir Espinosa ao futebol técnico de Renato Portaluppi, o Tricolor construiu uma história marcada por decisão, imposição fora de casa, ídolos eternos e noites inesquecíveis no Olímpico e na Arena.</p><div class="meta">10/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/franca-classificada-semifinal-copa-mundo-2026-marrocos.html">França vence Marrocos e chega à semifinal da Copa do Mundo 2026</a><p class="excerpt">Mbappé e Dembélé decidiram em seis minutos, Bounou evitou um placar mais elástico, e a seleção francesa manteve viva a chance de alcançar uma terceira final consecutiva de Mundial, algo raro na história.</p><div class="meta">09/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-titulos-libertadores-campanhas-completas.html">Títulos do Palmeiras na Libertadores: campanhas completas, gols, craques e finais históricas</a><p class="excerpt">O clube paulista tem três títulos continentais, conquistados em 1999, 2020 e 2021, sendo da “canonização” de Marcos ao bicampeonato de Abel Ferreira, construindo uma das trajetórias mais fortes do Brasil na competição.</p><div class="meta">09/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/quartas-final-copa-mundo-2026-jogos-datas-horarios.html">Quartas de final da Copa do Mundo 2026: jogos, datas e horários</a><p class="excerpt">Fase de mata-mata reúne seis seleções europeias, uma africana e outra sulamericana, que definem os semifinalistas, em confrontos com favoritos, zebras e estrelas como Mbappé, Messi, Haaland, Kane, Yamal.</p><div class="meta">08/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/flamengo-titulos-libertadores-campanhas-completas.html">Títulos do Flamengo na Libertadores: campanhas completas e jogadores destaques</a><p class="excerpt">Clube carioca foi o primeiro brasileiro a se tornar tetracampeão da Libertadores, com conquistas em 1981, 2019, 2022 e 2025, com as geraçôes de Zico ao time campeão com Filipe Luís, o clube construiu uma trajetória continental marcada por craques, artilheiros e jogos que viraram patrimônio da torcida.</p><div class="meta">08/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/santo-andre-campeao-copa-do-brasil-2004-campanha-completa.html">Santo André campeão da Copa do Brasil de 2004: campanha completa de uma zebra histórica</a><p class="excerpt">O clube do interior paulista conquistou o título com uma campanha improvável, eliminando gigantes do futebol nacional até levantar a taça no Maracanã em uma das maiores zebras da história do futebol brasileiro.</p><div class="meta">08/07/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/suica-colombia-penaltis-classificacao-quartas-copa-mundo-2026.html">Suíça elimina Colômbia nos pênaltis e vai às quartas da Copa do Mundo de 2026</a><p class="excerpt">Com Kobel decisivo, europeus vencem nas penalidades e voltam às quartas de final de uma Copa do Mundo após 72 anos.</p><div class="meta">07/07/2026 • Futebol</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Futebol"><a href="futebol-7.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="futebol.html" class="" aria-label="Página 1">1</a><span class="gap" aria-hidden="true">…</span><a href="futebol-6.html" class="extra" aria-label="Página 6">6</a><a href="futebol-7.html" class="" aria-label="Página 7">7</a><span aria-current="page" aria-label="Página 8">8</span><a href="futebol-9.html" class="" aria-label="Página 9">9</a><a href="futebol-10.html" class="extra" aria-label="Página 10">10</a><span class="gap" aria-hidden="true">…</span><a href="futebol-23.html" class="" aria-label="Página 23">23</a><a href="futebol-9.html" class="step next" aria-label="Próxima página">Próxima ›</a></nav><p>Página <b>8 de 23</b> &nbsp;·&nbsp; Matérias 211–240 de 665</p></div>
+<!-- CDE fim da lista -->
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
+
+
+

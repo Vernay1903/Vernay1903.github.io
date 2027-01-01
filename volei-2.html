@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Vôlei – Página 2 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados e destaques do Vôlei no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/volei-2.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Vôlei – Página 2 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados e destaques do Vôlei no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/volei-2.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FAVICON -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{
+      font-size:20px;
+      font-weight:700;
+      color:#FFF;
+      letter-spacing:.3px;
+      line-height:1;
+      text-decoration:none;
+    }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu{
+      background:#FFF;
+      padding:15px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      border-bottom:1px solid #E5E5E5;
+      position:sticky;
+      top:0;
+      z-index:999;
+      width: 100%;
+    }
+
+    .sports-menu a{
+      flex:1 1 120px;
+      max-width:150px;
+      text-align:center;
+      padding:12px 8px;
+      border:1px solid #1E4BA5;
+      border-radius:10px;
+      color:#1E4BA5;
+      text-decoration:none;
+      font-size:14px;
+      font-weight:600;
+      background:#FFF;
+      transition:.3s;
+      white-space:nowrap;
+    }
+
+    .sports-menu a:hover{ background:#1E4BA5; color:#FFF; }
+    .sports-menu a.active{ background:#1E4BA5; color:#FFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF;
+      border:1px solid #E5E5E5;
+      border-radius:14px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06);
+      margin-bottom:16px;
+    }
+
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+
+    .news-list a{
+      text-decoration:none;
+      color:#0A1E3A;
+      font-weight:700;
+      display:inline-block;
+      margin-bottom:6px;
+      font-size:18px;
+      line-height:1.3;
+    }
+
+    .news-list a:hover{ color:#1E4BA5; }
+
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{
+      background:#0A1E3A;
+      text-align:center;
+      padding:20px;
+      font-size:14px;
+      color:#FFF;
+    }
+
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top:0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei" class="active" aria-current="page">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+
+    <div class="hero-central">
+      <h1>Vôlei</h1>
+      <p>Últimas notícias, resultados e destaques do vôlei.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/superliga-masculina-semifinais-jogo-1.html">Vôlei Renata e Sada Cruzeiro vencem e largam na frente na Superliga masculina</a><p class="excerpt">Campinas e Sada Cruzeiro aproveitaram o mando de quadra, venceram Praia Clube e Itambé Minas por 3 sets a 1 e abriram vantagem nas séries semifinal da Superliga masculina 2025/26.</p><div class="meta">23/04/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-feminina-semifinais-jogo-3.html">Superliga Feminina: Minas reage, Flamengo empata e semifinais vão ao jogo 3</a><p class="excerpt">Gerdau Minas vence o Osasco fora de casa com autoridade, enquanto o Sesc RJ Flamengo supera o Praia Clube em um tie-break eletrizante e leva as duas semifinais da Superliga Feminina para a partida decisiva.</p><div class="meta">18/04/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-masculina-semifinais-jogos-datas.html">Superliga masculina define semifinais após vitórias de Praia Clube e Minas</a><p class="excerpt">A Superliga masculina de vôlei definiu os quatro semifinalistas da temporada 2025/26 nesta quinta-feira. Praia Clube e Itambé Minas venceram os jogos decisivos das quartas de final por 3 sets a 0 e se juntaram a Vôlei Renata e Sada Cruzeiro na sequência da disputa pelo título.</p><div class="meta">17/04/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-feminina-semifinais-jogos-ida.html">Osasco e Praia Clube largam na frente nas semifinais da Superliga Feminina</a><p class="excerpt">Osasco virou sobre o Minas e o Praia Clube venceu o Sesc RJ Flamengo nos jogos de ida das semifinais da Superliga Feminina; próximas partidas podem definir as finalistas.</p><div class="meta">14/04/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/medalhas-olimpicas-brasil-volei-historia-legado.html">Medalhas olímpicas do Brasil no vôlei: história, conquistas e legado</a><p class="excerpt">Brasil construiu uma das maiores histórias olímpicas do vôlei, com medalhas no masculino e no feminino, gerações marcantes, Bernardinho, José Roberto Guimarães e legado mundial.</p><div class="meta">14/04/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-masculina-quartas-final-jogo-3-semifinais.html">Superliga Masculina tem duas vagas abertas nas semifinais</a><p class="excerpt">Sada Cruzeiro e Campinas já estão classificados, enquanto Minas x Suzano e Praia Clube x Guarulhos vão para o jogo 3 para definir os últimos semifinalistas da Superliga Masculina.</p><div class="meta">14/04/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-feminina-semifinais-minas-osasco-praia-flamengo-datas-horarios.html">Superliga Feminina define semifinais com Minas x Osasco e Praia x Sesc RJ Flamengo; veja datas, horários e ginásios</a><p class="excerpt">A Superliga Feminina 2025/26 já tem suas semifinais definidas. Gerdau Minas e Osasco voltam a cruzar caminhos em uma série pesada, enquanto o Sesc RJ Flamengo encara o Dentil/Praia Clube, que precisou do jogo 3 nas quartas para seguir vivo na briga pelo título.</p><div class="meta">08/04/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-masculina-quartas-de-final-primeiros-jogos-resultados.html">Superliga masculina abre quartas com vitórias de Renata, Cruzeiro, Praia e Minas</a><p class="excerpt">Os primeiros jogos das quartas de final da Superliga masculina terminaram com vitórias dos quatro mandantes. Vôlei Renata, Sada Cruzeiro, Praia Clube e Itambé Minas largaram na frente nas séries melhor de três e agora jogam para fechar a classificação fora de casa.</p><div class="meta">07/04/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-feminina-semifinais-classificados-praia-bauru-jogo-3.html">Superliga Feminina define três semifinalistas e deixa última vaga em aberto com decisão entre Praia e Bauru</a><p class="excerpt">Osasco, Sesc RJ Flamengo e Gerdau Minas já estão nas semifinais da Superliga Feminina, enquanto Praia Clube e Sesi Bauru decidem a última vaga no terceiro jogo da série.</p><div class="meta">04/04/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-feminina-quartas-de-final-praia-osasco-vitorias-jogo-1.html">Praia Clube e Osasco abrem quartas com vitória por 3 a 0 e largam na frente na Superliga Feminina</a><p class="excerpt">Dentil Praia Clube e Osasco São Cristóvão Saúde venceram SESI Vôlei Bauru e Fluminense por 3 sets a 0 no jogo 1 das quartas de final e agora jogam pela classificação na partida de volta.</p><div class="meta">31/03/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-masculina-2025-2026-quartas-de-final-confrontos-datas-horarios.html">Superliga Masculina 2025/26 define quartas de final; veja confrontos, datas e horários</a><p class="excerpt">Com o mata-mata definido, a competição já conhece os duelos das quartas de final e o cenário da briga por vaga nas semifinais.</p><div class="meta">28/03/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-feminina-2025-26-quartas-de-final-classificados-datas-jogos.html">Superliga Feminina 2025/26: quartas de final definidas, classificados e datas do mata-mata</a><p class="excerpt">Com a fase classificatória encerrada, a Superliga Feminina 2025/26 entra nos playoffs com confrontos definidos, datas confirmadas e o clima de decisão tomando conta dos ginásios.</p><div class="meta">27/03/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/volleyball-nations-league-2026-formato-datas-selecoes.html">Volleyball Nations League 2026: formato, datas e seleções da principal liga do vôlei mundial</a><p class="excerpt">A Volleyball Nations League 2026 reúne 18 seleções no masculino e 18 no feminino, com formato consolidado, calendário definido e peso crescente no ciclo olímpico.</p><div class="meta">26/03/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-volei-masculina-feminina-jogos-classificacao-atualizada-21-03-2026.html">Superliga entra na reta final com jogos no masculino e classificação atualizada no feminino</a><p class="excerpt">Superliga masculina movimenta o fim de semana com a penúltima rodada da fase regular, enquanto o feminino faz pausa curta em meio à disputa por posição na tabela.</p><div class="meta">21/03/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-volei-feminino-masculino-tabela-atualizada-16-03-2026.html">Superliga entra na reta final com disputa aberta no feminino e no masculino antes do mata-mata</a><p class="excerpt">Com poucas rodadas restantes na fase classificatória, a Superliga tem briga acirrada por posições e vagas no G-8 tanto no feminino quanto no masculino.</p><div class="meta">16/03/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/osasco-campeao-copa-brasil-volei-2026.html">Copa do Brasil de Vôlei 2026: Osasco conquista título feminino e masculino define campeão em Londrina</a><p class="excerpt">Osasco vence o Minas por 3 sets a 1 e conquista a Copa do Brasil de Vôlei feminino 2026 em Londrina. No masculino, Vôlei Renata, Goiás, Sada Cruzeiro e Praia Clube disputam o título no Ginásio Moringão.</p><div class="meta">05/03/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/superliga-feminina-volei-18-rodada-classificacao-atualizada.html">Superliga Feminina de Vôlei: classificação atualizada após a 18ª rodada</a><p class="excerpt">Rodada concluída em 20/02 mantém Minas na liderança, com Sesc RJ Flamengo na cola e G4 formado por Praia Clube e Osasco. Veja resultados, tabela completa e cenário antes da pausa até 5 de março.</p><div class="meta">21/02/2026 • Vôlei</div></li>
+<li><a href="https://cortedosesportes.com.br/volei-por-que-e-o-segundo-esporte-mais-amado-do-brasil-e-superliga-potencia-olimpica.html">Vôlei: por que é o 2º esporte mais amado do Brasil e como a Superliga sustenta a potência olímpica</a><p class="excerpt">O vôlei é cultura de ginásio no Brasil. Entenda a força da Superliga feminina e masculina, a relevância olímpica do país e as gerações marcadas por Bernardinho e José Roberto Guimarães.</p><div class="meta">20/02/2026 • Vôlei</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Vôlei"><a href="volei.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="volei.html" class="" aria-label="Página 1">1</a><span aria-current="page" aria-label="Página 2">2</span><span class="off step next" aria-disabled="true" aria-label="Próxima página">Próxima ›</span></nav><p>Página <b>2 de 2</b> &nbsp;·&nbsp; Matérias 31–48 de 48</p></div>
+<!-- CDE fim da lista -->
+
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Skate – Página 2 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados e destaques do Skate no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/skate-2.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Skate – Página 2 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados e destaques do Skate no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/skate-2.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FAVICON -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{
+      font-size:20px;
+      font-weight:700;
+      color:#FFF;
+      letter-spacing:.3px;
+      line-height:1;
+      text-decoration:none;
+    }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu{
+      background:#FFF;
+      padding:15px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      border-bottom:1px solid #E5E5E5;
+      position:sticky;
+      top:0;
+      z-index:999;
+      width: 100%;
+    }
+
+    .sports-menu a{
+      flex:1 1 120px;
+      max-width:150px;
+      text-align:center;
+      padding:12px 8px;
+      border:1px solid #1E4BA5;
+      border-radius:10px;
+      color:#1E4BA5;
+      text-decoration:none;
+      font-size:14px;
+      font-weight:600;
+      background:#FFF;
+      transition:.3s;
+      white-space:nowrap;
+    }
+
+    .sports-menu a:hover{ background:#1E4BA5; color:#FFF; }
+    .sports-menu a.active{ background:#1E4BA5; color:#FFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF;
+      border:1px solid #E5E5E5;
+      border-radius:14px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06);
+      margin-bottom:16px;
+    }
+
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+
+    .news-list a{
+      text-decoration:none;
+      color:#0A1E3A;
+      font-weight:700;
+      display:inline-block;
+      margin-bottom:6px;
+      font-size:18px;
+      line-height:1.3;
+    }
+
+    .news-list a:hover{ color:#1E4BA5; }
+
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{
+      background:#0A1E3A;
+      text-align:center;
+      padding:20px;
+      font-size:14px;
+      color:#FFF;
+    }
+
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top:0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate" class="active" aria-current="page">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+
+    <div class="hero-central">
+      <h1>Skate</h1>
+      <p>Últimas notícias, resultados e destaques do skate.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/stu-finals-salvador-2026-resultados-etapa-campeoes-circuito-skate.html">STU Finals Salvador 2026: resultados da etapa e campeões do circuito de skate</a><p class="excerpt">Competição na capital baiana definiu os campeões da etapa e do circuito 2026 no Park, Street e Paraskate.</p><div class="meta">06/07/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/stu-national-cuiaba-2026-resultados-campeoes-skate.html">STU National Cuiabá 2026: resultados, campeões e destaques da etapa histórica no skate</a><p class="excerpt">Quarta etapa marcou a estreia de Cuiabá no circuito, com vitórias de Bruno Melão, Maria Lúcia, Dora Varella, Augusto Akio e Ítalo Romano.</p><div class="meta">29/06/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/mundial-skate-street-roma-2026-resultados-brasileiros-la28.html">Mundial de Skate Street em Roma: resultados, brasileiros nas finais e corrida para LA28</a><p class="excerpt">Competição na Itália abriu a corrida olímpica do skate street para Los Angeles 2028, teve Rayssa Leal de volta às finais e domínio japonês no masculino.</p><div class="meta">22/06/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/mundial-skate-roma-2026-street-feminino-primeiro-dia.html">Brasileiras avançam no Street pelo Mundial em Roma; Rayssa Leal entra direto nas quartas</a><p class="excerpt">Skatistas passaram pelo Open Qualifier do Street feminino na Copa do Mundo WST de Roma 2026 e agora se juntam as pré classificadas nas quartas de final.</p><div class="meta">18/06/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/mundial-skate-roma-2026-street-masculino-primeiro-dia.html">Matheus Mendes avança no Street pelo Mundial em Roma; favoritos entram nas quartas</a><p class="excerpt">Único brasileiro no Open Qualifier masculino do Street, terminou em 6º lugar e avançou às quartas no Mundial de skate.</p><div class="meta">17/06/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/resultado-final-park-skate-roma-2026-brasileiros.html">Brasileiros fecham finais do Park em Roma numa etapa importante na corrida para LA28</a><p class="excerpt">Luigi Cini, Gui Khury e Raicca Ventura terminaram entre os finalistas do Park na WST World Cup Rome 2026, mas não oncseguiram pódio, em etapa que abriu pontos importantes no ciclo rumo aos Jogos Olímpicos de Los Angeles 2028.</p><div class="meta">15/06/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/final-park-skate-roma-2026-classificados-masculino-feminino.html">Raicca Ventura, Gui Khury e Luigi Cini vão às finais do Park em Roma</a><p class="excerpt">Brasil colocou três atletas nas finais da Copa do Mundo WST de Roma 2026, reforçando nível dos skatistas na cena internacional.</p><div class="meta">13/06/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/augusto-akio-park-masculino-semifinal-skate-roma-2026.html">Augusto Akio foi 3º e Brasil coloca seis na semifinal do Park masculino em Roma</a><p class="excerpt">Skatistas avançaram às semifinais da Copa do Mundo WST de Roma 2026; Kalani Konig, Pedro Quintas e Pedro Carvalho ficaram pelo caminho.</p><div class="meta">12/06/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/raicca-ventura-semifinal-park-feminino-skate-roma-2026.html">Raicca Ventura avança à semifinal do Park feminino em Roma</a><p class="excerpt">Skatista brasileira terminou em 6º lugar nas quartas de final da Copa do Mundo WST de Roma 2026 e será a única brasileira na semifinal do Park feminino.</p><div class="meta">12/06/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/brasileiros-park-masculino-skate-roma-2026.html">Brasil avança com seis no Park masculino em Roma pelo Mundia de skate</a><p class="excerpt">Dan Sabino fez a quarta melhor nota do Open Qualifier, Pedro Barros ficou no top 10, e o Brasil chega às quartas do Park masculino da Copa do Mundo WST de Roma com nove representantes.</p><div class="meta">11/06/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/brasileiras-park-feminino-skate-roma-2026.html">Brasileiras avançam no Park feminino em Roma pelo mundial de skate</a><p class="excerpt">Dora Varella e Raicca Ventura terminaram no top 10 do Open Qualifier, e o Brasil colocou seis skatistas nas quartas da Copa do Mundo WST de Roma 2026, etapa que abre a corrida olímpica para Los Angeles 2028.</p><div class="meta">10/06/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/rodney-mullen-historia-manobras-legado-skate.html">Rodney Mullen: história, manobras e o legado de quem revolucionou o skate moderno</a><p class="excerpt">Ele transformou o skate com manobras que viraram base do street, dominou o freestyle, atravessou a mudança de época do esporte e construiu um legado técnico que ainda aparece em praticamente toda sessão de skate atual.</p><div class="meta">05/06/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/nyjah-huston-historia-sls-nine-club-skate-olimpiadas.html">Nyjah Huston: lenda da SLS e símbolo da era moderna do skate</a><p class="excerpt">Ele transformou o skate street competitivo, virou o maior nome da SLS e construiu uma carreira marcada por domínio, frustrações olímpicas e impacto comercial no esporte.</p><div class="meta">29/05/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/mundial-skate-roma-2026-street-park-brasileiros.html">Mundial de Skate em Roma abre corrida para Los Angeles 2028</a><p class="excerpt">WST World Cup Rome 2026 terá disputas de Park e Street em junho, com presença brasileira, estrelas mundiais e pontos importantes no ranking olímpico rumo a LA 2028.</p><div class="meta">13/05/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/mundial-skate-downhill-2026-calendario-etapas-brasil.html">Mundial de Skate Downhill 2026 abre temporada em junho na Turquia</a><p class="excerpt">World Downhill Skateboarding Championship começa na Turquia, terá atletas brasileiros inscritos, transmissão oficial e etapa no Brasil em outubro.</p><div class="meta">12/05/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/bob-burnquist-x-games-nota-98-megarampa-legado-skate.html">Bob Burnquist: medalhas, recordes e legado no skate</a><p class="excerpt">Bob marcou gerações com inovação, títulos nos X Games, manobras históricas, MegaRampa, Dreamland e uma carreira que ajudou a transformar o skate brasileiro em referência mundial.</p><div class="meta">06/05/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/stu-national-florianopolis-2026-resultados-campeoes-skate.html">STU Florianópolis 2026 consolida a força do skate brasileiro</a><p class="excerpt">A terceira etapa do STU National 2026 teve arquibancadas cheias, chuva nas finais, alto nível técnico e títulos de Raicca Ventura, Miguel Leal, Maria Lúcia, Sebastian Simonetto e David Soares.</p><div class="meta">27/04/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/stu-florianopolis-2026-calendario-modalidades-ingressos.html">STU Florianópolis 2026: calendário, modalidades e ingressos da etapa deste fim de semana</a><p class="excerpt">Florianópolis recebe entre sexta e domingo a terceira etapa do STU National 2026, principal circuito de skate do país. O evento será disputado no Skatepark do Abraão, e terá entrada gratuita mediante retirada antecipada.</p><div class="meta">21/04/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/stu-national-criciuma-2026-resultados-campeoes-skate.html">STU National Criciúma define campeões do fim de semana com arquibancadas cheias e alto nível nas finais</a><p class="excerpt">A segunda etapa do STU National em Criciúma terminou com um domingo de finais fortes no street, park e paraskate, com Maria Lucia, Raicca Ventura, Pedro Vita, Wallace Gabriel e Vini Sardi no topo.</p><div class="meta">13/04/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/stu-national-criciuma-2026-programacao-ingressos-onde-assistir.html">STU National começa em Criciúma com programação definida, ingressos grátis e transmissão ao vivo</a><p class="excerpt">A segunda etapa do STU National 2026 começa nesta sexta em Criciúma, vai até domingo e reúne grandes nomes do Street e Park com entrada gratuita e transmissão ao vivo no YouTube.</p><div class="meta">10/04/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/rayssa-leal-sls-los-angeles-takeover-0404.html">Etapa da SLS em Los Angeles acontece neste sábado em formato Takeover</a><p class="excerpt">A etapa de Los Angeles da SLS marca a segunda parada da temporada 2026 em um formato Takeover, com dinâmica diferente da arena tradicional e manobras isoladas no street.</p><div class="meta">04/04/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/stu-pro-tour-mini-ramp-half-pipe-porto-alegre-2026.html">STU Pro Tour abre 2026 em Porto Alegre com mini ramp, half pipe e muito skate na Orla do Guaíba</a><p class="excerpt">Primeira etapa do STU Pro Tour 2026 reuniu mini ramp e half pipe em Porto Alegre, com arquibancadas cheias, nomes de peso do skate e muito nível técnico na Orla do Guaíba.</p><div class="meta">30/03/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/stu-national-porto-alegre-2026-resultados-campeoes-skate.html">STU National Porto Alegre 2026: veja os campeões, resultados e como foi a 1ª etapa da temporada</a><p class="excerpt">A etapa de abertura do STU National 2026, em Porto Alegre, reuniu disputas de Street, Park e Paraskate, mostrou evolução técnica nas pistas e definiu os primeiros campeões da temporada.</p><div class="meta">23/03/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/tony-hawk-historia-feitos-legado-skate.html">Tony Hawk: por que ele segue como uma das maiores referências da história do skate</a><p class="excerpt">Ídolo do vertical, autor do histórico 900 e símbolo de transformação cultural do skate, Tony Hawk atravessou gerações e segue como um dos nomes mais importantes da modalidade.</p><div class="meta">20/03/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/stu-porto-alegre-2026-programacao-ingressos-orla-guaiba.html">Porto Alegre abre temporada do STU com muito skate em dois fins de semana na Orla do Guaíba</a><p class="excerpt">STU National e Pro Tour STU movimentam Porto Alegre entre 20 e 29 de março, com disputas de Street, Park, Vert e Mini Ramp na Orla do Guaíba e ingressos já disponíveis.</p><div class="meta">15/03/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/mundial-skate-2026-sao-paulo-ranking-olimpico-los-angeles-2028.html">Mundial de Skate em São Paulo reúne elite global e abre corrida olímpica rumo a Los Angeles 2028</a><p class="excerpt">Skateboarding World Championships acontece de 1º a 8 de março de 2026 no Parque Cândido Portinari, em São Paulo, com Street e Park, ranking mundial e a corrida para Los Angeles 2028.</p><div class="meta">04/03/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/sandro-dias-guinness-predio-70m-porto-alegre.html">Sandro Dias entra para o Guinness ao dropar prédio de 70 metros em Porto Alegre</a><p class="excerpt">Mineirinho entra para o Guinness Book após descer rampa de 70m no prédio do CAFF em Porto Alegre e bate recorde mundial.</p><div class="meta">21/02/2026 • Skate</div></li>
+<li><a href="https://cortedosesportes.com.br/rayssa-leal-vence-sls-2026-sydney.html">Rayssa Leal vence etapa da SLS 2026 em Sydney e inicia temporada com título</a><p class="excerpt">Rayssa Leal conquista a primeira etapa da Street League Skateboarding 2026 na Austrália e confirma o excelente momento do skate brasileiro no cenário mundial.</p><div class="meta">15/02/2026 • skate</div></li>
+<li><a href="https://cortedosesportes.com.br/sls-sydney-rayssa-leal-final-skate-14-02-2026.html">Rayssa Leal avança à final da Liga Mundial de Skate (SLS) 2026 em Sydney</a><p class="excerpt">Brasileira garante vaga na final da primeira etapa da SLS 2026 após forte desempenho nas semifinais na Austrália.</p><div class="meta">14/02/2026 • skate</div></li>
+<li><a href="https://cortedosesportes.com.br/rayssa-leal-fenomeno-geracional-skate.html">Rayssa Leal, aos 18, confirma status de fenômeno geracional e reina no skate mundial</a><p class="excerpt">Da ‘Fadinha’ que viralizou aos 7 anos ao topo da SLS e das Olimpíadas: Rayssa Leal consolida uma trajetória de títulos, recordes e inspiração no skate street.</p><div class="meta">10/02/2026 • skate</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Skate"><a href="skate.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="skate.html" class="" aria-label="Página 1">1</a><span aria-current="page" aria-label="Página 2">2</span><span class="off step next" aria-disabled="true" aria-label="Próxima página">Próxima ›</span></nav><p>Página <b>2 de 2</b> &nbsp;·&nbsp; Matérias 31–60 de 60</p></div>
+<!-- CDE fim da lista -->
+
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
+

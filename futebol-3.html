@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Futebol – Página 3 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/futebol-3.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Futebol – Página 3 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/futebol-3.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{ font-size:20px; font-weight:700; color:#FFF; letter-spacing:.3px; line-height:1; text-decoration:none; }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu {
+      background: #FFFFFF;
+      padding: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      border-bottom: 1px solid #E5E5E5;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      width: 100%;
+    }
+
+    .sports-menu a {
+      flex: 1 1 120px;
+      max-width: 150px;
+      text-align: center;
+      padding: 12px 8px;
+      border: 1px solid #1E4BA5;
+      border-radius: 10px;
+      color: #1E4BA5;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      background-color: #FFFFFF;
+      transition: 0.3s;
+      white-space: nowrap;
+    }
+
+    .sports-menu a:hover { background: #1E4BA5; color: #FFFFFF; }
+    .sports-menu a.active { background: #1E4BA5; color: #FFFFFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF; border:1px solid #E5E5E5; border-radius:14px; padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06); margin-bottom:16px;
+    }
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+    .news-list a{ text-decoration:none; color:#0A1E3A; font-weight:700; display:inline-block; margin-bottom:6px; font-size:18px; line-height:1.3; }
+    .news-list a:hover{ color:#1E4BA5; }
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{ background:#0A1E3A; text-align:center; padding:20px; font-size:14px; color:#FFF; }
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top: 0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol" class="active" aria-current="page">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+    <div class="hero-central">
+      <h1>Futebol</h1>
+      <p>Últimas notícias, resultados, campeonatos e destaques do futebol.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/psg-barcelona-champions-league-2026-resultado-gols.html">PSG vence o Barcelona na Champions League</a><p class="excerpt">Paris Saint-Germain supera o time espanhol em duelo de seis gols, mantém 100% de aproveitamento na Champions e impõe a primeira derrota da temporada ao time de Hansi Flick. O confronto reuniu dois dos ataques mais produtivos do futebol europeu.</p><div class="meta">20/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/psg-barcelona-champions-league-2026-provaveis-escalacoes-onde-assistir.html">PSG x Barcelona na Champions hoje: gigantes chegam invictos para confronto em Paris</a><p class="excerpt">Equipes se enfrentam nesta terça-feira, 20 de outubro, no Parc des Princes, pela terceira rodada da fase de liga da Champions League 2026/27. Com duas vitórias cada, os clubes  colocam à prova suas campanhas perfeitas em um duelo marcado por rivalidade, goleadas históricas e ataques poderosos.</p><div class="meta">20/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vasco-boca-juniors-semifinal-sul-americana-2026-escalacoes-onde-assistir.html">Vasco x Boca Juniors hoje: semifinal da Sul-Americana tem uma decisão histórica no Maracanã</a><p class="excerpt">Após vencer na Bombonera, Vasco recebe o tradicional time argentino em busca de uma vaga na final da Copa Sul-Americana de 2026. O confronto reúne tradição continental, vantagem brasileira, estádio lotado e a possibilidade de encerrar um longo jejum de decisões internacionais.</p><div class="meta">20/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/real-madrid-sevilla-fc-la-liga-2026-transmissao-horario-escalacoes.html">Real Madrid x Sevilla: veja as prováveis escalações, transmissão e horário da partida</a><p class="excerpt">A equipe de Jose Mourinho recebe o Sevilla no Santiago Bernabéu tentando reduzir a distância para o Barcelona, que goleou o Betis fora de casa e disparou na liderança do Campeonato Espanhol. Confronto reúne quarto e quinto colocados antes de um clássico que pode pesar na disputa pelo título.</p><div class="meta">18/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/ec-bahia-flamengo-brasileirao-2026-transmissao-horario-escalacoes.html">Bahia x Flamengo: veja escalações, destaques e onde assistir</a><p class="excerpt">Equipes se enfrentam na Arena Fonte Nova pela 31ª rodada do Brasileirão 2026. O Palmeiras venceu o Athletico-PR e assumiu a liderança, obrigando o time carioca a buscar os três pontos. Já o Tricolor baiano tenta aproveitar a força em casa para entrar no G4 e se aproximar da Libertadores.</p><div class="meta">18/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/estudiantes-flamengo-resultado-semifinal-libertadores-2026.html">Estudiantes 0 x 0 Flamengo: Rubro-Negro resiste à pressão na Argentina</a><p class="excerpt">Flamengo não consegue finalizar no alvo, sofre com a pressão do Estudiantes e conta com intervenções decisivas de Léo Pereira e Alex Sandro para manter o empate sem gols no primeiro jogo da semifinal da Copa Libertadores de 2026.</p><div class="meta">16/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/estudiantes-de-la-plata-flamengo-libertadores-2026-transmissao-horario-escalacoes.html">Estudiantes x Flamengo na Libertadores: campanhas, prováveis escalações e transmissão</a><p class="excerpt">Equipes se reencontram em La Plata pela semifinal da Libertadores. Atual campeão, o Rubro-Negro defende sua invencibilidade no torneio diante de um adversário que já enfrentou quatro vezes nas duas últimas edições.</p><div class="meta">15/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/fluminense-palmeiras-resultado-gols-libertadores-2026-semifinal.html">Palmeiras vence Fluminense e abre vantagem na semifinal da Libertadores</a><p class="excerpt">Com gols de Flaco López e Marlon Freitas, time paulista supera o Fluminense no jogo de ida da semifinal da Copa Libertadores. Wesley Natã desconta nos acréscimos e mantém o Tricolor a decisão aberta para o jogo da volta.</p><div class="meta">15/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/resultado-manchester-city-psg-champions-league-2026.html">PSG vence Manchester City em grande jogo na Champions League</a><p class="excerpt">Paris Saint-Germain marca três vezes antes do intervalo, supera reação do City e conquista vitória importante na segunda rodada da Champions. Doué, Dembélé, Vitinha e Akliouche marcaram para os franceses.</p><div class="meta">14/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/fluminense-palmeiras-libertadores-2026-transmissao-horario-escalacoes.html">Fluminense x Palmeiras pela Libertadores: horário, prováveis escalações e transmissão</a><p class="excerpt">Equipes se enfrentam no Maracanã pelo jogo de ida da semifinal da Libertadores 2026. O confronto reúne quatro títulos continentais, marca o reencontro dos clubes no torneio após 55 anos e coloca em disputa uma vaga na decisão em Montevidéu.</p><div class="meta">14/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/manchester-city-psg-champions-league-2026-transmissao-horario-escalacoes.html">Manchester City x PSG hoje na Champions League: horário, prováveis escalações e transmissão</a><p class="excerpt">Equipes se enfrentam nesta quarta-feira, 14 de outubro, pela segunda rodada da Champions 2026/27. O confronto reúne os campeões europeus de 2023, 2025 e 2026, coloca Erling Haaland diante do atual bicampeão continental e marca um novo capítulo da rivalidade entre ingleses e franceses.</p><div class="meta">14/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/campeonato-brasileiro-futebol-serie-c-2026-acessos-rebaixamentos.html">Acessos e rebaixamentos da Série C 2026: quem subiu para a Série B e quem caiu para a Série D</a><p class="excerpt">A temporada ficou marcada por um acesso inédito, retornos históricos, duas quedas de clubes sergipanos e uma mudança importante no formato da terceira divisão brasileira.</p><div class="meta">13/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/flamengo-fluminense-fc-brasileirao-2026-transmissao-horario-escalacoes.html">Fla-Flu hoje: Flamengo e Fluminense disputam clássico decisivo no Brasileirão</a><p class="excerpt">Equipes se enfrentam neste domingo, 11 de outubro de 2026, no Maracanã, pela 30ª rodada do Campeonato Brasileiro. Com o Rubro-Negro na liderança e o Tricolor em terceiro lugar, o confronto reúne disputa por pontos, ambições continentais e uma rivalidade iniciada em 1912.</p><div class="meta">11/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-sc-corinthians-paulista-brasileirao-2026-transmissao-horario-escalacoes.html">Palmeiras x Corinthians: Dérbi pelo Brasileirão coloca disputa pelo título e luta contra o Z4 frente a frente</a><p class="excerpt">Equipes se enfrentam neste domingo, 11 de outubro, pela 30ª rodada do Campeonato Brasileiro. O clássico reúne equipes em momentos opostos da temporada, com o Verdão perseguindo a liderança e o Timão pressionado pela proximidade da zona de rebaixamento.</p><div class="meta">11/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/liverpool-fc-manchester-city-premier-league-2026-transmissao-horario-escalacoes.html">Liverpool x Manchester City: o primeiro clássico da nova era dos técnicos</a><p class="excerpt">Equipes se enfrentam pela Premier League em um duelo que marca o primeiro encontro entre Andoni Iraola e Enzo Maresca. A partida reúne rivalidade histórica, disputa pela liderança, desfalques importantes e o início de um novo capítulo após a era de Jürgen Klopp e Pep Guardiola.</p><div class="meta">11/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/gremio-sc-internacional-brasileirao-2026-transmissao-horario-escalacoes.html">Gre-Nal 455: Grêmio e Internacional fazem clássico decisivo na luta contra o rebaixamento</a><p class="excerpt">Equipes chegam ao sétimo Gre-Nal da temporada pressionados pelo Z4. O clássico deste domingo, coloca frente a frente dois rivais históricos que precisam transformar a rivalidade em pontos fundamentais para permanecer na Série A.</p><div class="meta">11/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/santos-fc-flamengo-brasileirao-2026-transmissao-horario-escalacoes.html">Santos x Flamengo: líder do Brasileirão enfrenta Peixe embalado na Vila Belmiro</a><p class="excerpt">Equipes se enfrentam nesta quinta-feira (8), às 19h30, pela 29ª rodada do Brasileirão 2026. O Rubro-Negro defende a liderança com 60 pontos, enquanto o Peixe busca a sexta vitória consecutiva e pode contar com o retorno de Neymar. Veja escalações, horário e onde assistir.</p><div class="meta">08/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-bahia-brasileirao-2026-transmissao-horario-escalacoes.html">Palmeiras x Bahia: horário, onde assistir, escalações e disputa pela liderança do Brasileirão</a><p class="excerpt">Equipes se enfrentam nesta quinta-feira (8), às 21h30, no Nubank Parque, pela 29ª rodada do Campeonato Brasileiro. O Verdão tenta alcançar o Flamengo na liderança, enquanto o Tricolor busca uma vitória importante na disputa por uma vaga no G-4.</p><div class="meta">08/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/clube-do-remo-gremio-brasileirao-2026-transmissao-horario-escalacoes.html">Remo x Grêmio hoje: confronto direto no Z-4 agita a 29ª rodada do Brasileirão</a><p class="excerpt">Equipes se enfrentam nesta quarta-feira, 7 de outubro, às 19h30, no Mangueirão, em Belém, em um duelo de enorme peso na luta contra o rebaixamento do Campeonato Brasileiro de 2026. Separados por seis pontos na tabela, paraenses e gaúchos chegam pressionados e precisam transformar a retomada após a Data Fifa em reação imediata.</p><div class="meta">07/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/selecao-brasileira-amistosos-data-fifa-ancelotti-renovacao.html">Seleção Brasileira vive crise que vai além dos resultados: falta identificação, referência e pertencimento</a><p class="excerpt">Os amistosos da primeira Data FIFA após a Copa do Mundo de 2026 deixaram desempenho para análise, mas a discussão precisa ir além do placar. O desafio de Carlo Ancelotti não é apenas renovar jogadores e montar um time competitivo. É reconstruir uma relação entre a camisa amarela, os atletas e uma torcida que, aos poucos, passou a encontrar nos clubes — principalmente nos grandes europeus — uma identificação que antes pertencia quase naturalmente à Seleção.</p><div class="meta">05/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/santa-cruz-acesso-serie-b-2027-serie-c-2026.html">Santa Cruz garante acesso à Série B: campanha, classificação e situação da Série C 2026</a><p class="excerpt">O Tricolor pernambucano confirma segundo acesso consecutivo, volta à Série B depois de nove temporadas fora e se torna o primeiro clube garantido na segunda divisão de 2027; Maringá, Floresta, Ferroviária, Inter de Limeira, Brusque e Paysandu ainda disputam as outras três vagas.</p><div class="meta">04/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/sao-paulo-santos-san-sao-resultados-gols-brasileirao-2026.html">Santos vira sobre o São Paulo com dois gols de Gabigol pelo Brasileirão</a><p class="excerpt">Peixe venceu o San-São por 2 a 1 em jogo atrasado da 21ª rodada, chegou à quinta vitória consecutiva no Campeonato Brasileiro e subiu na classificação.</p><div class="meta">02/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/todos-gols-puskas-historia-vencedores-fifa.html">Vejas todos os gols vencedores do Prêmio Puskás: história e importância de cada golaço</a><p class="excerpt">Criado pela FIFA em 2009, a premiação transformou alguns dos gols mais espetaculares do futebol em capítulos oficiais da história do esporte. De Cristiano Ronaldo a Santiago Montiel, a lista reúne lances de Copa do Mundo, Champions League, clássicos nacionais, campeonatos regionais e até do futebol adaptado.</p><div class="meta">29/09/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/melhores-jogadores-mundo-fifa-masculino-feminino.html">Melhor jogador do mundo no futebol: veja todos os vencedores do prêmio da FIFA</a><p class="excerpt">Da estreia de Lothar Matthäus ao título de Ousmane Dembélé, a premiação atravessou diferentes formatos, consagrou brasileiros históricos e registrou uma era de domínio de Lionel Messi e Cristiano Ronaldo.</p><div class="meta">28/09/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/artilheiros-laliga-ultimas-10-temporadas-gols-recordes.html">Os artilheiros das últimas 10 temporadas de LaLiga: veja os vencedores do Troféu Pichichi</a><p class="excerpt">De Lionel Messi a Kylian Mbappé, passando pelas conquistas de Karim Benzema, Robert Lewandowski e pela campanha histórica de Artem Dovbyk, confira quem terminou no topo da artilharia do Campeonato Espanhol entre 2016/17 e 2025/26.</p><div class="meta">23/09/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/brasileirao-2027-limite-estrangeiros-novos-horarios.html">Brasileirão 2027: novo limite de estrangeiros e horários dos jogos</a><p class="excerpt">O Campeonato Brasileiro passará por uma reformulação no limite de jogadores estrangeiros, nas inscrições dos elencos e na distribuição dos jogos das Séries A e B. Entenda as novas regras, a redução gradual até 2030 e como ficará a programação das rodadas.</p><div class="meta">22/09/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/artilheiros-premier-league-ultimas-10-temporadas-gols-recordes.html">Veja todos artilheiros das últimas 10 temporadas da Premier League</a><p class="excerpt">De Harry Kane a Erling Haaland, passando pelas marcas históricas de Mohamed Salah e pela surpreendente conquista de Jamie Vardy, confira quem terminou no topo da artilharia do Campeonato Inglês entre 2016/17 e 2025/26.</p><div class="meta">22/09/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/manchester-city-sunderland-afc-premier-league-2026-transmissao-horario-escalacoes.html">Manchester City x Sunderland AFC pela Premier League: transmissão, horário e prováveis escalações</a><p class="excerpt">Manchester City e Sunderland AFC se enfrentam em 20 de setembro de 2026, às 10h (de Brasília), pela Premier League; veja transmissão, prováveis escalações, arbitragem e informações do confronto.</p><div class="meta">20/09/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/gremio-palmeiras-brasileirao-2026-transmissao-horario-escalacoes.html">Grêmio x Palmeiras pelo Brasileirão: transmissão, horário e prováveis escalações</a><p class="excerpt">Grêmio e Palmeiras se enfrentam em 20 de setembro de 2026, às 11h (de Brasília), pelo Brasileirão; veja transmissão, prováveis escalações, arbitragem e informações do confronto.</p><div class="meta">20/09/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/flamengo-rb-bragantino-brasileirao-2026-transmissao-horario-escalacoes.html">Flamengo x RB Bragantino pelo Brasileirão: transmissão, horário e prováveis escalações</a><p class="excerpt">Flamengo e RB Bragantino se enfrentam em 20 de setembro de 2026, às 18h30 (de Brasília), pelo Brasileirão; veja transmissão, prováveis escalações, arbitragem e informações do confronto.</p><div class="meta">20/09/2026 • Futebol</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Futebol"><a href="futebol-2.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="futebol.html" class="" aria-label="Página 1">1</a><a href="futebol-2.html" class="" aria-label="Página 2">2</a><span aria-current="page" aria-label="Página 3">3</span><a href="futebol-4.html" class="" aria-label="Página 4">4</a><a href="futebol-5.html" class="extra" aria-label="Página 5">5</a><span class="gap" aria-hidden="true">…</span><a href="futebol-23.html" class="" aria-label="Página 23">23</a><a href="futebol-4.html" class="step next" aria-label="Próxima página">Próxima ›</a></nav><p>Página <b>3 de 23</b> &nbsp;·&nbsp; Matérias 61–90 de 665</p></div>
+<!-- CDE fim da lista -->
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
+
+
+

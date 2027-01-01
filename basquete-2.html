@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Basquete – Página 2 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados e destaques do Basquete no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/basquete-2.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Basquete – Página 2 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados e destaques do Basquete no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/basquete-2.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FAVICON -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ MESMO AJUSTE DO ATLETISMO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    /* HEADER (STICKY) */
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{
+      font-size:20px;
+      font-weight:700;
+      color:#FFF;
+      letter-spacing:.3px;
+      line-height:1;
+      text-decoration:none;
+    }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu{
+      background:#FFF;
+      padding:15px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      border-bottom:1px solid #E5E5E5;
+      position:sticky;
+      top:0;
+      z-index:999;
+      width: 100%;
+    }
+
+    .sports-menu a{
+      flex:1 1 120px;
+      max-width:150px;
+      text-align:center;
+      padding:12px 8px;
+      border:1px solid #1E4BA5;
+      border-radius:10px;
+      color:#1E4BA5;
+      text-decoration:none;
+      font-size:14px;
+      font-weight:600;
+      background:#FFF;
+      transition:.3s;
+      white-space:nowrap;
+    }
+
+    .sports-menu a:hover{ background:#1E4BA5; color:#FFF; }
+    .sports-menu a.active{ background:#1E4BA5; color:#FFF; }
+
+    /* CONTEÚDO */
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF;
+      border:1px solid #E5E5E5;
+      border-radius:14px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06);
+      margin-bottom:16px;
+      max-width: 100%;
+    }
+
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+
+    .news-list a{
+      text-decoration:none;
+      color:#0A1E3A;
+      font-weight:700;
+      display:inline-block;
+      margin-bottom:6px;
+      font-size:18px;
+      line-height:1.3;
+    }
+
+    .news-list a:hover{ color:#1E4BA5; }
+
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{
+      background:#0A1E3A;
+      text-align:center;
+      padding:20px;
+      font-size:14px;
+      color:#FFF;
+    }
+
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top:0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete" class="active" aria-current="page">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+
+    <div class="hero-central">
+      <h1>Basquete</h1>
+      <p>Últimas notícias, resultados e destaques do basquete.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/cleveland-cavaliers-final-leste-nba-detroit-knicks.html">Cleveland elimina Detroit e volta à final do Leste da NBA</a><p class="excerpt">Cavaliers vencem o Jogo 7 contra os Pistons, derrubam o líder da temporada regular e reencontram os Knicks por vaga nas Finais da NBA.</p><div class="meta">18/05/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/playoffs-nbb-semifinais-franca-brasilia-pinheiros-corinthians.html">Playoffs do NBB chegam às semifinais</a><p class="excerpt">Fase para decidir os finalistas do NBB 2025/26 começam com Franca x Brasília e Pinheiros x Corinthians; veja datas, locais, horários e transmissões dos jogos.</p><div class="meta">18/05/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/spurs-final-conferencia-oeste-nba-wembanyama-thunder.html">Spurs voltam à final do Oeste da NBA</a><p class="excerpt">San Antonio atropela os Timberwolves no Jogo 6, fecham a série em 4 a 2 e vão enfrentar o Thunder na final da Conferência Oeste.</p><div class="meta">16/05/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/los-angeles-lakers-nba-historia-titulos-idolos-rivalidade-celtics.html">Los Angeles Lakers: história, títulos, ídolos e tradição na NBA</a><p class="excerpt">Os Lakers são a segunda franquia mais vencedora da NBA, maior campeã da Conferência Oeste, dinastias históricas, rivalidade com os Celtics e lendas como Kobe Bryant, Magic Johnson, Kareem Abdul-Jabbar, Shaquille O’Neal e LeBron James.</p><div class="meta">14/05/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/oklahoma-thunder-classificacao-final-conferencia-oeste-vitoria-lakers.html">Thunder se classifica à Final do Oeste após vencer os Lakers</a><p class="excerpt">Atual campeão da NBA, Oklahoma City Thunder elimina o Los Angeles Lakers por 4 a 0, segue invicto nos playoffs e aguarda Spurs ou Timberwolves na Final da Conferência Oeste.</p><div class="meta">12/05/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/knicks-classificados-final-conferencia-leste-nba-76ers.html">Knicks varrem 76ers e vão à Final do Leste na NBA</a><p class="excerpt">New York Knicks elimina Philadelphia 76ers com 4x0 na série, chega à segunda Final da Conferência Leste seguida e aguarda o vencedor de Pistons x Cavaliers.</p><div class="meta">11/05/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/nbb-2025-26-quartas-final-basquete-brasileiro.html">NBB 2025/26: playoffs chegam às quartas com favoritos pressionados</a><p class="excerpt">Basquete brasileiro entra na fase decisiva para definir os próximos confrontos.</p><div class="meta">07/05/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/nbb-historia-formato-maiores-campeoes-basquete-brasileiro.html">NBB: história, formato e maiores campeões do basquete brasileiro</a><p class="excerpt">Conheça a história do principal campeonato de basquete do Brasil, seus maiores campeões, o formato atual da competição e a importância da liga para a visibilidade da modalidade.</p><div class="meta">07/05/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/classificados-playoffs-nba-semifinais-conferencia-proximos-confrontos.html">NBA define classificados e confrontos das semifinais de conferência</a><p class="excerpt">Primeira rodada dos playoffs da NBA termina com Jogos 7 decisivos, viradas marcantes e os oito classificados definidos para as semifinais de conferência.</p><div class="meta">04/05/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/lakers-classificados-semifinal-playoffs-nba.html">Lakers se classificam à semifinal dos playoffs da NBA</a><p class="excerpt">LeBron James lidera vitória dos Lakers sobre os Rockets no Jogo 6, fecha a série em 4 a 2.</p><div class="meta">02/05/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/classificados-playoffs-nba-quartas-de-final.html">Knicks, Thunder, Spurs e Timberwolves classificados nos playoffs da NBA</a><p class="excerpt">Times avançam para a próxima, aguardando as outras séries da primeira rodada para definir as semi-finais.</p><div class="meta">01/05/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/michael-jordan-historia-titulos-legado-chicago-bulls-nba.html">Michael Jordan: história, títulos e legado de uma lenda da NBA</a><p class="excerpt">Conheça a trajetória de Michael Jordan, seus títulos pelo Chicago Bulls, prêmios individuais, impacto cultural, carreira fora das quadras e o legado que mudou o patamar do basquete mundial.</p><div class="meta">30/04/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/nba-historia-maiores-campeoes-playoffs-conferencias.html">NBA: história, playoffs e maiores campeões</a><p class="excerpt">NBA é a principal liga de basquete do mundo, com tradição, conferências fortes, playoffs intensos, jogadores históricos, dinastias e franquias campeãs.</p><div class="meta">29/04/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/lebron-james-lakers-rockets-jogo-3-playoffs-nba-2026.html">Lakers vencem na prorrogação e ficam a uma vitória da semifinal</a><p class="excerpt">Com atuação decisiva de LeBron James no fim do tempo normal e força coletiva na prorrogação, os Lakers batem os Rockets, abrem 3 a 0 na série e ficam muito perto da classificação nos playoffs da NBA.</p><div class="meta">25/04/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/nba-playoffs-jogo-1-resumo-series-2026.html">NBA: todos os Jogos 1 dos playoffs já foram disputados; veja o resumo de cada série</a><p class="excerpt">A primeira rodada dos playoffs da NBA já teve todos os seus Jogos 1 concluídos. Com favoritos largando na frente e apenas uma vitória visitante no Leste, a abertura da pós-temporada já deixou recados fortes para o restante das séries.</p><div class="meta">20/04/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/nba-play-in-resultados-playoffs-confrontos-definidos.html">NBA define playoffs após play-in com drama e chaveamento fechado</a><p class="excerpt">O play-in da NBA encerrou a montagem dos playoffs de 2026 com jogos intensos, viradas e pressão máxima. Philadelphia 76ers, Orlando Magic, Portland Trail Blazers e Phoenix Suns ficaram com as últimas vagas em suas conferências.</p><div class="meta">18/04/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/oscar-schmidt-mao-santa-historia-titulos-legado-basquete.html">Oscar Schmidt: história, títulos e o legado de uma lenda do basquete</a><p class="excerpt">Ídolo absoluto do esporte brasileiro, Oscar Schmidt construiu uma trajetória gigantesca nas quadras, reuniu títulos, recordes e atuações históricas pela seleção e pelos clubes, e se tornou uma referência eterna do basquete no Brasil e no mundo.</p><div class="meta">17/04/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/play-in-nba-tiago-splitter-blazers-playoffs.html">Play-in da NBA tem Tiago Splitter histórico e viradas decisivas</a><p class="excerpt">Portland Trail Blazers vence o Phoenix Suns, garante vaga nos playoffs e coloca Tiago Splitter como primeiro técnico brasileiro a comandar uma equipe classificada na NBA.</p><div class="meta">16/04/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/nba-classificacao-final-playoffs-play-in-2026.html">NBA 2026: Final da temporada regular define classificados diretos aos playoffs e desenha o play-in das duas conferências</a><p class="excerpt">A temporada regular da NBA terminou no domingo, 12 de abril, com os seis classificados diretos de cada conferência confirmados e os quatro confrontos do play-in já marcados para os dias 14, 15 e 17 de abril.</p><div class="meta">13/04/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/nba-classificacao-atualizada-playoffs-play-in.html">NBA: classificação atualizada mostra times já nos playoffs e disputa aberta no play-in</a><p class="excerpt">A NBA já tem os seis classificados diretos do Oeste definidos, enquanto o Leste segue com briga aberta por vagas nos playoffs e no play-in na reta final da temporada regular.</p><div class="meta">10/04/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/boston-celtics-historia-titulos-idolos-rivalidades-tradicao.html">Boston Celtics: a história, os títulos, os ídolos e a tradição da franquia mais vencedora da NBA</a><p class="excerpt">Maior campeão da NBA, o Boston Celtics construiu uma trajetória marcada por títulos, dinastias, rivalidades históricas, ídolos lendários e uma ligação profunda com a cidade de Boston.</p><div class="meta">02/04/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/lebron-james-historia-titulos-recordes-legado.html">LeBron James: história, títulos, recordes e o legado de uma lenda viva da NBA</a><p class="excerpt">De promessa precoce a maior pontuador da história da NBA, LeBron James construiu uma carreira marcada por títulos, recordes, longevidade e um legado que atravessa gerações.</p><div class="meta">26/03/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/nba-tabela-atualizada-playoffs-playin-21-03-2026.html">NBA entra na reta decisiva com tabela atualizada e disputa aberta por playoffs e play-in</a><p class="excerpt">Temporada regular da NBA se aproxima do fim com briga intensa por mando de quadra, vagas diretas nos playoffs e posições no play-in nas duas conferências.</p><div class="meta">21/03/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/playoffs-nba-como-funciona-tradicao-series-historicas.html">Playoffs da NBA: por que o mata-mata é a fase que define legados</a><p class="excerpt">Os playoffs da NBA transformam a temporada em uma disputa de pressão máxima, rivalidades intensas, séries históricas e jogos que ajudam a definir o legado de times, estrelas e franquias na liga.</p><div class="meta">17/03/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/conferencia-oeste-nba-historia-times-franquias-dinastias.html">Conferência Oeste da NBA: história, franquias dominantes, dinastias e os times que marcam a liga</a><p class="excerpt">A Conferência Oeste da NBA reúne algumas das franquias mais tradicionais do basquete, como Lakers, Warriors e Spurs. Conheça a história da conferência, suas dinastias, rivalidades e as equipes que compõem o Oeste da liga.</p><div class="meta">09/03/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/conferencia-leste-nba-historia-maiores-campeoes-dinastias-e-rivalidades.html">Conferência Leste da NBA: tradição, dinastias históricas e o peso das grandes franquias do basquete</a><p class="excerpt">Conheça a história da Conferência Leste da NBA, o domínio do Boston Celtics como maior campeão da liga, a era de Michael Jordan no Bulls e rivalidades que moldaram o basquete moderno.</p><div class="meta">24/02/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/nba-celtics-pistons-thunder-classificacao-conferencia-leste-oeste-2026.html">NBA: Celtics e Pistons vencem no Leste, Thunder lidera no Oeste e disputa esquenta na reta final</a><p class="excerpt">Resultados importantes movimentam a classificação da NBA nas Conferências Leste e Oeste, com Celtics, Pistons e Thunder em destaque na corrida pelos playoffs.</p><div class="meta">20/02/2026 • Basquete</div></li>
+<li><a href="https://cortedosesportes.com.br/nba-pistons-lideram-leste-thunder-lidera-oeste-classificacao-17-02-2026.html">NBA após a NFL: Pistons lideram o Leste e Thunder comanda o Oeste; veja a classificação</a><p class="excerpt">Com o fim da temporada da NFL, a NBA ganha os holofotes. Pistons surpreendem na liderança do Leste, enquanto o Thunder comanda o Oeste em busca do bicampeonato.</p><div class="meta">17/02/2026 • basquete</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Basquete"><a href="basquete.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="basquete.html" class="" aria-label="Página 1">1</a><span aria-current="page" aria-label="Página 2">2</span><span class="off step next" aria-disabled="true" aria-label="Próxima página">Próxima ›</span></nav><p>Página <b>2 de 2</b> &nbsp;·&nbsp; Matérias 31–58 de 58</p></div>
+<!-- CDE fim da lista -->
+
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+

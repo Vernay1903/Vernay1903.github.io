@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Futebol – Página 12 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/futebol-12.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Futebol – Página 12 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/futebol-12.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{ font-size:20px; font-weight:700; color:#FFF; letter-spacing:.3px; line-height:1; text-decoration:none; }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu {
+      background: #FFFFFF;
+      padding: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      border-bottom: 1px solid #E5E5E5;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      width: 100%;
+    }
+
+    .sports-menu a {
+      flex: 1 1 120px;
+      max-width: 150px;
+      text-align: center;
+      padding: 12px 8px;
+      border: 1px solid #1E4BA5;
+      border-radius: 10px;
+      color: #1E4BA5;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      background-color: #FFFFFF;
+      transition: 0.3s;
+      white-space: nowrap;
+    }
+
+    .sports-menu a:hover { background: #1E4BA5; color: #FFFFFF; }
+    .sports-menu a.active { background: #1E4BA5; color: #FFFFFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF; border:1px solid #E5E5E5; border-radius:14px; padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06); margin-bottom:16px;
+    }
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+    .news-list a{ text-decoration:none; color:#0A1E3A; font-weight:700; display:inline-block; margin-bottom:6px; font-size:18px; line-height:1.3; }
+    .news-list a:hover{ color:#1E4BA5; }
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{ background:#0A1E3A; text-align:center; padding:20px; font-size:14px; color:#FFF; }
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top: 0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol" class="active" aria-current="page">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+    <div class="hero-central">
+      <h1>Futebol</h1>
+      <p>Últimas notícias, resultados, campeonatos e destaques do futebol.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/zidane-historia-carreira-titulos-real-madrid-franca.html">Zidane: carreira, títulos de uma lenda do futebol</a><p class="excerpt">Craque francês marcou época como jogador da França, Juventus e Real Madrid, decidiu a final da Copa do Mundo de 1998 contra o Brasil, viveu a expulsão histórica diante da Itália em 2006 e depois virou técnico tricampeão da Champions League pelo Real Madrid.</p><div class="meta">28/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/crystal-palace-campeao-conference-league-2026-titulo-historico.html">Crystal Palace vence Conference League em título histórico</a><p class="excerpt">Time inglês conquista o primeiro título continental de sua história ao vencer o Rayo Vallecano na final da Conference League, com gol de Jean-Philippe Mateta e despedida perfeita de Oliver Glasner.</p><div class="meta">27/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/rebaixados-promovidos-premier-league-2026-2027.html">Rebaixamento e acesso da Premier League: quem caiu e quem subiu</a><p class="excerpt">Temporada 2025/26 teve West Ham, Burnley e Wolves rebaixados, enquanto Coventry City, Ipswich Town e Hull City garantiram acesso em histórias que misturam queda histórica, retorno rápido e volta após longo período fora da elite.</p><div class="meta">27/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/fluminense-libertadores-2026-classificacao-oitavas-la-guaira.html">Fluminense joga hoje por vaga nas oitavas da Libertadores</a><p class="excerpt">Tricolor carioca recebe o Deportivo La Guaira no Maracanã pela última rodada da fase de grupos, ainda vivo na briga por vaga, mas dependendo também do resultado entre Bolívar e Independiente Rivadavia.</p><div class="meta">27/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/rebaixados-promovidos-times-laliga-2026-2027.html">Rebaixamento e acesso da LaLiga: quem caiu e quem subiu</a><p class="excerpt">Temporada 2025/26 teve Real Oviedo, Mallorca e Girona rebaixados, enquanto Racing Santander e Deportivo La Coruña garantiram acesso em retornos históricos; terceira vaga ainda será decidida nos playoffs.</p><div class="meta">27/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/sao-paulo-gremio-resultados-gols-sul-americana-oitavas-playoffs.html">São Paulo vai às oitavas e Grêmio fica nos playoffs da Sul-Americana</a><p class="excerpt">Time paulista vence o Boston River, confirma liderança do grupo e evita os playoffs da Sul-Americana, enquanto Grêmio empata com o Montevideo City Torque e terá mais dois jogos no calendário continental.</p><div class="meta">26/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/copa-do-brasil-2026-oitavas-confrontos-datas-times.html">Copa do Brasil 2026: confrontos definidos das oitavas de finais</a><p class="excerpt">Oitavas terá clássico entre carioca, rivalidades interestaduais, com os jogos após a pausa da Copa do Mundo.</p><div class="meta">26/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/estadio-camp-nou-historia-reformas-capacidade-barcelona.html">Camp Nou: história, reformas e o peso de um estádio histórico</a><p class="excerpt">A casa do Barcelona, palco de títulos, finais europeias, jogos da seleção espanhola, noites lendárias de Champions League e uma grande reforma que projeta o estádio para uma nova era.</p><div class="meta">26/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/convocacao-espanha-copa-do-mundo-2026-jogadores.html">Convocação da Espanha para Copa 2026: Veja lista completa e destaques</a><p class="excerpt">Seleção espanhola confirma os 26 convocados,com Lamine Yamal como grande atração, Rodri de volta, Gavi recuperado, oito jogadores do Barcelona e ausência total de atletas do Real Madrid.</p><div class="meta">26/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/sao-paulo-gremio-jogos-hoje-sul-americana-ultima-rodada.html">São Paulo e Grêmio jogam por vaga direta na Sul-Americana</a><p class="excerpt">Time paulista recebe o Boston River para garantir a liderança do Grupo C, enquanto Grêmio encara o Montevideo City Torque em confronto direto pelo primeiro lugar e vaga direta nas oitavas da Copa Sul-Americana.</p><div class="meta">26/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/rebaixados-promovidos-bundesliga-2026-2027.html">Rebaixados e promovidos da Bundesliga: quem caiu e quem subiu</a><p class="excerpt">Bundesliga 2025/26 teve Heidenheim, St. Pauli e Wolfsburg rebaixados, enquanto Schalke, Elversberg e Paderborn garantiram acesso em histórias que misturam retorno gigante, estreia inédita e queda histórica.</p><div class="meta">25/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/convocacao-alemanha-copa-do-mundo-2026-jogadores.html">Convocação da Alemanha para Copa 2026: Veja lista completa e destaques</a><p class="excerpt">Alemanha confirma os 26 convocados com retorno de Manuel Neuer, Kimmich como capitão, jovens em alta e elenco espalhado por Bayern, Dortmund, Stuttgart, Premier League, La Liga.</p><div class="meta">25/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/convocacao-inglaterra-copa-do-mundo-2026-jogadores.html">Convocação da Inglaterra para Copa 2026: Veja lista completa e destaques</a><p class="excerpt">Seleção Inglesa confirma os convocados para o mundial com Harry Kane como capitão, ausências de peso, jovens em alta e elenco marcado por Arsenal, Manchester City, Aston Villa, Real Madrid, Bayern e Barcelona.</p><div class="meta">25/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/rodada-final-premier-league-2026-arsenal-guardiola-vagas-europa-rebaixamento.html">Rodada final da Premier League coroa Arsenal e marca despedida de Guardiola no City</a><p class="excerpt">Arsenal fecha temporada com vitória e título da Premier League, enquanto Manchester City vive despedida de Guardiola, Bernardo Silva e John Stones em rodada final cheia de definições.</p><div class="meta">24/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/flamengo-palmeiras-gols-goleada-brasileirao-2026-lideranca.html">Palmeiras goleia Flamengo no Maracanã e dispara na liderança</a><p class="excerpt">Time paulista aproveita expulsão de Carrascal, vence o Flamengo por 3 a 0 no Maracanã e abre sete pontos na liderança do Brasileirão.</p><div class="meta">24/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vitoria-internacional-gremio-santos-gols-resultados-brasileirao-2026.html">Vitória bate Inter, Grêmio vira sobre Santos e dupla respira no Brasileirão</a><p class="excerpt">Vitória faz valer o mando no Barradão contra o Internacional, enquanto Grêmio vira jogo agitado contra o Santos em rodada de confrontos diretos contra o Z-4.</p><div class="meta">24/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/flamengo-palmeiras-brasileirao-2026-classico-lideranca-onde-assistir.html">Flamengo x Palmeiras fazem clássico direto pela liderança do Brasileirão</a><p class="excerpt">Flamengo recebe o Palmeiras no Maracanã em duelo entre líder e vice-líder, com disputa direta pela ponta com rivalidade recente intensa.</p><div class="meta">23/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vitoria-internacional-gremio-santos-brasileirao-2026-17-rodada.html">Vitória x Inter e Grêmio x Santos agitam briga contra o Z-4</a><p class="excerpt">Rodada do Brasileirão tem dois confrontos diretos na parte de baixo da tabela, confronto direto e indireto com os resultados dos dois jogos.</p><div class="meta">23/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/anfield-historia-tradicao-estadio-liverpool.html">Anfield: história, tradição e a mística do estádio Liverpool</a><p class="excerpt">Casa histórica do Liverpool, Anfield é um dos palcos mais simbólicos do futebol mundial, marcado pelo Kop, por grandes noites europeias, títulos ingleses e pela força de “You’ll Never Walk Alone”.</p><div class="meta">23/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/lens-nice-final-copa-da-franca-2026-historico-titulos.html">Lens x Nice decidem Copa da França hoje</a><p class="excerpt">Lens busca título histórico após grande temporada na França, enquanto o Nice tenta salvar o ano com uma taça nacional no Stade de France.</p><div class="meta">22/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/corinthians-penarol-libertadores-gols-classificacao-oitavas.html">Corinthians empata com Peñarol e avança para as oitavas na Libertadores</a><p class="excerpt">Time paulita busca empate fora de casa, mantém invencibilidade no Grupo E e garante vaga nas oitavas de final da Libertadores com liderança antecipada.</p><div class="meta">22/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/bayern-stuttgart-final-copa-da-alemanha-2026-dfb-pokal-onde-assistir.html">Bayern x Stuttgart decidem a Copa da Alemanha em Berlim</a><p class="excerpt">Bayern de Munique chega à final da DFB-Pokal embalado pelo domínio na Bundesliga, enquanto o Stuttgart tenta defender o título no Olympiastadion de Berlim.</p><div class="meta">22/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/pep-guardiola-despedida-manchester-city-titulos-legado.html">Guardiola se despede do Manchester City após transformar clube em potência histórica</a><p class="excerpt">Pep Guardiola encerra passagem de uma década pelo City depois de mudar o patamar do clube, dominar a Premier League e conquistar a primeira Champions da história dos Citizens.</p><div class="meta">22/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/stadion-an-der-alten-forsterei-historia-estadio-bundesliga-union-berlin.html">Stadion An der Alten Försterei: história do estádio mais antigo da Bundesliga</a><p class="excerpt">A casa centenária do Union Berlin, símbolo popular da Bundesliga, com arquibancadas em pé, reconstrução feita por torcedores e uma das atmosferas mais autênticas da Alemanha.</p><div class="meta">21/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-flamengo-libertadores-resultados-gols-classico.html">Palmeiras tropeça, Flamengo vence e se classifica para oitavas da Libertadores</a><p class="excerpt">Palmeiras perde para o Cerro Porteño em casa e vê grupo embolar na Libertadores, enquanto Flamengo vence o Estudiantes e garante classificação às oitavas antes do clássico entre os dois pelo Brasileirão.</p><div class="meta">21/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/aston-villa-campeao-europa-league-2026-historia-clube.html">Aston Villa vence Freiburg e é campeão da Europa League</a><p class="excerpt">Clube inglês domina o Freiburg na final, encerra jejum de 30 anos sem título e dá a Unai Emery o quinto troféu da competição.</p><div class="meta">20/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-flamengo-libertadores-jogos-transmissao-escalacoes.html">Flamengo e Palmeiras podem garantir hoje vaga nas oitavas da Libertadores</a><p class="excerpt">Times entram em campo nesta quarta-feira, defendendo a liderança de seus grupos e podem confirmar vaga nas oitavas de final.</p><div class="meta">20/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/zagallo-historia-titulos-copas-mundo-selecao-brasileira.html">Zagallo: história, títulos e legado do Velho Lobo da Seleção Brasileira</a><p class="excerpt">Ele marcou a história do futebol como campeão mundial pelo Brasil como jogador, técnico e coordenador, tornando-se um dos personagens mais vitoriosos das Copas do Mundo.</p><div class="meta">20/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/cruzeiro-mirassol-fluminense-libertadores-resultados-gols.html">Cruzeiro resiste ao Boca, Mirassol avança e Fluminense respira na Libertadores</a><p class="excerpt">Cruzeiro empata com o Boca Juniors na Bombonera, Mirassol garante classificação histórica às oitavas e Fluminense vence o Bolívar para seguir vivo na Libertadores.</p><div class="meta">20/05/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/arsenal-campeao-premier-league-2026-jejum-22-anos.html">Arsenal é campeão da Premier League e encerra jejum de 22 anos</a><p class="excerpt">Clube conquista a Premier League 2025/26 após empate do Manchester City com o Bournemouth e confirma o primeiro título inglês desde a campanha invicta de 2004.</p><div class="meta">19/05/2026 • Futebol</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Futebol"><a href="futebol-11.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="futebol.html" class="" aria-label="Página 1">1</a><span class="gap" aria-hidden="true">…</span><a href="futebol-10.html" class="extra" aria-label="Página 10">10</a><a href="futebol-11.html" class="" aria-label="Página 11">11</a><span aria-current="page" aria-label="Página 12">12</span><a href="futebol-13.html" class="" aria-label="Página 13">13</a><a href="futebol-14.html" class="extra" aria-label="Página 14">14</a><span class="gap" aria-hidden="true">…</span><a href="futebol-23.html" class="" aria-label="Página 23">23</a><a href="futebol-13.html" class="step next" aria-label="Próxima página">Próxima ›</a></nav><p>Página <b>12 de 23</b> &nbsp;·&nbsp; Matérias 331–360 de 665</p></div>
+<!-- CDE fim da lista -->
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
+
+
+

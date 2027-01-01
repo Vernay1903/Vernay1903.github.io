@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Futebol – Página 10 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/futebol-10.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Futebol – Página 10 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/futebol-10.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{ font-size:20px; font-weight:700; color:#FFF; letter-spacing:.3px; line-height:1; text-decoration:none; }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu {
+      background: #FFFFFF;
+      padding: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      border-bottom: 1px solid #E5E5E5;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      width: 100%;
+    }
+
+    .sports-menu a {
+      flex: 1 1 120px;
+      max-width: 150px;
+      text-align: center;
+      padding: 12px 8px;
+      border: 1px solid #1E4BA5;
+      border-radius: 10px;
+      color: #1E4BA5;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      background-color: #FFFFFF;
+      transition: 0.3s;
+      white-space: nowrap;
+    }
+
+    .sports-menu a:hover { background: #1E4BA5; color: #FFFFFF; }
+    .sports-menu a.active { background: #1E4BA5; color: #FFFFFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF; border:1px solid #E5E5E5; border-radius:14px; padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06); margin-bottom:16px;
+    }
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+    .news-list a{ text-decoration:none; color:#0A1E3A; font-weight:700; display:inline-block; margin-bottom:6px; font-size:18px; line-height:1.3; }
+    .news-list a:hover{ color:#1E4BA5; }
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{ background:#0A1E3A; text-align:center; padding:20px; font-size:14px; color:#FFF; }
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top: 0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol" class="active" aria-current="page">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+    <div class="hero-central">
+      <h1>Futebol</h1>
+      <p>Últimas notícias, resultados, campeonatos e destaques do futebol.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/classificacao-grupo-b-canada-suica-bosnia-catar-copa-2026.html">Classificação do Grupo B: Suíça lidera, Canadá avança e Bósnia espera vaga</a><p class="excerpt">Suíça venceu o Canadá, fechou a fase classificatória na liderança e deixou Canadá classificado em segundo; Bósnia bateu o Catar e ainda sonha com a classificação nos terceiros melhores colocados</p><div class="meta">25/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/sao-paulo-campeao-copa-do-brasil-2023-campanha-completa.html">São Paulo campeão da Copa do Brasil de 2023: campanha completa do título inédito</a><p class="excerpt">Relembre a campanha completa do título que faltava ao Tricolor após finais, dramas e vitórias sobre gigantes.</p><div class="meta">24/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/portugal-uzbequistao-cristiano-ronaldo-recorde-copas-2026.html">Portugal goleia Uzbequistão e Cristiano Ronaldo faz história com gols em seis Copas</a><p class="excerpt">Seleção portuguesa venceu o Uzbequistão por 5 a 0, garantiu classificação na Copa do Mundo de 2026 e viu CR7 se tornar o único jogador a marcar em seis edições do torneio.</p><div class="meta">23/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/criciuma-campeao-copa-do-brasil-1991-campanha-completa.html">Criciúma campeão da Copa do Brasil de 1991: campanha completa do título histórico</a><p class="excerpt">Relembre como o clube catarinense, então na Série B, conquistou a Copa do Brasil de 1991 de forma invicta, derrubou favoritos e marcou a ascensão de Felipão.</p><div class="meta">23/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/argentina-austria-messi-maior-artilheiro-copa-mundo-2026.html">Argentina vence Áustria se classifica e vê o camisa 10 dominar a Copa mais uma vez</a><p class="excerpt">Messi marcou os gols da vitória sobre a Áustria, chegou a cinco na Copa de 2026 e colocou a Argentina no mata-mata.</p><div class="meta">22/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/alemanha-costa-do-marfim-vitoria-classificacao-copa-do-mundo-2026.html">Alemanha vira no fim contra a Costa do Marfim e confirma vaga na Copa do Mundo 2026</a><p class="excerpt">Costa do Marfim expõe traumas recentes da tetracampeã, sai na frente com Kessié, mas Undav sai do banco, marca duas vezes e coloca a Alemanha no mata-mata pela primeira vez desde 2014.</p><div class="meta">21/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/brasil-vitoria-haiti-3-0-copa-do-mundo-2026.html">Brasil vence Haiti e encaminha vaga na Copa do Mundo 2026</a><p class="excerpt">Com Vini Jr decisivo, Matheus Cunha correspondendo à mudança no comando de ataque e preocupação com Raphinha, Seleção faz 3 a 0, assume a liderança do Grupo C e chega forte para decidir a vaga contra a Escócia.</p><div class="meta">20/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vitoria-mexico-coreia-sul-primeiro-classificado-copa-do-mundo-2026.html">México vence Coreia do Sul e é o primeiro classificado na Copa do Mundo</a><p class="excerpt">Com gol de Luis Romo após falha do goleiro Kim Seung-gyu, Seleção Mexicana bate a Coreia do Sul por 1 a 0 em Guadalajara, chega a seis pontos no Grupo A e garante a primeira vaga na fase de 32 da Copa do Mundo de 2026.</p><div class="meta">19/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/internacional-campeao-copa-do-brasil-1992-campanha-completa.html">Internacional campeão da Copa do Brasil de 1992: campanha completa</a><p class="excerpt">Clube gaúcho conquistou a competição encerrando 13 anos sem títulos nacionais, eliminou Corinthians, Grêmio e Palmeiras, e bateu o Fluminense em uma final decidida no Beira-Rio.</p><div class="meta">18/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/real-madrid-contrata-cucurella-bernardo-silva-2026.html">Real Madrid contrata Cucurella e Bernardo Silva e acelera reconstrução na era Mourinho</a><p class="excerpt">Clube espanhol acerta as chegadas de Marc Cucurella e Bernardo Silva, reforça defesa e meio-campo, e inicia nova fase sob José Mourinho após duas temporadas sem títulos.</p><div class="meta">18/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/paulista-campeao-copa-do-brasil-2005-campanha-completa.html">Paulista campeão da Copa do Brasil de 2005: campanha completa da maior zebra do torneio</a><p class="excerpt">Paulista de Jundiaí conquistou o título estando na Série B, eliminou gigantes como Internacional, Cruzeiro e Fluminense, e escreveu uma das maiores zebras da história do futebol brasileiro.</p><div class="meta">18/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/inglaterra-croacia-vitoria-estreia-copa-do-mundo-2026.html">Inglaterra vence Croácia em jogo de seis gols na estreia das duas seleções na Copa do Mundo</a><p class="excerpt">Harry Kane marca duas vezes, Bellingham decide no segundo tempo, e Inglaterra supera a Croácia por 4 a 2 no primeiro duelo entre seleções europeias no Mundial.</p><div class="meta">17/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vitoria-argentina-argelia-messi-hat-trick-copa-do-mundo-2026.html">Argentina vence Argélia na estreia da Copa do Mundo</a><p class="excerpt">Lionel Messi marca três vezes, chega a 16 gols em Copas e lidera a vitória da Argentina por 3 a 0 sobre a Argélia na estreia do Grupo J.</p><div class="meta">17/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/juventude-campeao-copa-do-brasil-1999-campanha-completa.html">Juventude campeão da Copa do Brasil de 1999: campanha completa de uma zebra histórica</a><p class="excerpt">Clube da Serra Gaúcha conquistou o título ao superar gigantes, eliminar o Inter com goleada no Beira-Rio e calar o Maracanã contra o Botafogo em uma das maiores zebras do futebol brasileiro.</p><div class="meta">17/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vitoria-franca-senegal-mbappe-gols-copa-do-mundo-2026.html">França vence Senegal e mostra força de candidata ao título na estreia da Copa</a><p class="excerpt">Mbappé marca duas vezes, passa Giroud como maior artilheiro da França, Barcola sai do banco para ampliar, e seleção francesa derrota Senegal por 3 a 1 na estreia do Grupo I da Copa do Mundo.</p><div class="meta">16/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/titulo-fluminense-copa-do-brasil-2007-campanha-gols.html">Fluminense na Copa do Brasil: o título e a campanha de 2007</a><p class="excerpt">Tricolor carioca ergueu o troféu uma única vez ao superar o Figueirense na final, com gol de Roger em Florianópolis, e com personagens que marcaram a história do clube.</p><div class="meta">16/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/uruguai-arabia-saudita-empate-estreia-copa-do-mundo-2026.html">Uruguai e Arábia Saudita empatam na estreia e Grupo H fica embolado na Copa do Mundo</a><p class="excerpt">Seleção uruguaia buscou o empate por 1 a 1 após sair perdendo, pressionou no segundo tempo, mas os sauditas seguraram o placar.</p><div class="meta">15/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/espanha-cabo-verde-empate-estreia-copa-do-mundo-2026.html">Espanha empata com Cabo Verde na estreia da Copa do Mundo</a><p class="excerpt">O resultado foi histórico para a seleção africana, que disputou seu primeiro jogo no torneio contra uma campeã mundial, para seleção espanhola ficou um gosto de decepção.</p><div class="meta">15/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/titulo-vasco-copa-do-brasil-2011-campanha-gols.html">Título do Vasco na Copa do Brasil: A campanha de 2011 </a><p class="excerpt">Clube carioca conquistou sua primeira e única taça ao superar o Coritiba em uma final dramática, Alecsandro decisivo e uma campanha marcada por jogos resolvidos pelo regulamento da competição.</p><div class="meta">15/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/alemanha-curacao-7x1-estreia-copa-do-mundo-2026.html">Alemanha goleia Curaçao na estreia da Copa do Mundo</a><p class="excerpt">Tetracampeã venceu por 7 a 1, levou susto com empate histórico de Curaçao, mas confirmou favoritismo no Grupo E.</p><div class="meta">15/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/brasil-marrocos-resultado-empate-estreia-copa-do-mundo-2026.html">Brasil empata com Marrocos na estreia da Copa do Mundo</a><p class="excerpt">Seleção saiu atrás após início ruim, buscou o 1 a 1 com golaço de Vini Jr. e agora precisa vencer Haiti e Escócia para brigar pela liderança da chave no Mundial.</p><div class="meta">14/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/tecnico-mourinho-real-madrid-retorno-contrato-2029.html">Mourinho é anunciado pelo Real Madrid e volta ao clube depois de treze anos</a><p class="excerpt">Técnico português foi oficializado em 11 de junho de 2026, assina por três temporadas e inicia sua segunda passagem pelo clube em meio a uma nova reconstrução no futebol merengue.</p><div class="meta">14/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/atletico-mg-titulos-copa-do-brasil-campanhas-finais.html">Títulos do Atlético-MG na Copa do Brasil: campanhas e finais do bicampeonato</a><p class="excerpt">O Galo conquistou a competição em 2014 e 2021, com títulos contra Cruzeiro e Athletico-PR, em campanhas marcadas por viradas históricas, domínio técnico e temporadas marcantes.</p><div class="meta">13/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/brasil-marrocos-estreia-copa-do-mundo-2026.html">Brasil estreia contra Marrocos na Copa do Mundo</a><p class="excerpt">Seleção começa a caminhada no Grupo C contra a equipe que fez história em 2022, no New York New Jersey Stadium, mesmo complexo onde o Brasil conquistou o tetra em 1994.</p><div class="meta">12/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-titulos-copa-do-brasil-campanhas-finais.html">Títulos do Palmeiras na Copa do Brasil: campanhas e finais do tetracampeonato</a><p class="excerpt">Clube paulista conquistou a competição em 1998, 2012, 2015 e 2020, com finais contra Cruzeiro, Coritiba, Santos e Grêmio, em campanhas que marcaram diferentes fases da história alviverde.</p><div class="meta">12/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/mexico-africa-do-sul-abertura-copa-do-mundo-2026-azteca.html">México vence África do Sul na abertura da Copa do Mundo em jogo histórico no Azteca</a><p class="excerpt">Com gols de Julián Quiñones e Raúl Jiménez, seleção mexicana bate a África do Sul por 2 a 0, estreia com vitória em casa e abre a Copa de 2026 em uma partida marcada por três expulsões e forte peso histórico.</p><div class="meta">11/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/corinthians-titulos-copa-do-brasil-campanhas-finais.html">Títulos do Corinthians na Copa do Brasil: campanhas e finais do tetracampeonato</a><p class="excerpt">Clube paulista conquistou a competição com finais contra Grêmio, Brasiliense, Internacional e Vasco, em uma trajetória marcada por mata-mata, decisões fora de casa e personagens históricos.</p><div class="meta">11/06/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/sao-bernardo-clube-futebol-serie-b-saf-historia-estadio-acesso.html">São Bernardo FC: história, gestão e o projeto que briga pelo acesso na Série B</a><p class="excerpt">Clube jovem do ABC Paulista cresce com gestão empresarial, comando do Grupo Magnum, casa no histórico Estádio Primeiro de Maio e campanha forte na Série B.</p><div class="meta">10/06/2026 • futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/cruzeiro-titulos-copa-do-brasil-campanhas-finais.html">Títulos do Cruzeiro na Copa do Brasil: campanhas e finais históricas</a><p class="excerpt">Maior campeão da competição, o time mineiro se tornou hexacampeão, construiu uma relação histórica jogando no Mineirão e virou referência no mata-mata nacional.</p><div class="meta">10/06/2026 • futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/eurocopa-historia-formato-maiores-campeoes-artilheiros.html">Eurocopa: história, formato, campeões e tradição do torneio de seleções</a><p class="excerpt">A Copa do Mundo Europeia reúne as principais seleções do continente, com tradição de finais históricas e é uma das competições mais fortes do futebol mundial.</p><div class="meta">10/06/2026 • futebol</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Futebol"><a href="futebol-9.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="futebol.html" class="" aria-label="Página 1">1</a><span class="gap" aria-hidden="true">…</span><a href="futebol-8.html" class="extra" aria-label="Página 8">8</a><a href="futebol-9.html" class="" aria-label="Página 9">9</a><span aria-current="page" aria-label="Página 10">10</span><a href="futebol-11.html" class="" aria-label="Página 11">11</a><a href="futebol-12.html" class="extra" aria-label="Página 12">12</a><span class="gap" aria-hidden="true">…</span><a href="futebol-23.html" class="" aria-label="Página 23">23</a><a href="futebol-11.html" class="step next" aria-label="Próxima página">Próxima ›</a></nav><p>Página <b>10 de 23</b> &nbsp;·&nbsp; Matérias 271–300 de 665</p></div>
+<!-- CDE fim da lista -->
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
+
+
+

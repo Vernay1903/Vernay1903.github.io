@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Futebol – Página 5 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/futebol-5.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Futebol – Página 5 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/futebol-5.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{ font-size:20px; font-weight:700; color:#FFF; letter-spacing:.3px; line-height:1; text-decoration:none; }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu {
+      background: #FFFFFF;
+      padding: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      border-bottom: 1px solid #E5E5E5;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      width: 100%;
+    }
+
+    .sports-menu a {
+      flex: 1 1 120px;
+      max-width: 150px;
+      text-align: center;
+      padding: 12px 8px;
+      border: 1px solid #1E4BA5;
+      border-radius: 10px;
+      color: #1E4BA5;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      background-color: #FFFFFF;
+      transition: 0.3s;
+      white-space: nowrap;
+    }
+
+    .sports-menu a:hover { background: #1E4BA5; color: #FFFFFF; }
+    .sports-menu a.active { background: #1E4BA5; color: #FFFFFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF; border:1px solid #E5E5E5; border-radius:14px; padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06); margin-bottom:16px;
+    }
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+    .news-list a{ text-decoration:none; color:#0A1E3A; font-weight:700; display:inline-block; margin-bottom:6px; font-size:18px; line-height:1.3; }
+    .news-list a:hover{ color:#1E4BA5; }
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{ background:#0A1E3A; text-align:center; padding:20px; font-size:14px; color:#FFF; }
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top: 0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol" class="active" aria-current="page">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+    <div class="hero-central">
+      <h1>Futebol</h1>
+      <p>Últimas notícias, resultados, campeonatos e destaques do futebol.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/palmeiras-santos-resultado-gols-quartas-copa-do-brasil-2026.html">Palmeiras x Santos: Verdão abre grande vantagem nas quartas da Copa do Brasil</a><p class="excerpt">Time de Abel Ferreira domina o primeiro jogo das quartas de final, vence por 3 a 0 com dois gols de Flaco López e um de Andreas Pereira e ficou muito perto da semifinal, agora o Peixe terá uma missão pesada na Vila Belmiro, mas antes os rivais voltam as atenções ao Brasileirão.</p><div class="meta">27/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vasco-vitoria-resultado-gol-quartas-copa-do-brasil-2026.html">Vasco vence o Vitória com um jogador a menos e abre vantagem nas quartas da Copa do Brasil</a><p class="excerpt">Com Cauan Barros expulso ainda no primeiro tempo, Vasco vence por 1 a 0 em São Januário com gol de Andrés Gómez e largou na frente nas quartas de final, Vitória terá dois suspensos para a volta no Barradão.</p><div class="meta">27/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/cruzeiro-atletico-mg-resultado-gols-quartas-copa-do-brasil-2026.html">Cruzeiro x Atlético-MG: empate no Mineirão deixa vaga nas semi aberta da Copa do Brasil</a><p class="excerpt">Raposa saiu na frente com golaço de Keny Arroyo, Atlético respondeu com Renan Lodi e o primeiro capítulo das quartas de final terminou sem vantagem, deixando a decisão completamente aberta para o jogo da volta.</p><div class="meta">26/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vasco-vitoria-quartas-de-final-copa-do-brasil-2026-escalacoes-retrospecto.html">Vasco x Vitória hoje: como chegam os times e o histórico na Copa do Brasil</a><p class="excerpt">Equipes se enfrentam nesta quarta-feira, 26 de agosto, em São Januário, pelo jogo de ida das quartas de final da Copa do Brasil 2026. O confronto reúne um Cruz-Maltino pressionado no Brasileirão, mas classificado também na Sul-Americana, e um Vitória que fez duas grandes viradas no Barradão para chegar entre os oito melhores do torneio.</p><div class="meta">26/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-santos-quartas-de-final-copa-do-brasil-2026-escalacoes-retrospecto.html">Palmeiras x Santos hoje: horário, onde assistir, escalações e retrospecto na Copa do Brasil</a><p class="excerpt">Clássico paulista abre nesta quarta-feira, 26 de agosto, no Nubank Parque, a disputa por uma vaga na semifinal, líder do Brasileirão e classificado às quartas da Libertadores, o Verdão recebe um Peixe em recuperação na Série A e também vivo na Copa Sul-Americana.</p><div class="meta">26/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/cruzeiro-atletico-mg-quartas-de-final-copa-do-brasil-2026-retrospecto-escalacoes.html">Cruzeiro x Atlético-MG hoje: clássico mineiro abre as quartas de final da Copa do Brasil</a><p class="excerpt">Equipes fazem nesta terça-feira, 25 de agosto, no Mineirão, o primeiro capítulo das quartas de final da Copa do Brasil 2026, o clássico coloca frente a frente dois gigantes do futebol brasileiro, reúne oito títulos do torneio e carrega um histórico recente de confrontos eliminatórios entre os rivais.</p><div class="meta">25/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/cruzeiro-flamengo-resultado-gols-brasileirao-2026.html">Cruzeiro vence Flamengo de virada com gol de Matheus Pereira no último lance</a><p class="excerpt">A Raposa derrotou o algoz da Libertadores por 2 a 1 pelo Brasileirão, Pedro abriu o placar, Arroyo empatou no segundo tempo e Matheus Pereira decidiu aos 49 minutos, em um reencontro marcado pelo contexto recente entre as duas equipes.</p><div class="meta">23/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/corinthians-rosario-central-libertadores-2026-classificacao-quartas-final.html">Corinthians vence Rosario Central e avança às quartas da Libertadores</a><p class="excerpt">Breno Bidon marca o único gol da partida na Neo Química Arena e confirma a classificação, mesmo com a expulsão de Raniele no segundo tempo, o Timão resiste à pressão argentina, volta às quartas da Libertadores pela primeira vez desde 2022.</p><div class="meta">21/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/flamengo-cruzeiro-libertadores-2026-classificacao-quartas-final-gols.html">Flamengo vence duelo brasileiro contra o Cruzeiro e avança às quartas da Libertadores</a><p class="excerpt">Arrascaeta e Samuel Lino marcam dois golaços, Rubro-negro vence por 2 a 1 no Maracanã e fecha as oitavas com 3 a 2 no placar agregado, o atual campeão e tetracampeão da América, chega às quartas de final pela nona vez.</p><div class="meta">20/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-cerro-porteno-libertadores-2026-classificacao-quartas-final.html">Palmeiras vence Cerro Porteño e avança às quartas da Libertadores</a><p class="excerpt">Gustavo Gómez marca de cabeça e fecha as oitavas com 2 a 1 no agregado. A classificação leva o Verdão às quartas de final pela 14ª vez na história, isolando o clube como brasileiro que mais alcançou essa fase e agora, o time de Abel Ferreira aguarda LDU ou Mirassol.</p><div class="meta">20/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/sao-paulo-bolivar-sul-americana-2026-classificacao-quartas-final-gols.html">São Paulo vence Bolívar e avança às quartas da Sul-Americana</a><p class="excerpt">Tricolor faz 3 a 1 no MorumBIS, fecha as oitavas com 4 a 2 no placar agregado, segue invicto na Copa Sul-Americana de 2026 e agora o adversário será o Boca Juniors.</p><div class="meta">19/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/fluminense-rivadavia-libertadores-2026-classificacao-quartas-final-penaltis.html">Fábio brilha nos pênaltis e Fluminense avança às quartas da Libertadores 2026</a><p class="excerpt">O Tricolor Carioca supera a expulsão de Canobbio, sai na frente com Kevin Serna, sofre empate nos acréscimos e vence o Independiente Rivadavia por 5 a 4 nos pênaltis em Mendoza.</p><div class="meta">18/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/sao-paulo-bolivar-sul-americana-2026-oitavas-transmissao-escalacoes.html">São Paulo x Bolívar pela Sul-Americana: tricolor decide em casa vaga para as quartas</a><p class="excerpt">Equipes se enfrentam nesta terça-feira, 18 de agosto de 2026, no MorumBIS, pelo jogo de volta das oitavas de final, depois do empate por 1 a 1 na altitude de La Paz, qualquer vitória coloca o classificado nas quartas, enquanto uma nova igualdade leva a decisão diretamente para os pênaltis.</p><div class="meta">18/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/independiente-rivadavia-fluminense-libertadores-2026-oitavas-transmissao-escalacoes.html">Independiente Rivadavia x Fluminense pela Libertadores: cenário e tudo sobre a decisão</a><p class="excerpt">Equipes se enfrentam nesta terça-feira, 18 de agosto de 2026, no Estádio Malvinas Argentinas, em Mendoza, pelo jogo de volta das oitavas de final da Libertadores, e agora qualquer vitória vale classificação às quartas, enquanto um novo empate leva a decisão para os pênaltis.</p><div class="meta">18/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/mirassol-flamengo-brasileirao-2026-resultado-gols.html">Flamengo goleia Mirassol e Rubro-Negro entra de vez na disputa pelo título</a><p class="excerpt">Time atropela por 5 a 1 e reduz para três pontos a distância para o líder Palmeiras, com Pedro chegando a 14 gols e igualando Viveros na artilharia da competição.</p><div class="meta">16/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/atletico-mg-gremio-brasileirao-2026-resultado-gols.html">Atlético-MG goleia Grêmio e Galo chega a nove jogos sem perder</a><p class="excerpt">Victor Hugo abre o placar, Cuello marca duas vezes, Atlético domina a partida na Arena MRV e com a vitória leva o Galo aos 32 pontos na oitava colocação, enquanto o Tricolor segue pressionado pela proximidade da zona de rebaixamento.</p><div class="meta">16/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/mirassol-flamengo-brasileirao-2026-transmissao-escalacoes.html">Mirassol x Flamengo pelo Brasileirão: partida envolve brigas por liderança e Z4</a><p class="excerpt">As equipes se enfrentam neste domingo, 16 de agosto de 2026, pela 23ª com a oportunidade de transformar em pressãol na disputa pelo título, enquanto o Leão entra no Maião precisando pontuar para se afastar da zona de rebaixamento.</p><div class="meta">16/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/atletico-mg-gremio-brasileirao-2026-transmissao-escalacoes.html">Atlético-MG x Grêmio pelo Brasileirão: escalações, momento dos times e tudo sobre o jogo</a><p class="excerpt">Equipes se enfrentam neste domingo, 16 de agosto de 2026, na Arena MRV, pela 23ª rodada, com o Galo chega embalado por uma sequência de oito partidas sem perder, enquanto o Tricolor tenta conquistar a terceira vitória consecutiva e encerrar um jejum que incomoda, o time não venceu como visitante neste Brasileirão.</p><div class="meta">16/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/fluminense-palmeiras-brasileirao-2026-resultado-gols.html">Fluminense vence Palmeiras de virada no fim e encerra jejum no Brasileirão</a><p class="excerpt">O Tricolor sai atrás duas vezes, reage e consegue uma virada emocionante sobre o líder do campeonato, a vitória manteve o time carioca na quarta posição e aumentou a pressão sobre o Verdão na disputa pela liderança.</p><div class="meta">15/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/fluminense-palmeiras-brasileirao-2026-transmissao-escalacoes.html">Fluminense x Palmeiras pelo Brasileirão: horário, escalações e o momento dos times</a><p class="excerpt">Equipes se enfrentam neste sábado, 15 de agosto de 2026, no Maracanã, com o Tricolor estreando Marcão no comando interino em meio a uma sequência sem vitória, enquanto o Verdão chega como líder, mas pressionado pela aproximação do Flamengo na disputa pelo título.</p><div class="meta">15/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/rosario-central-corinthians-libertadores-2026-oitavas-resultado.html">Rosario Central e Corinthians empatam na Argentina e deixam vaga aberta na Libertadores</a><p class="excerpt">Time paulista segura pressão no Gigante de Arroyito, supera a expulsão de Allan, segura o  empate e agora a classificação às quartas será definida na Neo Química Arena.</p><div class="meta">14/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/cruzeiro-flamengo-libertadores-2026-oitavas-resultado-gols.html">Cruzeiro e Flamengo empatam no Mineirão e deixam vaga aberta na Libertadores</a><p class="excerpt">Arroyo marcou um golaço para colocar a Raposa em vantagem, mas Lucas Paquetá precisou de pouco mais de um minuto em campo para responder, com o empate por 1 a 1 em Belo Horizonte, a classificação às quartas de final será decidida no Maracanã.</p><div class="meta">13/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/novas-regras-futebol-brasileirao-cbf-2026.html">Novas regras do futebol no Brasileirão: veja o que muda com pacote aprovado pela CBF</a><p class="excerpt">Confederação Brasileira de Futebol e clubes antecipam mudanças das Regras do Jogo 2026/27, com limite de tempo para laterais, tiros de meta e substituições, novo protocolo para atendimentos médicos, maior controle sobre reclamações e ampliação da atuação do VAR.</p><div class="meta">13/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/rosario-central-corinthians-libertadores-2026-oitavas.html">Rosario Central x Corinthians pela Libertadores: escalações, Di María e como chegam os times</a><p class="excerpt">Equipes se enfrentam nesta quinta-feira, 13 de agosto de 2026, pelo jogo de ida das oitavas de final, com o Timão reencontrando um adversário que eliminou nos pênaltis há 26 anos e encara no Gigante de Arroyito uma equipe que sofreu apenas um gol em toda a fase de grupos.</p><div class="meta">13/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-cerro-porteno-libertadores-2026-oitavas-resultado-gols.html">Palmeiras empata com Cerro Porteño e deixa vaga aberta na Libertadores</a><p class="excerpt">Flaco López colocou o Verdão em vantagem mesmo depois da expulsão de Andreas Pereira, mas uma falha de Carlos Miguel nos acréscimos resultou no empate por 1 a 1.</p><div class="meta">13/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/messi-recorde-partidas-copas-do-mundo.html">Lionel Messi: o jogador com mais partidas em Copas do Mundo</a><p class="excerpt">O craque argentino ampliou o próprio recorde no Mundial de 2026, disputando todos os oito jogos possíveis da campanha até a final contra a Espanha e se isolou sendo o jogador com mais partidas disputadas na história das Copas.</p><div class="meta">13/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/psg-campeao-supercopa-uefa-2026-aston-villa-gols.html">PSG vence Aston Villa e é bicampeão consecutivo da Supercopa da UEFA</a><p class="excerpt">Kvaratskhelia e Désiré Doué marcaram os gols da vitória por 2 a 1 em Salzburgo, enquanto Brian Madjo fez história pelo time inglês, e depois do bicampeonato da Champions, a equipe de Luis Enrique abre a nova temporada européia levantando mais uma taça continental.</p><div class="meta">12/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/cruzeiro-flamengo-libertadores-2026-oitavas.html">Cruzeiro x Flamengo pela Libertadores: clássico abre a disputa pelas quartas de final</a><p class="excerpt">Equipes abrem nesta quarta-feira, 12 de agosto de 2026, uma das principais eliminatórias das oitavas de final com a Raposa chegando embalada por quatro partidas sem derrota e aposta no Mineirão para construir vantagem, enquanto o atual campeão continental fez a melhor campanha da fase de grupos e tenta iniciar com força a defesa do título.</p><div class="meta">12/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/psg-aston-villa-supercopa-uefa-2026-final.html">PSG x Aston Villa pela Supercopa da UEFA: escalações, retrospecto e como chegam os times</a><p class="excerpt">Equipes decidem nesta quarta-feira, 12 de agosto de 2026, o primeiro grande título europeu da temporada. Bicampeão consecutivo da Champions League, o clube francês enfrenta o atual campeão da Europa League em Salzburgo, em uma final que também reedita o dramático confronto das quartas da Champions de 2024/25.</p><div class="meta">12/08/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-cerro-porteno-libertadores-2026-oitavas.html">Palmeiras x Cerro Porteño pela Libertadores: Verdão inicia o caminho no mata-mata</a><p class="excerpt">Equipes voltam a se encontrar nesta quarta-feira, 12 de agosto de 2026, agora pelas oitavas de final da Libertadores, depois dos jogos na fase de grupos, os rivais iniciam no Nubank Parque uma eliminatória que será decidida uma semana depois na Nueva Olla.</p><div class="meta">12/08/2026 • Futebol</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Futebol"><a href="futebol-4.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="futebol.html" class="" aria-label="Página 1">1</a><span class="gap" aria-hidden="true">…</span><a href="futebol-3.html" class="extra" aria-label="Página 3">3</a><a href="futebol-4.html" class="" aria-label="Página 4">4</a><span aria-current="page" aria-label="Página 5">5</span><a href="futebol-6.html" class="" aria-label="Página 6">6</a><a href="futebol-7.html" class="extra" aria-label="Página 7">7</a><span class="gap" aria-hidden="true">…</span><a href="futebol-23.html" class="" aria-label="Página 23">23</a><a href="futebol-6.html" class="step next" aria-label="Próxima página">Próxima ›</a></nav><p>Página <b>5 de 23</b> &nbsp;·&nbsp; Matérias 121–150 de 665</p></div>
+<!-- CDE fim da lista -->
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
+
+
+

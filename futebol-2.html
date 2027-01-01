@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Futebol – Página 2 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/futebol-2.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Futebol – Página 2 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados, campeonatos e destaques do futebol no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/futebol-2.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{ font-size:20px; font-weight:700; color:#FFF; letter-spacing:.3px; line-height:1; text-decoration:none; }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu {
+      background: #FFFFFF;
+      padding: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      border-bottom: 1px solid #E5E5E5;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      width: 100%;
+    }
+
+    .sports-menu a {
+      flex: 1 1 120px;
+      max-width: 150px;
+      text-align: center;
+      padding: 12px 8px;
+      border: 1px solid #1E4BA5;
+      border-radius: 10px;
+      color: #1E4BA5;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      background-color: #FFFFFF;
+      transition: 0.3s;
+      white-space: nowrap;
+    }
+
+    .sports-menu a:hover { background: #1E4BA5; color: #FFFFFF; }
+    .sports-menu a.active { background: #1E4BA5; color: #FFFFFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF; border:1px solid #E5E5E5; border-radius:14px; padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06); margin-bottom:16px;
+    }
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+    .news-list a{ text-decoration:none; color:#0A1E3A; font-weight:700; display:inline-block; margin-bottom:6px; font-size:18px; line-height:1.3; }
+    .news-list a:hover{ color:#1E4BA5; }
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{ background:#0A1E3A; text-align:center; padding:20px; font-size:14px; color:#FFF; }
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top: 0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol" class="active" aria-current="page">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+    <div class="hero-central">
+      <h1>Futebol</h1>
+      <p>Últimas notícias, resultados, campeonatos e destaques do futebol.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/rebaixados-serie-b-2026-quem-caiu-serie-c-2027.html">Rebaixados da Série B 2026: quem caiu para a Série C 2027</a><p class="excerpt">A temporada terminou com um rebaixamento decidido na última rodada, o retorno de clubes tradicionais à Série C e a pior campanha da história da Série B por pontos corridos. Confira a classificação final, os números e as trajetórias das quatro equipes.</p><div class="meta">15/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/gremio-palmeiras-final-copa-do-brasil-historico-confrontos-mata-mata.html">Grêmio x Palmeiras na final da Copa do Brasil 2026: a história da rivalidade e dos confrontos marcantes</a><p class="excerpt">Os clubes voltam a disputar um título nacional em uma rivalidade marcada por goleadas históricas, eliminações dramáticas e decisões memoráveis na Copa do Brasil e na Libertadores. Relembre os principais mata-matas entre os clubes e entenda o retrospecto que antecede a final deste ano.</p><div class="meta">11/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vasco-palmeiras-semifinal-volta-copa-do-brasil-2026-resultado-gols.html">Palmeiras elimina o Vasco nos pênaltis e avança à final da Copa do Brasil</a><p class="excerpt">O Vasco venceu por 2 a 1 no tempo normal, mas o Palmeiras levou a melhor nos pênaltis. Carlos Miguel defendeu duas cobranças, decidiu a semifinal e colocou o Verdão na decisão contra o Grêmio.</p><div class="meta">09/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vasco-palmeiras-jogo-volta-semifinal-copa-do-brasil-2026-escalacoes.html">Vasco x Palmeiras: veja detalhes da decisão para definir o finalista da Copa do Brasil</a><p class="excerpt">Palmeiras defende vantagem de 1 a 0 neste domingo (8), em São Januário, enquanto o Vasco precisa vencer para buscar a classificação. O Grêmio já está na final e aguarda o vencedor do confronto.</p><div class="meta">08/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/novorizontino-acesso-serie-a-2027-campeonato-brasileiro-serie-b.html">Novorizontino na Série A: virada sobre o Fortaleza confirma acesso histórico do Tigre</a><p class="excerpt">Com gols de Matheus Bianqui e Luís Oyama, o Novorizontino venceu o Fortaleza por 2 a 1, garantiu o acesso inédito à elite do Campeonato Brasileiro de 2027 e coroou uma campanha histórica na Série B.</p><div class="meta">08/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/atletico-mg-gremio-semifinal-volta-copa-do-brasil-2026-resultado-gols.html">Atlético-MG e Grêmio empatam e o Tricolor Gaúcho está na final da Copa do Brasil</a><p class="excerpt">O Grêmio se classificou com 3 a 1 no placar agregado, e volta a disputar o título de um torneio que marcou sua história. Carlos Vinícius e Weverton foram decisivos na classificação do Tricolor.</p><div class="meta">07/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/arsenal-hull-city-premier-league-2026-resultado.html">Arsenal vence Hull City e amplia vantagem na liderança da Premier League</a><p class="excerpt">Os Gunners derrotaram o Hull City por 1 a 0 neste sábado (7), no Emirates Stadium, em Londres. Martin Ødegaard marcou o gol decisivo no segundo tempo e garantiu mais três pontos para a equiipe, que chegou aos 27 pontos em dez rodadas do Campeonato Inglês 2026/27.</p><div class="meta">07/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/atletico-mg-gremio-semifinal-escalacoes-onde-assistir-copa-do-brasil-2026.html">Atlético-MG x Grêmio: decisão em Belo Horizonte vale vaga na final da Copa do Brasil</a><p class="excerpt">Os times decidem neste sábado (7), às 18h, na Arena MRV, o primeiro finalista da Copa do Brasil 2026. Após vencer por 2 a 0 em Porto Alegre, o Tricolor joga com vantagem, enquanto o Galo precisa de uma reação diante de sua torcida. Veja as prováveis escalações, transmissão e todos os detalhes da partida.</p><div class="meta">07/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/como-9-gols-lens-recorde-historico-champions-league-2026.html">Champions League 2026: Como goleia e iguala recorde histórico de gols</a><p class="excerpt">Clube italiano goleou o Lens por 9 a 1, tornou-se o primeiro visitante a marcar nove vezes em um jogo da Champions League e igualou o recorde de gols do Bayern de Munique. Com hat-trick de Douvikas e brilho de Nico Paz, a equipe de Cesc Fàbregas protagonizou uma das maiores atuações ofensivas da história do torneio.</p><div class="meta">05/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/flamengo-gremio-gols-resultado-brasileirao-2026.html">Flamengo vence o Grêmio e amplia vantagem na liderança do Brasileirão</a><p class="excerpt">Com uma atuação dominante no primeiro tempo, o Rubro-negro construiu a vitória no Maracanã, chegou aos 76 pontos e aumentou a distancia sobre o Palmeiras na disputa pelo título. O Grêmio descontou com um golaço de Amuzu, mas permaneceu na zona de rebaixamento.</p><div class="meta">04/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-vasco-resultado-ida-semifinal-copa-do-brasil-2026.html">Palmeiras 1 x 0 Vasco: chances perdidas e polêmica marcam semifinal da Copa do Brasil</a><p class="excerpt">O Verdão venceu o jogo de ida da semifinal com gol de Maurício, teve expulsão de Saldivia e reclamação de pênalti. Time de Abel Ferreira abre vantagem, mas deixa confronto em aberto para São Januário.</p><div class="meta">02/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/gremio-atletico-mg-resultado-ida-gols-semifinal-copa-do-brasil-2026.html">Grêmio vence o Atlético-MG na Arena e abre grande vantagem na semifinal da Copa do Brasil</a><p class="excerpt">Com gols de Carlos Vinícius e Erick Noriega, o time gaúcho foi eficiente no ataque, resistiu à pressão do Galo e ficou mais perto da final. Weverton brilha com defesas importantes em uma partida marcada pelo domínio de posse do Atlético e pela expulsão de Gustavo Martins nos acréscimos.</p><div class="meta">02/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-vasco-copa-do-brasil-2026-semifinal-ida-escalacoes-onde-assistir.html">Palmeiras x Vasco na Copa do Brasil: semifinal reúne cinco títulos e revive rivalidade histórica</a><p class="excerpt">As equipes se enfrentam neste domingo, 1º de novembro, no Nubank Parque, pelo jogo de ida da semifinal da Copa do Brasil 2026. O confronto reúne dois campeões do torneio, históricos de decisões marcantes e uma vaga na primeira final em jogo único da competição.</p><div class="meta">01/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/gremio-atletico-mg-copa-do-brasil-2026-semifinal-ida-escalacoes-onde-assistir.html">Grêmio x Atlético-MG na Copa do Brasil: semifinal reedita final histórica valendo vaga na decisão</a><p class="excerpt">As equipes se enfrentam neste domingo, 1º de novembro, às 18h30, na Arena do Grêmio, pelo jogo de ida da semifinal da Copa do Brasil 2026. O confronto reúne sete títulos da competição, revive a decisão de 2016 e coloca frente a frente dois clubes que eliminaram seus maiores rivais estaduais para chegar entre os quatro melhores do torneio.</p><div class="meta">01/11/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/bola-de-ouro-ballon-dor-historia-todos-vencedores-premios-recordes.html">Bola de Ouro: veja todos os prêmios, categorias, e vencedores da maior premiação individual do futebol</a><p class="excerpt">Muito além do troféu de melhor jogador do mundo, a honraria reconhece goleiros, jovens talentos, treinadores, clubes, artilheiros e iniciativas sociais. Conheça todas as categorias, os critérios de escolha, os maiores vencedores e a lista completa de todos os premiados da história.</p><div class="meta">31/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vasco-flamengo-resultado-gols-brasileirao-2026.html">Flamengo goleia Vasco por 4 a 1 em um clássico decisivo para o Brasileirão</a><p class="excerpt">Com dois gols de Pedro e dois de Samuel Lino, Rubro-negro vence o Vasco no Nilton Santos, amplia a vantagem na liderança do Campeonato Brasileiro e prolonga uma sequência de invencibilidade no Clássico dos Milhões.</p><div class="meta">30/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/atletico-mg-cruzeiro-brasileirao-2026-provaveis-escalacoes-onde-assistir.html">Atlético-MG x Cruzeiro: clássico coloca vaga na Libertadores e rivalidade mineira em jogo</a><p class="excerpt">As equipes se enfrentam nesta quinta-feira (29), às 19h30, na Arena MRV, pela 33ª rodada do Campeonato Brasileiro. Separados por quatro pontos na classificação, os rivais disputam um clássico decisivo na briga por vagas na Libertadores de 2027. Confira o momento das equipes, o retrospecto da temporada, as prováveis escalações e onde assistir.</p><div class="meta">29/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vasco-flamengo-brasileirao-2026-provaveis-escalacoes-onde-assistir.html">Vasco x Flamengo: prováveis escalações, onde assistir e tudo sobre o clássico</a><p class="excerpt">As equipes se enfrentam nesta quinta-feira (29), às 20h, no Estádio Nilton Santos, pela 33ª rodada do Campeonato Brasileiro. O Clássico dos Milhões reúne equipes em situações diferentes na tabela, mas com a mesma necessidade de conquistar pontos em uma reta final decisiva da temporada.</p><div class="meta">29/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/manchester-city-brighton-copa-da-liga-inglesa-2026-resultado.html">City elimina Brighton e vai às quartas da Copa da Liga Inglesa</a><p class="excerpt">Vitor Reis marcou seu primeiro gol pelo City, e Rulli defendeu duas cobranças na vitória por 4 a 3 nos pênaltis, após o empate por 2 a 2. Classificada às quartas de final da Copa da Liga Inglesa, a equipe enfrentará o Bradford City.</p><div class="meta">28/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/santos-palmeiras-brasileirao-2026-escalacoes-onde-assistir.html">Santos x Palmeiras pelo Brasileirão 2026: escalações, onde assistir e tudo sobre o jogo</a><p class="excerpt">Equipes se enfrentam nesta quarta-feira, 28 de outubro, pela 33ª rodada do Campeonato Brasileiro. O Clássico da Saudade reúne o Verdão na disputa pela liderança e o Peixe tentando se aproximar da zona de classificação à Libertadores de 2027, em mais um capítulo de uma das rivalidades mais tradicionais do futebol nacional.</p><div class="meta">28/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/bola-de-ouro-2026-harry-kane-alexia-putellas-vencedores-ranking.html">Bola de Ouro 2026: Harry Kane e Alexia Putellas vencem; veja números, ranking e todos os premiados</a><p class="excerpt">O atacante do Bayern de Munique conquistou sua primeira Bola de Ouro após marcar 73 gols na temporada 2025/26, enquanto Alexia Putellas chegou ao terceiro prêmio da carreira. Confira os números completos dos vencedores, a classificação e os destaques da premiação.</p><div class="meta">28/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/flamengo-estudiantes-semifinal-libertadores-2026-eliminacao-penaltis.html">Flamengo é eliminado nos pênaltis para o Estudiantes na semifinal da Libertadores</a><p class="excerpt">Mesmo com um jogador a mais durante praticamente todo o segundo tempo, o Rubro-negro não conseguiu superar a defesa do time argentino, empatou por 0 a 0 no Maracanã e foi eliminado nas penalidades. O goleiro Fernando Muslera foi o grande protagonista da classificação argentina.</p><div class="meta">23/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-fluminense-libertadores-2026-penaltis-semifinal.html">Palmeiras elimina Fluminense nos pênaltis e vai à final da Libertadores 2026</a><p class="excerpt">O Tricolor Carioca venceu por 1 a 0 no tempo normal, com gol de Hércules, mas o Palmeiras levou a melhor por 5 a 3 nos pênaltis. Carlos Miguel defendeu a cobrança de Nonato e foi decisivo para colocar o Verdão na oitava final de Libertadores de sua história.</p><div class="meta">22/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/atletico-mg-resultado-semifinal-sul-americana-2026-montevideo-city-torque.html">Atlético-MG perde mas avança à final da Sul-Americana após semifinal dramática</a><p class="excerpt">O Galo foi derrotado por 2 a 0 pelo Montevideo City Torque, no Uruguai, mas garantiu a classificação pelo placar agregado de 3 a 2. Gabriel Delfim teve atuação decisiva, Alan Franco foi expulso e o clube conquistou uma vaga na final contra o Boca Juniors.</p><div class="meta">22/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/flamengo-estudiantes-libertadores-2026-semifinal-escalacoes-onde-assistir.html">Flamengo x Estudiantes: decisão no Maracanã vale vaga na final da Libertadores</a><p class="excerpt">Após empate sem gols na Argentina, equipes disputam uma vaga na decisão da Copa Libertadores de 2026. O confronto reúne dois tetracampeões continentais, coloca frente a frente times que já se enfrentaram quatro vezes nas duas últimas edições e pode levar o Rubro-Negro a mais uma final sul-americana.</p><div class="meta">22/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/bayern-munique-arsenal-2x2-champions-league-2026-gols-resultado.html">Bayern de Munique 2 x 2 Arsenal: gols e empate emocionante na Champions League 2026/27</a><p class="excerpt">As equipes protagonizaram um dos grandes confrontos da terceira rodada da Champions League 2026/27. Eberechi Eze abriu o placar, Alphonso Davies empatou, Harry Kane virou de pênalti e Declan Rice garantiu o 2 a 2 nos minutos finais, em uma partida movimentada na Allianz Arena.</p><div class="meta">21/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/palmeiras-fluminense-semifinal-libertadores-2026-escalacoes-onde-assistir.html">Palmeiras x Fluminense: partida histórica valendo uma vaga na final da Libertadores 2026</a><p class="excerpt">Após vencer por 2 a 1 no Maracanã, Palmeiras decide a semifinal em casa contra um Fluminense que busca repetir suas grandes noites continentais. Confronto reúne campeões da América, personagens decisivos e uma vaga na final.</p><div class="meta">21/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/bayern-de-munique-arsenal-champions-league-2026-transmissao-horario-escalacoes.html">Bayern de Munique x Arsenal: veja escalações, destaques e onde assistir</a><p class="excerpt">As equipes se enfrentam nesta quarta-feira (21/10), pela 3ª rodada da fase de liga da Champions League. O Arsenal chega embalado pela vitória por 1 a 0 sobre o Nottingham Forest, pelo Campeonato Inglês. Nos últimos 2 jogos registrados pela Champions foram 1 vitória, 1 empate.</p><div class="meta">21/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/real-madrid-rb-leipzig-champions-league-2026-transmissao-horario-escalacoes.html">Real Madrid x RB Leipzig: veja escalações, destaques e onde assistir</a><p class="excerpt">As equipes se enfrentam nesta quarta-feira (21/10), pela 3ª rodada da fase de liga da Champions League. Nos últimos 2 jogos pela Champions League são duas 2 vitórias.</p><div class="meta">21/10/2026 • Futebol</div></li>
+<li><a href="https://cortedosesportes.com.br/vasco-eliminado-boca-juniors-gols-semifinal-sul-americana-2026.html">Vasco é eliminado pelo Boca Juniors: gols, virada e jejum de 26 anos sem final continental</a><p class="excerpt">Boca vence por 3 a 1 no Maracanã, reverte desvantagem da semifinal e volta à decisão da Copa Sul-Americana após 21 anos. A eliminação prolongou o jejum histórico vascaíno, enquanto os argentinos encerram quase seis anos sem vencer no Brasil.</p><div class="meta">21/10/2026 • Futebol</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Futebol"><a href="futebol.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="futebol.html" class="" aria-label="Página 1">1</a><span aria-current="page" aria-label="Página 2">2</span><a href="futebol-3.html" class="" aria-label="Página 3">3</a><a href="futebol-4.html" class="extra" aria-label="Página 4">4</a><a href="futebol-5.html" class="extra" aria-label="Página 5">5</a><span class="gap" aria-hidden="true">…</span><a href="futebol-23.html" class="" aria-label="Página 23">23</a><a href="futebol-3.html" class="step next" aria-label="Próxima página">Próxima ›</a></nav><p>Página <b>2 de 23</b> &nbsp;·&nbsp; Matérias 31–60 de 665</p></div>
+<!-- CDE fim da lista -->
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
+
+
+

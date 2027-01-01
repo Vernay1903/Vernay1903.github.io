@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Tênis – Página 3 | Corte dos Esportes</title>
+  <meta name="description" content="Últimas notícias, resultados e destaques do Tênis no Corte dos Esportes.">
+  <link rel="canonical" href="https://cortedosesportes.com.br/tenis-3.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corte dos Esportes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Tênis – Página 3 | Corte dos Esportes">
+  <meta property="og:description" content="Últimas notícias, resultados e destaques do Tênis no Corte dos Esportes.">
+  <meta property="og:url" content="https://cortedosesportes.com.br/tenis-3.html">
+  <meta property="og:image" content="https://cortedosesportes.com.br/corte-dos-esportes-og-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Corte dos Esportes com escudo, estádio, pista de atletismo e bolas de futebol e basquete">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FAVICON -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="share.css">
+
+  <style>
+    /* ✅ AJUSTE ÚNICO: remover rolagem lateral (igual ao index) */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      height:100%;
+      margin:0;
+      font-family:Montserrat,sans-serif;
+      background:#FFF;
+      color:#0A1E3A;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    main, header, footer, .page, .sports-menu, .card { max-width: 100%; }
+    img, video, iframe, embed, object { max-width: 100%; height: auto; }
+    /* ✅ FIM DO AJUSTE ÚNICO */
+
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    main { flex:1; }
+
+    header{
+      background:#0A1E3A;
+      padding:2px 0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      z-index:1000;
+    }
+
+    .logo-container{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .logo-container img{
+      width:420px;
+      height:auto;
+    }
+
+    @media (min-width:769px){
+      .logo-container a{
+        background:#FFFFFF;
+        padding:0 38px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+      }
+    }
+
+    .logo-text{
+      font-size:20px;
+      font-weight:700;
+      color:#FFF;
+      letter-spacing:.3px;
+      line-height:1;
+      text-decoration:none;
+    }
+
+    /* MENU (IGUAL AO INDEX) */
+    .sports-menu{
+      background:#FFF;
+      padding:15px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      border-bottom:1px solid #E5E5E5;
+      position:sticky;
+      top:0;
+      z-index:999;
+      width: 100%;
+    }
+
+    .sports-menu a{
+      flex:1 1 120px;
+      max-width:150px;
+      text-align:center;
+      padding:12px 8px;
+      border:1px solid #1E4BA5;
+      border-radius:10px;
+      color:#1E4BA5;
+      text-decoration:none;
+      font-size:14px;
+      font-weight:600;
+      background:#FFF;
+      transition:.3s;
+      white-space:nowrap;
+    }
+
+    .sports-menu a:hover{ background:#1E4BA5; color:#FFF; }
+    .sports-menu a.active{ background:#1E4BA5; color:#FFF; }
+
+    .page{ max-width:1200px; margin:0 auto; padding:28px 10px 40px; box-sizing:border-box; }
+
+    .hero-central{ text-align:center; margin-bottom:22px; }
+    .hero-central h1{ font-size:54px; margin:0 0 10px; }
+    .hero-central p{ font-size:18px; margin:0; color:#31425F; }
+
+    .card{
+      background:#FFF;
+      border:1px solid #E5E5E5;
+      border-radius:14px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(10,30,58,.06);
+      margin-bottom:16px;
+    }
+
+    .section-title{ margin:0 0 12px; font-size:18px; }
+    .meta{ font-size:12px; color:#5B6B84; margin-top:8px; }
+
+    .news-list{ list-style:none; padding:0; margin:0; }
+    .news-list li{ padding:14px 0; border-top:1px solid #EEF1F5; }
+    .news-list li:first-child{ border-top:none; padding-top:0; }
+
+    .news-list a{
+      text-decoration:none;
+      color:#0A1E3A;
+      font-weight:700;
+      display:inline-block;
+      margin-bottom:6px;
+      font-size:18px;
+      line-height:1.3;
+    }
+
+    .news-list a:hover{ color:#1E4BA5; }
+
+    .excerpt{ margin:0; font-size:14px; color:#31425F; line-height:1.55; }
+    .empty{ color:#31425F; margin:0; line-height:1.6; }
+
+    footer{
+      background:#0A1E3A;
+      text-align:center;
+      padding:20px;
+      font-size:14px;
+      color:#FFF;
+    }
+
+    footer a{ color:#FFF; text-decoration:none; margin:0 12px; }
+    footer a:hover{ color:#1E4BA5; }
+
+    @media (max-width:768px){
+      .hero-central h1{ font-size:38px; }
+
+      header{
+        padding:2px 6px;
+        background:#FFFFFF;
+        border:2px solid #0A1E3A;
+      }
+
+      .logo-container{
+        justify-content:center;
+      }
+
+      .logo-container img{
+        width:calc(100vw - 16px);
+        max-width:none;
+        height:auto;
+      }
+
+      .logo-text{ font-size:18px; }
+
+      .sports-menu {
+        top:0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: initial;
+      }
+
+      .sports-menu a {
+        width: 100%;
+        max-width: none;
+        flex: initial;
+        white-space: normal;
+        word-break: break-word;
+        hyphens: none;
+        line-height: 1.15;
+        padding: 10px 6px;
+        font-size: 13px;
+      }
+
+      /* ✅ ÚNICA CORREÇÃO: Automobilismo não quebra no mobile */
+      .sports-menu a[data-slug="automobilismo"] { white-space: nowrap; }
+    }
+  </style>
+  <link rel="stylesheet" href="paginacao-cde.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo-container">
+    <a href="index.html" aria-label="Corte dos Esportes">
+      <picture>
+        <source media="(max-width: 768px)" srcset="logo-mobile.webp" type="image/webp">
+        <img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200" fetchpriority="high" decoding="async">
+      </picture>
+    </a>
+  </div>
+</header>
+
+<div class="sports-menu" id="sportsMenu">
+  <a href="index.html" data-slug="inicio">Início</a>
+  <a href="atletismo.html" data-slug="atletismo">Atletismo</a>
+  <a href="automobilismo.html" data-slug="automobilismo">Automobilismo</a>
+  <a href="basquete.html" data-slug="basquete">Basquete</a>
+  <a href="esportes-olimpicos.html" data-slug="esportes-olimpicos">Esportes Olímpicos</a>
+  <a href="futebol.html" data-slug="futebol">Futebol</a>
+  <a href="futebol-americano.html" data-slug="futebol-americano">Futebol Americano</a>
+  <a href="futsal.html" data-slug="futsal">Futsal</a>
+  <a href="handebol.html" data-slug="handebol">Handebol</a>
+  <a href="lutas.html" data-slug="lutas">Lutas</a>
+  <a href="skate.html" data-slug="skate">Skate</a>
+  <a href="surf.html" data-slug="surf">Surf</a>
+  <a href="tenis.html" data-slug="tenis" class="active" aria-current="page">Tênis</a>
+  <a href="volei.html" data-slug="volei">Vôlei</a>
+  <a href="volei-praia.html" data-slug="volei-praia">Vôlei de Praia</a>
+</div>
+
+<main>
+  <div class="page">
+
+    <div class="hero-central">
+      <h1>Tênis</h1>
+      <p>Últimas notícias, resultados e destaques da modalidade.</p>
+    </div>
+
+    <!-- CDE lista paginada -->
+<div class="card"><ul class="news-list" id="categoryList">
+<li><a href="https://cortedosesportes.com.br/joao-fonseca-derrota-ben-shelton-montreal-masters-1000.html">João Fonseca cai para Ben Shelton em Montreal mas deixa campanha forte no ATP canadense</a><p class="excerpt">Brasileiro foi eliminado nas oitavas de final, com um duelo que também reforçou um confronto que pode ganhar espaço entre os nomes da nova geração do tênis.</p><div class="meta">10/08/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/joao-fonseca-montreal-2026-oitavas-final-national-bank-open.html">João Fonseca vence Casper Ruud e avança às oitavas do National Bank Open 2026</a><p class="excerpt">Brasileiro superou o norueguês por 2 sets a 0, chegou pela terceira vez às oitavas de um Masters 1000 e agora encara o atual campeão Ben Shelton.</p><div class="meta">08/08/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/joao-fonseca-vence-tsitsipas-masters-1000-canada-2026.html">João Fonseca vence Tsitsipas e avança em Montreal; veja o panorama dos torneios masculino e feminino</a><p class="excerpt">Brasileiro superou o ex-número 3 do mundo, conquistando sua primeira vitória no Masters 1000 canadense e avançou à terceira rodada. Em paralelo, Montreal recebe a chave masculina, enquanto Toronto concentra as principais estrelas da WTA.</p><div class="meta">05/08/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/masters-1000-canada-2026-datas-inscritos-joao-fonseca.html">Masters 1000 do Canadá 2026; veja datas, formato e principais inscritos</a><p class="excerpt">O National Bank Open será disputado de 1º a 13 de agosto, com o torneio masculino em Montreal e o feminino em Toronto, as listas iniciais reúnem praticamente toda a elite do tênis mundial, enquanto as chaves ainda serão sorteadas.</p><div class="meta">18/07/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/jannik-sinner-campeao-wimbledon-2026-bicampeonato.html">Jannik Sinner é campeão de Wimbledon 2026 e conquista o bicampeonato</a><p class="excerpt">Italiano venceu Alexander Zverev na final, conquistou Wimbledon pelo segundo ano seguido e chegou ao quinto Grand Slam da carreira.</p><div class="meta">12/07/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/linda-noskova-campea-wimbledon-2026-final-karolina-muchova.html">Linda Noskova é campeã de Wimbledon 2026 após final histórica contra Karolina Muchova</a><p class="excerpt">Aos 21 anos, a tenista superou uma reação dramática de Muchova, venceu a decisão por 6/2, 5/7 e 6/3 e conquistou o primeiro título de Grand Slam da carreira.</p><div class="meta">11/07/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/final-wimbledon-2026-sinner-zverev-campanha-semifinais.html">Final de Wimbledon 2026: Sinner e Zverev decidem o título em Londres</a><p class="excerpt">Sinner elimina Djokovic, Zverev supera Fery e os finalistas chegam à decisão de Wimbledon com campanhas fortes e marcas históricas em jogo.</p><div class="meta">10/07/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/final-wimbledon-2026-muchova-noskova-campanha-ranking-historia.html">Muchová e Nosková decidem Wimbledon 2026</a><p class="excerpt">Karolína Muchová e Linda Nosková venceram suas semifinais femininas e disputarão uma decisão inédita de Grand Slam. O confronto reúne duas tenistas tchecas em momentos distintos da carreira, mas que chegam embaladas por campanhas consistentes no All England Club.</p><div class="meta">09/07/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/wimbledon-2026-djokovic-sinner-semifinais-resultados-horarios-transmissao.html">Wimbledon 2026 define semifinais com Djokovic x Sinner: resultados, horários e confrontos</a><p class="excerpt">Djokovic venceu Auger-Aliassime em batalha de cinco sets, Sinner avançou em sets diretos e o torneio britânico chega na reta final.</p><div class="meta">07/07/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/wimbledon-2026-joao-fonseca-eliminado-safiullin-djokovic-oitavas.html">Wimbledon 2026: João Fonseca é eliminado e Djokovic avança às oitavas</a><p class="excerpt">Brasileiro perde para Roman Safiullin na terceira rodada de Wimbledon, enquanto Djokovic vence Rinderknech e pega o algoz do brasileiro nas oitavas.</p><div class="meta">03/07/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/wimbledon-2026-joao-fonseca-vence-de-jong-terceira-rodada.html">Wimbledon 2026: João Fonseca vence De Jong e avança à terceira rodada</a><p class="excerpt">Brasileiro vence em sets diretos pela segunda vez seguida, iguala sua melhor campanha em Wimbledon e enfrentará Roman Safiullin na terceira rodada do Grand Slam britânico.</p><div class="meta">01/07/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/wimbledon-2026-segundo-dia-serena-williams-joao-fonseca.html">Wimbledon 2026: Serena Williams cai na volta e João Fonseca tem próximo jogo definido</a><p class="excerpt">Segundo dia teve eliminação simbólica, vitória sofrida de Zverev, queda de Ben Shelton e definição do duelo de João Fonseca contra Jesper de Jong.</p><div class="meta">30/06/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/wimbledon-2026-joao-fonseca-vence-estreia-resultados-primeiro-dia.html">Wimbledon 2026: João Fonseca vence na estreia e avança em dia de zebras</a><p class="excerpt">Tenista brasileiro bate Roberto Bautista Agut em sets diretos, avança à segunda rodada e vira destaque do primeiro dia do torneio.</p><div class="meta">29/06/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/wimbledon-2026-chave-joao-fonseca-serena-williams.html">Wimbledon 2026 tem chave definida com João Fonseca e volta histórica de Serena Williams</a><p class="excerpt">Jovem tenista brasileiro estreia contra Bautista Agut, Serena Williams retorna e Wimbledon começa com elite do esporte mundial em Londres.</p><div class="meta">26/06/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/joao-fonseca-derrota-halle-estreia-grama.html">João Fonseca perde na estreia em Halle e inicia gira da grama com alerta antes de Wimbledon</a><p class="excerpt">Tenista brasileiro foi derrotado por Yannick Hanfmann na estreia do ATP 500 de Halle, em seu primeiro jogo de simples na grama em 2026, e agora mira a sequência de preparação na superfície.</p><div class="meta">16/06/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/zverev-campeao-roland-garros-2026-primeiro-grand-slam.html">Zverev vence Cobolli e conquista Roland Garros</a><p class="excerpt">Alexander Zverev supera Flavio Cobolli em final de cinco sets e encerra uma espera marcada por três vice-campeonatos de Grand Slam.</p><div class="meta">07/06/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/andreeva-campea-roland-garros-2026-primeiro-grand-slam.html">Andreeva domina Chwalinska e conquista  Roland Garros 2026</a><p class="excerpt">Mirra Andreeva vence Maja Chwalinska na final, conquista o primeiro Grand Slam da carreira aos 19 anos e confirma em Paris uma ascensão que já vinha colocando a russa entre os grandes nomes do tênis feminino.</p><div class="meta">06/06/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/final-masculina-roland-garros-2026-zverev-cobolli.html">Final masculina de Roland Garros terá Zverev X Cobolli</a><p class="excerpt">Alexander Zverev e Flavio Cobolli fazem a final masculina, em uma decisão que vale o primeiro título de Grand Slam da carreira para os dois e marca o fim de uma chave cheia de surpresas em Paris.</p><div class="meta">05/06/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/final-feminina-roland-garros-2026-andreeva-chwalinska.html">Final de Roland Garros terá Andreeva X Chwalinska</a><p class="excerpt">Mirra Andreeva e Maja Chwalinska fazem final inédita em Roland Garros, com a russa tentando confirmar a ascensão aos 19 anos e a polonesa buscando completar uma campanha histórica vinda do qualifying.</p><div class="meta">05/06/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/joao-fonseca-mensik-roland-garros-quartas-onde-assistir.html">João Fonseca x Mensik: quartas de Roland Garros valem semifinal histórica para o Brasil</a><p class="excerpt">Tenista brasileiro enfrenta Jakub Mensik nas quartas de final de Roland Garros nesta terça-feira, na Philippe-Chatrier, em duelo que pode recolocar o tênis masculino brasileiro em uma semifinal de Grand Slam pela primeira vez desde Gustavo Kuerten em 2001.</p><div class="meta">02/06/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/joao-fonseca-vence-djokovic-roland-garros-classificado-oitavas.html">João Fonseca vence Djokovic com virada histórica em Roland Garros</a><p class="excerpt">Jovem tenista brasileiro venceu Novak Djokovic após sair perdendo por 2 sets a 0, salvou momentos críticos, fechou uma batalha de quase cinco horas e chegou às oitavas em uma vitória que entra como marco definitivo de sua carreira.</p><div class="meta">29/05/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/joao-fonseca-djokovic-roland-garros-2026-sexta-feira.html">João Fonseca vira partida em Roland Garros e agora enfrenta Djokovic</a><p class="excerpt">Jovem tenista brasileiro vence Dino Prizmic de virada após sair perdendo por 2 sets a 0, chega à terceira rodada e terá pela frente Novak Djokovic em um dos maiores jogos de sua carreira.</p><div class="meta">27/05/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/roland-garros-2026-favoritos-jogos-joao-fonseca.html">Roland Garros 2026: favoritos, jogos e situação de João Fonseca</a><p class="excerpt">Grand Slam francês começa com o tenista brasileiro vivo na chave, Djokovic e Swiatek já classificados, Sabalenka e Sinner estreando nesta terça e favoritos fortes no masculino e no feminino.</p><div class="meta">25/05/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/australian-open-historia-maiores-campeoes-grand-slam-australia.html">Australian Open: história, maiores campeões e tradição do Grand Slam da Austrália</a><p class="excerpt">Primeiro Grand Slam da temporada, reúne calor, tradição, quadras duras, grandes campeões e a atmosfera única de Melbourne Park.</p><div class="meta">22/05/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/roger-federer-historia-titulos-rivalidades-legado-tenis.html">Roger Federer: história, títulos, rivalidades e legado de um dos maiores nomes do tênis</a><p class="excerpt">Tenista suíço marcou a história do esporte com 20 Grand Slams, rivalidades lendárias com Nadal e Djokovic e um legado que ultrapassou as quadras.</p><div class="meta">18/05/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/jannik-sinner-elina-svitolina-campeoes-masters-roma-2026.html">Sinner e Svitolina são campeões do Masters 1000 de Roma</a><p class="excerpt">Jannik Sinner venceu Casper Ruud enquanto Elina Svitolina bateu Coco Gauff e conquistou o tricampeonato do WTA 1000 italiano em uma semana de peso antes de Roland Garros.</p><div class="meta">17/05/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/masters-roma-finais-gauff-svitolina-ruud-sinner-medvedev.html">Masters de Roma define finais no saibro</a><p class="excerpt">Coco Gauff e Elina Svitolina fazem a final feminina, enquanto Casper Ruud aguarda o vencedor de Sinner x Medvedev na decisão masculina.</p><div class="meta">16/05/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/novak-djokovic-tenis-historia-titulos-rivalidade-nadal-legado.html">Novak Djokovic: história, títulos, rivalidade com Nadal e legado no tênis</a><p class="excerpt">Djokovic segue em atividade, mas já é uma lenda viva do tênis e do esporte mundial, com 24 Grand Slams, ouro olímpico, recordes históricos, rivalidade marcante com Rafael Nadal e uma carreira definida por mentalidade, longevidade e domínio técnico.</p><div class="meta">16/05/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/masters-1000-roma-tenis-historia-maiores-campeoes-tradicao.html">Masters 1000 de Roma: história, tradição e peso antes de Roland Garros</a><p class="excerpt">Um dos torneios mais tradicionais do saibro, disputado no Foro Italico, reúne a elite do tênis e funciona como último grande teste antes de Roland Garros.</p><div class="meta">09/05/2026 • Tênis</div></li>
+<li><a href="https://cortedosesportes.com.br/resultado-masters-madrid-campeoes-sinner-kostyuk.html">Sinner e Kostyuk são campeões do Masters de Madrid</a><p class="excerpt">Masters de Madrid termina com título dominante de Jannik Sinner sobre Alexander Zverev, conquista inédita de Marta Kostyuk no WTA 1000 e decisões também nas duplas.</p><div class="meta">04/05/2026 • Tênis</div></li>
+</ul></div><div class="bottom"><nav class="paging" aria-label="Páginas de Tênis"><a href="tenis-2.html" class="step back" aria-label="Página anterior">‹ Anterior</a><a href="tenis.html" class="" aria-label="Página 1">1</a><a href="tenis-2.html" class="" aria-label="Página 2">2</a><span aria-current="page" aria-label="Página 3">3</span><a href="tenis-4.html" class="" aria-label="Página 4">4</a><a href="tenis-4.html" class="step next" aria-label="Próxima página">Próxima ›</a></nav><p>Página <b>3 de 4</b> &nbsp;·&nbsp; Matérias 61–90 de 113</p></div>
+<!-- CDE fim da lista -->
+
+  </div>
+</main>
+
+<footer>
+  © 2026 Corte dos Esportes |
+  <a href="politica.html">Privacidade</a> |
+  <a href="contato.html">Contato</a> |
+  <a href="sobre.html">Sobre</a> |
+  <a href="termos.html">Termos de Uso</a>
+</footer>
+
+
+
+<script src="share.js"></script>
+
+</body>
+</html>
+
