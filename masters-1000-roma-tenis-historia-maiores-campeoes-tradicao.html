@@ -103,22 +103,35 @@
     main { flex: 1; }
 
     header {
-      background: #0A1E3A;
-      padding: 10px 30px;
-      display: flex;
-      align-items: center;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-    }
-
-    .logo-container {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .logo-container img { height: 34px; }
+background: #0A1E3A;
+padding: 2px 0;
+display: flex;
+align-items: center;
+justify-content: center;
+position: relative;
+z-index: 1000;
+}
+.logo-container {
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 12px;
+min-width: 0;
+}
+.logo-container img {
+width: 420px;
+height: auto;
+}
+@media (min-width: 769px) {
+.logo-container a {
+background: #FFFFFF;
+padding: 0 38px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+}
 
     .logo-text {
       font-size: 20px;
@@ -138,7 +151,7 @@
       gap: 12px;
       border-bottom: 1px solid #E5E5E5;
       position: sticky;
-      top: 54px;
+      top: 0;
       z-index: 999;
     }
 
@@ -286,8 +299,19 @@
     }
 
     @media (max-width: 768px) {
-      header { padding: 10px 18px; }
-      .logo-container img { height: 30px; }
+      header {
+padding: 2px 6px;
+background: #FFFFFF;
+border: 2px solid #0A1E3A;
+}
+.logo-container {
+justify-content: center;
+}
+.logo-container img {
+width: calc(100vw - 16px);
+max-width: none;
+height: auto;
+}
       .logo-text { font-size: 18px; }
 
       .sports-menu { top: auto; position: static; }
@@ -301,10 +325,15 @@
 <body>
 
 <header>
-  <div class="logo-container">
-    <img src="logo-compacto-3x1.webp" alt="Corte dos Esportes">
-    <a class="logo-text" href="index.html">Corte dos Esportes</a>
-  </div>
+<div class="logo-container">
+<a href="index.html" aria-label="Corte dos Esportes">
+<picture>
+<source media="(max-width: 768px)" srcset="logo-mobile.webp">
+<img src="logo-mobile.webp" alt="Corte dos Esportes" width="1400" height="200"
+decoding="async">
+</picture>
+</a>
+</div>
 </header>
 
 <div class="sports-menu" id="sportsMenu">
